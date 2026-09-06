@@ -1,0 +1,3914 @@
+{
+  "Entries": [
+    {
+      "BenchClass": "UInt2IsPow2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "IsPow2",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.IsPow2",
+      "SourceLine": 323
+    },
+    {
+      "BenchClass": "UInt2LeadingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "LeadingZeroCount",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.LeadingZeroCount",
+      "SourceLine": 83
+    },
+    {
+      "BenchClass": "UInt2Log2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "Log2",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.Log2",
+      "SourceLine": 203
+    },
+    {
+      "BenchClass": "UInt2PopCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "PopCount",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.PopCount",
+      "SourceLine": 23
+    },
+    {
+      "BenchClass": "UInt2RoundUpToPowerOf2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "RoundUpToPowerOf2",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.RoundUpToPowerOf2",
+      "SourceLine": 263
+    },
+    {
+      "BenchClass": "UInt2TrailingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "TrailingZeroCount",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.TrailingZeroCount",
+      "SourceLine": 143
+    },
+    {
+      "BenchClass": "UInt3IsPow2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "IsPow2",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.IsPow2",
+      "SourceLine": 337
+    },
+    {
+      "BenchClass": "UInt3LeadingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "LeadingZeroCount",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.LeadingZeroCount",
+      "SourceLine": 97
+    },
+    {
+      "BenchClass": "UInt3Log2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "Log2",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.Log2",
+      "SourceLine": 217
+    },
+    {
+      "BenchClass": "UInt3PopCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "PopCount",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.PopCount",
+      "SourceLine": 37
+    },
+    {
+      "BenchClass": "UInt3RoundUpToPowerOf2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "RoundUpToPowerOf2",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.RoundUpToPowerOf2",
+      "SourceLine": 277
+    },
+    {
+      "BenchClass": "UInt3TrailingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "TrailingZeroCount",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.TrailingZeroCount",
+      "SourceLine": 157
+    },
+    {
+      "BenchClass": "UInt4IsPow2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "IsPow2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.IsPow2",
+      "SourceLine": 351
+    },
+    {
+      "BenchClass": "UInt4LeadingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "LeadingZeroCount",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.LeadingZeroCount",
+      "SourceLine": 111
+    },
+    {
+      "BenchClass": "UInt4Log2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "Log2",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.Log2",
+      "SourceLine": 231
+    },
+    {
+      "BenchClass": "UInt4PopCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "PopCount",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.PopCount",
+      "SourceLine": 51
+    },
+    {
+      "BenchClass": "UInt4RoundUpToPowerOf2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "RoundUpToPowerOf2",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.RoundUpToPowerOf2",
+      "SourceLine": 291
+    },
+    {
+      "BenchClass": "UInt4TrailingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "TrailingZeroCount",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.TrailingZeroCount",
+      "SourceLine": 171
+    },
+    {
+      "BenchClass": "UIntIsPow2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "IsPow2",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.IsPow2",
+      "SourceLine": 309
+    },
+    {
+      "BenchClass": "UIntLeadingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "LeadingZeroCount",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.LeadingZeroCount",
+      "SourceLine": 69
+    },
+    {
+      "BenchClass": "UIntLog2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "Log2",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.Log2",
+      "SourceLine": 189
+    },
+    {
+      "BenchClass": "UIntPopCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "PopCount",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.PopCount",
+      "SourceLine": 9
+    },
+    {
+      "BenchClass": "UIntRoundUpToPowerOf2",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "RoundUpToPowerOf2",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.RoundUpToPowerOf2",
+      "SourceLine": 249
+    },
+    {
+      "BenchClass": "UIntTrailingZeroCount",
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Operation": "TrailingZeroCount",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "BitOperations.TrailingZeroCount",
+      "SourceLine": 129
+    },
+    {
+      "BenchClass": "Float2Abs",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Abs",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Abs",
+      "SourceLine": 151
+    },
+    {
+      "BenchClass": "Float2Acos",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Acos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Acos",
+      "SourceLine": 1073
+    },
+    {
+      "BenchClass": "Float2Add",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Add",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 9
+    },
+    {
+      "BenchClass": "Float2All",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "All",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 708
+    },
+    {
+      "BenchClass": "Float2Any",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Any",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 686
+    },
+    {
+      "BenchClass": "Float2Asin",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Asin",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Asin",
+      "SourceLine": 1051
+    },
+    {
+      "BenchClass": "Float2Atan",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Atan",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Atan",
+      "SourceLine": 1095
+    },
+    {
+      "BenchClass": "Float2Atan2",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Atan2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Atan2",
+      "SourceLine": 1117
+    },
+    {
+      "BenchClass": "Float2Ceil",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Ceil",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Ceiling",
+      "SourceLine": 851
+    },
+    {
+      "BenchClass": "Float2Clamp",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Clamp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Clamp",
+      "SourceLine": 313
+    },
+    {
+      "BenchClass": "Float2Cos",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Cos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Cos",
+      "SourceLine": 963
+    },
+    {
+      "BenchClass": "Float2Cosh",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Cosh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Cosh",
+      "SourceLine": 1187
+    },
+    {
+      "BenchClass": "Float2Csum",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Csum",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 475
+    },
+    {
+      "BenchClass": "Float2Degrees",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Degrees",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.RadiansToDegrees",
+      "SourceLine": 636
+    },
+    {
+      "BenchClass": "Float2Dot",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Dot",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Dot",
+      "SourceLine": 57
+    },
+    {
+      "BenchClass": "Float2Exp",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Exp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 985
+    },
+    {
+      "BenchClass": "Float2Exp10",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Exp10",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 221
+    },
+    {
+      "BenchClass": "Float2Exp2",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Exp2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 197
+    },
+    {
+      "BenchClass": "Float2Floor",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Floor",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Floor",
+      "SourceLine": 829
+    },
+    {
+      "BenchClass": "Float2Fmod",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Fmod",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 917
+    },
+    {
+      "BenchClass": "Float2Frac",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Frac",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Floor",
+      "SourceLine": 873
+    },
+    {
+      "BenchClass": "Float2Length",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Length",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 383
+    },
+    {
+      "BenchClass": "Float2LengthSq",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "LengthSq",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 361
+    },
+    {
+      "BenchClass": "Float2Lerp",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Lerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Lerp",
+      "SourceLine": 173
+    },
+    {
+      "BenchClass": "Float2Log",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Log",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log",
+      "SourceLine": 1007
+    },
+    {
+      "BenchClass": "Float2Log10",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Log10",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log",
+      "SourceLine": 267
+    },
+    {
+      "BenchClass": "Float2Log2",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Log2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log2",
+      "SourceLine": 245
+    },
+    {
+      "BenchClass": "Float2Mad",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Mad",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 449
+    },
+    {
+      "BenchClass": "Float2Max",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Max",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Max",
+      "SourceLine": 127
+    },
+    {
+      "BenchClass": "Float2Min",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Min",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Min",
+      "SourceLine": 103
+    },
+    {
+      "BenchClass": "Float2Mul",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Mul",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 33
+    },
+    {
+      "BenchClass": "Float2Norm",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Norm",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Normalize",
+      "SourceLine": 81
+    },
+    {
+      "BenchClass": "Float2NormalizeSafe",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "NormalizeSafe",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Dot",
+      "SourceLine": 756
+    },
+    {
+      "BenchClass": "Float2Pow",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Pow",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Pow",
+      "SourceLine": 1141
+    },
+    {
+      "BenchClass": "Float2Radians",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Radians",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.DegreesToRadians",
+      "SourceLine": 614
+    },
+    {
+      "BenchClass": "Float2Rcp",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Rcp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.One",
+      "SourceLine": 405
+    },
+    {
+      "BenchClass": "Float2Remap",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Remap",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Lerp",
+      "SourceLine": 523
+    },
+    {
+      "BenchClass": "Float2Round",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Round",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Round",
+      "SourceLine": 785
+    },
+    {
+      "BenchClass": "Float2Rsqrt",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Rsqrt",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.One",
+      "SourceLine": 427
+    },
+    {
+      "BenchClass": "Float2Saturate",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Saturate",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Clamp",
+      "SourceLine": 339
+    },
+    {
+      "BenchClass": "Float2Select",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Select",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 730
+    },
+    {
+      "BenchClass": "Float2Sign",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Sign",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sign",
+      "SourceLine": 895
+    },
+    {
+      "BenchClass": "Float2Sin",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Sin",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Sin",
+      "SourceLine": 941
+    },
+    {
+      "BenchClass": "Float2SinCos",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "SinCos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Sin",
+      "SourceLine": 658
+    },
+    {
+      "BenchClass": "Float2Sinh",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Sinh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sinh",
+      "SourceLine": 1165
+    },
+    {
+      "BenchClass": "Float2SmoothStep",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "SmoothStep",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Clamp",
+      "SourceLine": 583
+    },
+    {
+      "BenchClass": "Float2Sqrt",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Sqrt",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.SquareRoot",
+      "SourceLine": 291
+    },
+    {
+      "BenchClass": "Float2Step",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Step",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.ConditionalSelect",
+      "SourceLine": 553
+    },
+    {
+      "BenchClass": "Float2Tan",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Tan",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Tan",
+      "SourceLine": 1029
+    },
+    {
+      "BenchClass": "Float2Tanh",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Tanh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Tanh",
+      "SourceLine": 1209
+    },
+    {
+      "BenchClass": "Float2Trunc",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Trunc",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Truncate",
+      "SourceLine": 807
+    },
+    {
+      "BenchClass": "Float2Unlerp",
+      "Suite": "float2",
+      "Component": "Float2",
+      "Operation": "Unlerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 497
+    },
+    {
+      "BenchClass": "Float3Abs",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Abs",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Abs",
+      "SourceLine": 175
+    },
+    {
+      "BenchClass": "Float3Acos",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Acos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Acos",
+      "SourceLine": 1103
+    },
+    {
+      "BenchClass": "Float3Add",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Add",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 9
+    },
+    {
+      "BenchClass": "Float3All",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "All",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 821
+    },
+    {
+      "BenchClass": "Float3Any",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Any",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 799
+    },
+    {
+      "BenchClass": "Float3Asin",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Asin",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Asin",
+      "SourceLine": 1081
+    },
+    {
+      "BenchClass": "Float3Atan",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Atan",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Atan",
+      "SourceLine": 1125
+    },
+    {
+      "BenchClass": "Float3Atan2",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Atan2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Atan2",
+      "SourceLine": 1147
+    },
+    {
+      "BenchClass": "Float3Ceil",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Ceil",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Ceiling",
+      "SourceLine": 969
+    },
+    {
+      "BenchClass": "Float3Clamp",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Clamp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Clamp",
+      "SourceLine": 425
+    },
+    {
+      "BenchClass": "Float3Cos",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Cos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Cos",
+      "SourceLine": 243
+    },
+    {
+      "BenchClass": "Float3Cosh",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Cosh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Cosh",
+      "SourceLine": 1217
+    },
+    {
+      "BenchClass": "Float3Cross",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Cross",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Cross",
+      "SourceLine": 81
+    },
+    {
+      "BenchClass": "Float3Csum",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Csum",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 587
+    },
+    {
+      "BenchClass": "Float3Degrees",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Degrees",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.RadiansToDegrees",
+      "SourceLine": 749
+    },
+    {
+      "BenchClass": "Float3Dot",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Dot",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Dot",
+      "SourceLine": 57
+    },
+    {
+      "BenchClass": "Float3Exp",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Exp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 265
+    },
+    {
+      "BenchClass": "Float3Exp10",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Exp10",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 333
+    },
+    {
+      "BenchClass": "Float3Exp2",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Exp2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 309
+    },
+    {
+      "BenchClass": "Float3Floor",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Floor",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Floor",
+      "SourceLine": 946
+    },
+    {
+      "BenchClass": "Float3Fmod",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Fmod",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 1035
+    },
+    {
+      "BenchClass": "Float3Frac",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Frac",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Floor",
+      "SourceLine": 991
+    },
+    {
+      "BenchClass": "Float3Length",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Length",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 495
+    },
+    {
+      "BenchClass": "Float3LengthSq",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "LengthSq",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 473
+    },
+    {
+      "BenchClass": "Float3Lerp",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Lerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Lerp",
+      "SourceLine": 197
+    },
+    {
+      "BenchClass": "Float3Log",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Log",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log",
+      "SourceLine": 287
+    },
+    {
+      "BenchClass": "Float3Log10",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Log10",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log",
+      "SourceLine": 379
+    },
+    {
+      "BenchClass": "Float3Log2",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Log2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log2",
+      "SourceLine": 357
+    },
+    {
+      "BenchClass": "Float3Mad",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Mad",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 561
+    },
+    {
+      "BenchClass": "Float3Max",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Max",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Max",
+      "SourceLine": 151
+    },
+    {
+      "BenchClass": "Float3Min",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Min",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Min",
+      "SourceLine": 127
+    },
+    {
+      "BenchClass": "Float3Mul",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Mul",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 33
+    },
+    {
+      "BenchClass": "Float3Norm",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Norm",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Normalize",
+      "SourceLine": 105
+    },
+    {
+      "BenchClass": "Float3NormalizeSafe",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "NormalizeSafe",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Dot",
+      "SourceLine": 870
+    },
+    {
+      "BenchClass": "Float3Pow",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Pow",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Pow",
+      "SourceLine": 1171
+    },
+    {
+      "BenchClass": "Float3Radians",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Radians",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.DegreesToRadians",
+      "SourceLine": 727
+    },
+    {
+      "BenchClass": "Float3Rcp",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Rcp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.One",
+      "SourceLine": 517
+    },
+    {
+      "BenchClass": "Float3Remap",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Remap",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Lerp",
+      "SourceLine": 636
+    },
+    {
+      "BenchClass": "Float3Round",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Round",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Round",
+      "SourceLine": 900
+    },
+    {
+      "BenchClass": "Float3Rsqrt",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Rsqrt",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.One",
+      "SourceLine": 539
+    },
+    {
+      "BenchClass": "Float3Saturate",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Saturate",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Clamp",
+      "SourceLine": 451
+    },
+    {
+      "BenchClass": "Float3Select",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Select",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 844
+    },
+    {
+      "BenchClass": "Float3Sign",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Sign",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sign",
+      "SourceLine": 1013
+    },
+    {
+      "BenchClass": "Float3Sin",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Sin",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Sin",
+      "SourceLine": 221
+    },
+    {
+      "BenchClass": "Float3SinCos",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "SinCos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Sin",
+      "SourceLine": 771
+    },
+    {
+      "BenchClass": "Float3Sinh",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Sinh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sinh",
+      "SourceLine": 1195
+    },
+    {
+      "BenchClass": "Float3SmoothStep",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "SmoothStep",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Clamp",
+      "SourceLine": 696
+    },
+    {
+      "BenchClass": "Float3Sqrt",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Sqrt",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.SquareRoot",
+      "SourceLine": 403
+    },
+    {
+      "BenchClass": "Float3Step",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Step",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.ConditionalSelect",
+      "SourceLine": 666
+    },
+    {
+      "BenchClass": "Float3Tan",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Tan",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Tan",
+      "SourceLine": 1059
+    },
+    {
+      "BenchClass": "Float3Tanh",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Tanh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Tanh",
+      "SourceLine": 1239
+    },
+    {
+      "BenchClass": "Float3Trunc",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Trunc",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Truncate",
+      "SourceLine": 923
+    },
+    {
+      "BenchClass": "Float3Unlerp",
+      "Suite": "float3",
+      "Component": "Float3",
+      "Operation": "Unlerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 610
+    },
+    {
+      "BenchClass": "Float4Abs",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Abs",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Abs",
+      "SourceLine": 152
+    },
+    {
+      "BenchClass": "Float4Acos",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Acos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Acos",
+      "SourceLine": 1080
+    },
+    {
+      "BenchClass": "Float4Add",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Add",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 10
+    },
+    {
+      "BenchClass": "Float4All",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "All",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 710
+    },
+    {
+      "BenchClass": "Float4Any",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Any",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 688
+    },
+    {
+      "BenchClass": "Float4Asin",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Asin",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Asin",
+      "SourceLine": 1058
+    },
+    {
+      "BenchClass": "Float4Atan",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Atan",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Atan",
+      "SourceLine": 1102
+    },
+    {
+      "BenchClass": "Float4Atan2",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Atan2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Atan2",
+      "SourceLine": 1124
+    },
+    {
+      "BenchClass": "Float4Ceil",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Ceil",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Ceiling",
+      "SourceLine": 857
+    },
+    {
+      "BenchClass": "Float4Clamp",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Clamp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Clamp",
+      "SourceLine": 315
+    },
+    {
+      "BenchClass": "Float4Cos",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Cos",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Cos",
+      "SourceLine": 969
+    },
+    {
+      "BenchClass": "Float4Cosh",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Cosh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Cosh",
+      "SourceLine": 1194
+    },
+    {
+      "BenchClass": "Float4Csum",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Csum",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 477
+    },
+    {
+      "BenchClass": "Float4Degrees",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Degrees",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.RadiansToDegrees",
+      "SourceLine": 638
+    },
+    {
+      "BenchClass": "Float4Dot",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Dot",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Dot",
+      "SourceLine": 58
+    },
+    {
+      "BenchClass": "Float4Exp",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Exp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 992
+    },
+    {
+      "BenchClass": "Float4Exp10",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Exp10",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 223
+    },
+    {
+      "BenchClass": "Float4Exp2",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Exp2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Exp",
+      "SourceLine": 199
+    },
+    {
+      "BenchClass": "Float4Floor",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Floor",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Floor",
+      "SourceLine": 834
+    },
+    {
+      "BenchClass": "Float4Fmod",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Fmod",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 923
+    },
+    {
+      "BenchClass": "Float4Frac",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Frac",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Floor",
+      "SourceLine": 879
+    },
+    {
+      "BenchClass": "Float4Length",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Length",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 385
+    },
+    {
+      "BenchClass": "Float4LengthSq",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "LengthSq",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 363
+    },
+    {
+      "BenchClass": "Float4Lerp",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Lerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Lerp",
+      "SourceLine": 175
+    },
+    {
+      "BenchClass": "Float4Log",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Log",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log",
+      "SourceLine": 1014
+    },
+    {
+      "BenchClass": "Float4Log10",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Log10",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log",
+      "SourceLine": 269
+    },
+    {
+      "BenchClass": "Float4Log2",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Log2",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Log2",
+      "SourceLine": 247
+    },
+    {
+      "BenchClass": "Float4Mad",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Mad",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 451
+    },
+    {
+      "BenchClass": "Float4Max",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Max",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Max",
+      "SourceLine": 128
+    },
+    {
+      "BenchClass": "Float4Min",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Min",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Min",
+      "SourceLine": 104
+    },
+    {
+      "BenchClass": "Float4Mul",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Mul",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 34
+    },
+    {
+      "BenchClass": "Float4Norm",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Norm",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Normalize",
+      "SourceLine": 82
+    },
+    {
+      "BenchClass": "Float4NormalizeSafe",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "NormalizeSafe",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Dot",
+      "SourceLine": 758
+    },
+    {
+      "BenchClass": "Float4Pow",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Pow",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Pow",
+      "SourceLine": 1148
+    },
+    {
+      "BenchClass": "Float4Radians",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Radians",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.DegreesToRadians",
+      "SourceLine": 616
+    },
+    {
+      "BenchClass": "Float4Rcp",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Rcp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.One",
+      "SourceLine": 407
+    },
+    {
+      "BenchClass": "Float4Remap",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Remap",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Lerp",
+      "SourceLine": 525
+    },
+    {
+      "BenchClass": "Float4Round",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Round",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Round",
+      "SourceLine": 788
+    },
+    {
+      "BenchClass": "Float4Rsqrt",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Rsqrt",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.One",
+      "SourceLine": 429
+    },
+    {
+      "BenchClass": "Float4Saturate",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Saturate",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Clamp",
+      "SourceLine": 341
+    },
+    {
+      "BenchClass": "Float4Select",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Select",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 732
+    },
+    {
+      "BenchClass": "Float4Sign",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Sign",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sign",
+      "SourceLine": 901
+    },
+    {
+      "BenchClass": "Float4Sin",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Sin",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Sin",
+      "SourceLine": 947
+    },
+    {
+      "BenchClass": "Float4SinCos",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "SinCos",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Sin",
+      "SourceLine": 660
+    },
+    {
+      "BenchClass": "Float4Sinh",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Sinh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sinh",
+      "SourceLine": 1172
+    },
+    {
+      "BenchClass": "Float4SmoothStep",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "SmoothStep",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Clamp",
+      "SourceLine": 585
+    },
+    {
+      "BenchClass": "Float4Sqrt",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Sqrt",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.SquareRoot",
+      "SourceLine": 293
+    },
+    {
+      "BenchClass": "Float4Step",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Step",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.ConditionalSelect",
+      "SourceLine": 555
+    },
+    {
+      "BenchClass": "Float4Tan",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Tan",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Tan",
+      "SourceLine": 1036
+    },
+    {
+      "BenchClass": "Float4Tanh",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Tanh",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Tanh",
+      "SourceLine": 1216
+    },
+    {
+      "BenchClass": "Float4Trunc",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Trunc",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector128.Truncate",
+      "SourceLine": 811
+    },
+    {
+      "BenchClass": "Float4Unlerp",
+      "Suite": "float4",
+      "Component": "Float4",
+      "Operation": "Unlerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 499
+    },
+    {
+      "BenchClass": "Matrix3x2Add",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Add",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix3x2.Add",
+      "SourceLine": 88
+    },
+    {
+      "BenchClass": "Matrix3x2Equals",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Equals",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 206
+    },
+    {
+      "BenchClass": "Matrix3x2Invert",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Invert",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix3x2.Invert",
+      "SourceLine": 34
+    },
+    {
+      "BenchClass": "Matrix3x2Lerp",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Lerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix3x2.Lerp",
+      "SourceLine": 182
+    },
+    {
+      "BenchClass": "Matrix3x2Mul",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Mul",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 56
+    },
+    {
+      "BenchClass": "Matrix3x2Negate",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Negate",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix3x2.Negate",
+      "SourceLine": 136
+    },
+    {
+      "BenchClass": "Matrix3x2ScalarMul",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "ScalarMul",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix3x2.Multiply",
+      "SourceLine": 158
+    },
+    {
+      "BenchClass": "Matrix3x2Subtract",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Subtract",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix3x2.Subtract",
+      "SourceLine": 112
+    },
+    {
+      "BenchClass": "Matrix3x2Transform",
+      "Suite": "matrix3x2",
+      "Component": "Matrix3x2",
+      "Operation": "Transform",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector2.Transform",
+      "SourceLine": 8
+    },
+    {
+      "BenchClass": "Matrix4x4Add",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Add",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Add",
+      "SourceLine": 552
+    },
+    {
+      "BenchClass": "Matrix4x4CreateAxisAngle",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateAxisAngle",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateFromAxisAngle",
+      "SourceLine": 9
+    },
+    {
+      "BenchClass": "Matrix4x4CreateEulerXYZ",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateEulerXYZ",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationZ",
+      "SourceLine": 36
+    },
+    {
+      "BenchClass": "Matrix4x4CreateEulerXZY",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateEulerXZY",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationY",
+      "SourceLine": 63
+    },
+    {
+      "BenchClass": "Matrix4x4CreateEulerYXZ",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateEulerYXZ",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationZ",
+      "SourceLine": 90
+    },
+    {
+      "BenchClass": "Matrix4x4CreateEulerYZX",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateEulerYZX",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationX",
+      "SourceLine": 117
+    },
+    {
+      "BenchClass": "Matrix4x4CreateEulerZXY",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateEulerZXY",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationY",
+      "SourceLine": 144
+    },
+    {
+      "BenchClass": "Matrix4x4CreateEulerZYX",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateEulerZYX",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationX",
+      "SourceLine": 171
+    },
+    {
+      "BenchClass": "Matrix4x4CreateOrtho",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateOrtho",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateOrthographic",
+      "SourceLine": 267
+    },
+    {
+      "BenchClass": "Matrix4x4CreateOrthoOffCenter",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateOrthoOffCenter",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateOrthographicOffCenter",
+      "SourceLine": 291
+    },
+    {
+      "BenchClass": "Matrix4x4CreatePerspectiveFov",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreatePerspectiveFov",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreatePerspectiveFieldOfView",
+      "SourceLine": 317
+    },
+    {
+      "BenchClass": "Matrix4x4CreatePerspectiveOffCenter",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreatePerspectiveOffCenter",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreatePerspectiveOffCenter",
+      "SourceLine": 341
+    },
+    {
+      "BenchClass": "Matrix4x4CreateRotateX",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateRotateX",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationX",
+      "SourceLine": 198
+    },
+    {
+      "BenchClass": "Matrix4x4CreateRotateY",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateRotateY",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationY",
+      "SourceLine": 221
+    },
+    {
+      "BenchClass": "Matrix4x4CreateRotateZ",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateRotateZ",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateRotationZ",
+      "SourceLine": 244
+    },
+    {
+      "BenchClass": "Matrix4x4CreateTRS",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "CreateTRS",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.CreateScale",
+      "SourceLine": 367
+    },
+    {
+      "BenchClass": "Matrix4x4Equals",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Equals",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 675
+    },
+    {
+      "BenchClass": "Matrix4x4Invert",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Invert",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Invert",
+      "SourceLine": 448
+    },
+    {
+      "BenchClass": "Matrix4x4Lerp",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Lerp",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Lerp",
+      "SourceLine": 650
+    },
+    {
+      "BenchClass": "Matrix4x4Mul",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Mul",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Multiply",
+      "SourceLine": 400
+    },
+    {
+      "BenchClass": "Matrix4x4Negate",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Negate",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Negate",
+      "SourceLine": 602
+    },
+    {
+      "BenchClass": "Matrix4x4ScalarMul",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "ScalarMul",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Multiply",
+      "SourceLine": 625
+    },
+    {
+      "BenchClass": "Matrix4x4Subtract",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Subtract",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Subtract",
+      "SourceLine": 577
+    },
+    {
+      "BenchClass": "Matrix4x4Transform",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Transform",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector4.Transform",
+      "SourceLine": 471
+    },
+    {
+      "BenchClass": "Matrix4x4TransformNormal",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "TransformNormal",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.TransformNormal",
+      "SourceLine": 525
+    },
+    {
+      "BenchClass": "Matrix4x4TransformPoint",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "TransformPoint",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Transform",
+      "SourceLine": 498
+    },
+    {
+      "BenchClass": "Matrix4x4Transpose",
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Operation": "Transpose",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Matrix4x4.Transpose",
+      "SourceLine": 425
+    },
+    {
+      "BenchClass": "PhysicsAabbOverlap",
+      "Suite": "physics",
+      "Component": "Physics",
+      "Operation": "AabbOverlap",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.GreaterThanOrEqualAll",
+      "SourceLine": 90
+    },
+    {
+      "BenchClass": "PhysicsFiniteFloat3",
+      "Suite": "physics",
+      "Component": "Physics",
+      "Operation": "FiniteFloat3",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.AllWhereAllBitsSet",
+      "SourceLine": 125
+    },
+    {
+      "BenchClass": "PhysicsPlaneConstruct",
+      "Suite": "physics",
+      "Component": "Physics",
+      "Operation": "PlaneConstruct",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Plane.Normalize",
+      "SourceLine": 7
+    },
+    {
+      "BenchClass": "PhysicsPlaneDistance",
+      "Suite": "physics",
+      "Component": "Physics",
+      "Operation": "PlaneDistance",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Plane.DotCoordinate",
+      "SourceLine": 35
+    },
+    {
+      "BenchClass": "PhysicsPlaneProjection",
+      "Suite": "physics",
+      "Component": "Physics",
+      "Operation": "PlaneProjection",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Plane.Normal",
+      "SourceLine": 58
+    },
+    {
+      "BenchClass": "PhysicsRigidTransformPoint",
+      "Suite": "physics",
+      "Component": "Physics",
+      "Operation": "RigidTransformPoint",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Transform",
+      "SourceLine": 143
+    },
+    {
+      "BenchClass": "PhysicsAabbContains",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "AabbContains",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.GreaterThanOrEqualAll",
+      "SourceLine": 389
+    },
+    {
+      "BenchClass": "PhysicsAabbUnion",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "AabbUnion",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Min",
+      "SourceLine": 353
+    },
+    {
+      "BenchClass": "PhysicsFloat3CompareAll",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "Float3CompareAll",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.LessThanOrEqualAll",
+      "SourceLine": 6
+    },
+    {
+      "BenchClass": "PhysicsFloat3LerpFull",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "Float3LerpFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Lerp",
+      "SourceLine": 124
+    },
+    {
+      "BenchClass": "PhysicsFloat3NaNAny",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "Float3NaNAny",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.AnyWhereAllBitsSet",
+      "SourceLine": 28
+    },
+    {
+      "BenchClass": "PhysicsFloat3RcpFull",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "Float3RcpFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.One",
+      "SourceLine": 46
+    },
+    {
+      "BenchClass": "PhysicsFloat3RsqrtFull",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "Float3RsqrtFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.One",
+      "SourceLine": 72
+    },
+    {
+      "BenchClass": "PhysicsFloat3SqrtFull",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "Float3SqrtFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.SquareRoot",
+      "SourceLine": 98
+    },
+    {
+      "BenchClass": "PhysicsMatrixTransformPoint",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "MatrixTransformPoint",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Transform",
+      "SourceLine": 318
+    },
+    {
+      "BenchClass": "PhysicsQuaternionConjugateFull",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "QuaternionConjugateFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Conjugate",
+      "SourceLine": 154
+    },
+    {
+      "BenchClass": "PhysicsQuaternionNormalizeFull",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "QuaternionNormalizeFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Normalize",
+      "SourceLine": 180
+    },
+    {
+      "BenchClass": "PhysicsRigidTransformCompose",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "RigidTransformCompose",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Transform",
+      "SourceLine": 273
+    },
+    {
+      "BenchClass": "PhysicsRigidTransformInverse",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "RigidTransformInverse",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Inverse",
+      "SourceLine": 237
+    },
+    {
+      "BenchClass": "PhysicsRigidTransformRotate",
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Operation": "RigidTransformRotate",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Transform",
+      "SourceLine": 206
+    },
+    {
+      "BenchClass": "PhysicsAabbUnionFair",
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Operation": "AabbUnionFair",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 76
+    },
+    {
+      "BenchClass": "PhysicsMatrixTransformCompose",
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Operation": "MatrixTransformCompose",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 174
+    },
+    {
+      "BenchClass": "PhysicsMatrixTransformInverse",
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Operation": "MatrixTransformInverse",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 116
+    },
+    {
+      "BenchClass": "PhysicsQuaternionInverseFull",
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Operation": "QuaternionInverseFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Inverse",
+      "SourceLine": 7
+    },
+    {
+      "BenchClass": "PhysicsQuaternionNormalizeSafeFull",
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Operation": "QuaternionNormalizeSafeFull",
+      "Groups": [
+        "Physics"
+      ],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sqrt",
+      "SourceLine": 34
+    },
+    {
+      "BenchClass": "QuaternionAngle",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Angle",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Normalize",
+      "SourceLine": 752
+    },
+    {
+      "BenchClass": "QuaternionConjugate",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Conjugate",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Conjugate",
+      "SourceLine": 460
+    },
+    {
+      "BenchClass": "QuaternionCreateFromAxisAngle",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "CreateFromAxisAngle",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 9
+    },
+    {
+      "BenchClass": "QuaternionCreateFromRotationMatrix",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "CreateFromRotationMatrix",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromRotationMatrix",
+      "SourceLine": 351
+    },
+    {
+      "BenchClass": "QuaternionDot",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Dot",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Dot",
+      "SourceLine": 506
+    },
+    {
+      "BenchClass": "QuaternionEulerXYZ",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "EulerXYZ",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 34
+    },
+    {
+      "BenchClass": "QuaternionEulerXZY",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "EulerXZY",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 61
+    },
+    {
+      "BenchClass": "QuaternionEulerYXZ",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "EulerYXZ",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 88
+    },
+    {
+      "BenchClass": "QuaternionEulerYZX",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "EulerYZX",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 115
+    },
+    {
+      "BenchClass": "QuaternionEulerZXY",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "EulerZXY",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 142
+    },
+    {
+      "BenchClass": "QuaternionEulerZYX",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "EulerZYX",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 169
+    },
+    {
+      "BenchClass": "QuaternionExp",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Exp",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sin",
+      "SourceLine": 660
+    },
+    {
+      "BenchClass": "QuaternionInverse",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Inverse",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Inverse",
+      "SourceLine": 483
+    },
+    {
+      "BenchClass": "QuaternionLength",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Length",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 531
+    },
+    {
+      "BenchClass": "QuaternionLengthSq",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "LengthSq",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 554
+    },
+    {
+      "BenchClass": "QuaternionLerp",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Lerp",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Lerp",
+      "SourceLine": 782
+    },
+    {
+      "BenchClass": "QuaternionLog",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Log",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Acos",
+      "SourceLine": 721
+    },
+    {
+      "BenchClass": "QuaternionLookRotation",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "LookRotation",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Normalize",
+      "SourceLine": 265
+    },
+    {
+      "BenchClass": "QuaternionLookRotationSafe",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "LookRotationSafe",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sqrt",
+      "SourceLine": 301
+    },
+    {
+      "BenchClass": "QuaternionMul",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Mul",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "",
+      "SourceLine": 408
+    },
+    {
+      "BenchClass": "QuaternionNormalize",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Normalize",
+      "Groups": [],
+      "Priority": "HighPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Normalize",
+      "SourceLine": 577
+    },
+    {
+      "BenchClass": "QuaternionNormalizeSafe",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "NormalizeSafe",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sqrt",
+      "SourceLine": 600
+    },
+    {
+      "BenchClass": "QuaternionRotate",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Rotate",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Vector3.Transform",
+      "SourceLine": 433
+    },
+    {
+      "BenchClass": "QuaternionRotateX",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "RotateX",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 196
+    },
+    {
+      "BenchClass": "QuaternionRotateY",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "RotateY",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 219
+    },
+    {
+      "BenchClass": "QuaternionRotateZ",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "RotateZ",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromAxisAngle",
+      "SourceLine": 242
+    },
+    {
+      "BenchClass": "QuaternionRotationFromMatrix",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "RotationFromMatrix",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.CreateFromRotationMatrix",
+      "SourceLine": 380
+    },
+    {
+      "BenchClass": "QuaternionSlerp",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "Slerp",
+      "Groups": [],
+      "Priority": "Normal",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "Quaternion.Slerp",
+      "SourceLine": 807
+    },
+    {
+      "BenchClass": "QuaternionUnitExp",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "UnitExp",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "MathF.Sin",
+      "SourceLine": 628
+    },
+    {
+      "BenchClass": "QuaternionUnitLog",
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Operation": "UnitLog",
+      "Groups": [],
+      "Priority": "LowPriority",
+      "Providers": [
+        "Sys",
+        "Sia"
+      ],
+      "BaselineApi": "System.Math.Clamp",
+      "SourceLine": 692
+    }
+  ],
+  "CatalogFunctions": [
+    "abs",
+    "atan2",
+    "ceillog2",
+    "ceilpow2",
+    "clamp",
+    "cosh",
+    "countbits",
+    "degrees",
+    "distance",
+    "distancesq",
+    "dot",
+    "exp10",
+    "exp2",
+    "faceforward",
+    "floorlog2",
+    "fmod",
+    "frac",
+    "length",
+    "lengthsq",
+    "log10",
+    "log2",
+    "lzcnt",
+    "mad",
+    "max",
+    "min",
+    "modf",
+    "normalize",
+    "normalizesafe",
+    "project",
+    "projectsafe",
+    "radians",
+    "rcp",
+    "reflect",
+    "refract",
+    "remap",
+    "reversebits",
+    "rol",
+    "ror",
+    "rsqrt",
+    "saturate",
+    "sign",
+    "sincos",
+    "sinh",
+    "smoothstep",
+    "sqrt",
+    "step",
+    "tan",
+    "tanh",
+    "tzcnt",
+    "unlerp"
+  ]
+}
