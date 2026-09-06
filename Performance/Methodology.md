@@ -32,8 +32,8 @@ The defence is structural, in the `v_best` view:
 
 A best-of-N estimate converges from above towards the true cost of the code, because noise only ever
 *adds* time — it cannot make a routine run faster than its own instruction stream allows. Means, by
-contrast, drift with whatever the OS was doing. This is why the [Leaderboard](Reports/Leaderboard) is
-the page to act on and [Latest](Reports/Latest) is the page to sanity-check against.
+contrast, drift with whatever the OS was doing. This is why the [Leaderboard](Reports/Leaderboard.md) is
+the page to act on and [Latest](Reports/Latest.md) is the page to sanity-check against.
 
 Practical consequences:
 
@@ -42,7 +42,7 @@ Practical consequences:
 - **Alternate, don't batch.** When A/B testing a source change, interleave the two variants rather than
   running all of A then all of B — a thermal or scheduling drift halfway through will otherwise be
   attributed entirely to the second variant.
-- **A single regression row is not a regression.** [Regressions](Reports/Regressions) flags anything
+- **A single regression row is not a regression.** [Regressions](Reports/Regressions.md) flags anything
   >10% above its own historical best; re-run the named filter before believing it.
 
 ## Verdict bands
@@ -65,7 +65,7 @@ These are recorded because each one cost real time in this project.
 **Dead-code elimination inside the benchmark.** A benchmark that computes a value and never sinks it
 measures nothing. This has happened in this suite before (a matrix rotation benchmark whose result
 was optimised away entirely). If a `Sia_*` method reports a suspiciously flat sub-nanosecond time,
-check the disassembly export before celebrating — [ISA-Usage](Reports/ISA-Usage) will show an
+check the disassembly export before celebrating — [ISA-Usage](Reports/ISA-Usage.md) will show an
 implausibly small instruction count.
 
 **`ZeroMeasurement` warnings.** BenchmarkDotNet emits these when a method's duration is
@@ -89,7 +89,7 @@ alongside the timings.
 **Inlining side effects.** `[MethodImpl(AggressiveInlining)]` on a function with a rarely-taken but
 large fallback path (an SVD extraction, say) drags the fallback's stack frame into every call site.
 This showed up here as a 13x→7x "improvement" that was really a code-size fix. The `Code Δ` column in
-[Latest](Reports/Latest) exists to make that visible.
+[Latest](Reports/Latest.md) exists to make that visible.
 
 ## Run scoping
 

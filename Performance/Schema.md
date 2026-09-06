@@ -102,7 +102,7 @@ One file per run, written once, never modified. The filename is the run id.
 
 - **Nothing is nullable.** Missing values are `""`, `0` or `false`, so a consumer never needs null checks.
 - **All timings are nanoseconds per operation**, as doubles, at the precision BenchmarkDotNet exports.
-- **`MinNs` is the important one.** It feeds the min-of-mins aggregation; see [Methodology](Methodology).
+- **`MinNs` is the important one.** It feeds the min-of-mins aggregation; see [Methodology](Methodology.md).
 - **`CodeSizeBytes` is `0` when the disassembly diagnoser did not run**, not when the method is empty.
 - **`Operation` comes from the source scan, not the CSV.** BenchmarkDotNet alphabetises the merged
   `Categories` cell, which destroys the `("Physics", "PlaneConstruct")` group-then-operation ordering;

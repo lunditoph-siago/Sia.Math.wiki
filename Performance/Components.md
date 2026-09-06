@@ -1,8 +1,8 @@
 # Component Registry
 
 The tracking matrix: every component of Sia.Math, what it is measured against, and how much of it is
-actually measured today. This page is the *plan*; [Reports/Coverage](Reports/Coverage) is the
-mechanically-scanned *state*, and [Reports/Leaderboard](Reports/Leaderboard) is the current standings.
+actually measured today. This page is the *plan*; [Reports/Coverage](Reports/Coverage.md) is the
+mechanically-scanned *state*, and [Reports/Leaderboard](Reports/Leaderboard.md) is the current standings.
 
 Status vocabulary:
 
@@ -55,7 +55,7 @@ The best-covered part of the library: ~52 operations each, covering arithmetic, 
 
 The third tier is the weakest kind of baseline — a per-lane `MathF` loop is not what a competent SIMD
 implementation would do, so beating it proves little. Those rows are marked in
-[Baselines](Baselines#per-lane-scalar-baselines-are-weak) and should eventually move to a hand-written
+[Baselines](Baselines.md#per-lane-scalar-baselines-are-weak) and should eventually move to a hand-written
 `Vector128` reference.
 
 **Known open items**

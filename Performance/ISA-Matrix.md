@@ -3,7 +3,7 @@
 Sia.Math's whole reason to exist is instruction selection, so the ledger tracks not only *how fast*
 an operation is but *which instructions it compiled to*. This page is the design side: what the ISA
 landscape looks like, which instructions are worth reaching for, and how to tell whether a call site
-actually got them. The measured side is [Reports/ISA-Usage](Reports/ISA-Usage).
+actually got them. The measured side is [Reports/ISA-Usage](Reports/ISA-Usage.md).
 
 ## Three separate questions
 
@@ -81,7 +81,7 @@ must be re-checked against the fuzz suite's `Loose` tier, not `Exact`.
 | `vpternlogd` | AVX-512F | Arbitrary 3-input bitwise function in one instruction. Collapses the `and`/`andnot`/`or` triples that appear all over the NaN-aware `min`/`max`/`select` paths. **Unexploited.** |
 
 A prior `select()` SIMD rewrite measured faster and was **reverted** once the mask was made to vary per
-call — see [Methodology](Methodology#traps-that-have-already-produced-false-results-here). Any new
+call — see [Methodology](Methodology.md#traps-that-have-already-produced-false-results-here). Any new
 attempt must vary the mask.
 
 ### Rounding and transcendentals

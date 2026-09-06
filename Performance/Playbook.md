@@ -92,7 +92,7 @@ siaperf query "SELECT m.operation, r.label, MIN(m.min_ns)
 ```
 
 Interleave the two variants rather than running all of `before` then all of `after` — see
-[Methodology](Methodology#noise-and-the-min-of-mins-rule).
+[Methodology](Methodology.md#noise-and-the-min-of-mins-rule).
 
 ## Ingesting a run you already have
 
@@ -129,7 +129,7 @@ conflicts on data. The only conflicting file is the binary `perf.db`; resolve it
 side and running `siaperf rebuild`.
 
 Timings from different machines are never compared — every aggregation is grouped by `machine_id`, and
-[Reports/Leaderboard](Reports/Leaderboard) prints one section per machine.
+[Reports/Leaderboard](Reports/Leaderboard.md) prints one section per machine.
 
 ## Automating it
 

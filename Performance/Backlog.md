@@ -1,7 +1,7 @@
 # Optimisation Backlog
 
 Open hypotheses, each with the evidence that motivates it and the check that would confirm or kill it.
-This page is hand-maintained; [Reports/Leaderboard](Reports/Leaderboard) is the mechanical version and
+This page is hand-maintained; [Reports/Leaderboard](Reports/Leaderboard.md) is the mechanical version and
 should be consulted first — it ranks by measured ratio, this page ranks by expected value.
 
 Every entry follows the same shape so it can be picked up cold:
@@ -48,7 +48,7 @@ and trivially available.
 **Hypothesis** — `com.unity.mathematics` is already available locally as a correctness oracle and is
 the only Tier 1 baseline that exists for `double*`, `int*`, `uint*`, `float3x3`, quaternion
 `exp`/`log`, and scalar `math` — exactly the untracked components.
-**Evidence** — see [Baselines](Baselines#the-unity-oracle-as-a-performance-competitor). The tracker
+**Evidence** — see [Baselines](Baselines.md#the-unity-oracle-as-a-performance-competitor). The tracker
 already handles arbitrary provider prefixes, so `Unity_` methods need no ingestion change.
 **Check** — add `Unity_` methods behind `#if HAS_UNITY_ORACLE`; confirm a fresh clone still builds.
 **Risk** — licensing — the constraint is on vendoring source, not on benchmarking a local checkout;
@@ -58,7 +58,7 @@ publish results as "Unity 1.3.2, local checkout", never as vendored data.
 
 **Hypothesis** — nine transcendental matchups compare 4-lane SIMD against four scalar calls, so their
 ratios mostly measure lane width.
-**Evidence** — [Baselines](Baselines#per-lane-scalar-baselines-are-weak).
+**Evidence** — [Baselines](Baselines.md#per-lane-scalar-baselines-are-weak).
 **Check** — hand-written `Vector128<float>` polynomial references for `Acos`, `Asin`, `Atan`, `Pow`,
 `Sign`, `Sinh`, `Cosh`, `Tan`, `Tanh`.
 **Risk** — the ratios will get worse. That is the point.
@@ -74,7 +74,7 @@ to emit explicit `FusedMultiplyAdd` and that single change put `Matrix4x4Mul`, `
 `QuaternionMul` 2–5× ahead of `System.Numerics`. `mad`, `lerp`, `smoothstep`, `remap`, `unlerp` and
 the transform paths are all the same shape and were not converted.
 **Evidence** — the landed win; plus the ISA report will show which candidates emit zero FMA
-instructions on an FMA-capable host (query in [ISA-Matrix](ISA-Matrix#reading-the-evidence)).
+instructions on an FMA-capable host (query in [ISA-Matrix](ISA-Matrix.md#reading-the-evidence)).
 **Check** — convert one (`mad` is the cleanest), `siaperf run --filter '*Mad*' --repeat 3`, compare
 labels `before`/`after`.
 **Risk** — FMA rounds once where `a*b+c` rounds twice. Results change in the last ulp; the fuzz suite's
@@ -91,7 +91,7 @@ operands, not just `zmm`. The ISA report currently shows no AVX-512 mnemonics an
 as fallback; `siaperf run --filter '*Exp2*|*Log2*' --repeat 3`.
 **Risk** — high. This is the biggest single opportunity and also the one most likely to fail on
 portability grounds: the fallback must stay first-class, and a `Vector512`-only implementation is
-useless in the browser. Follow the portability policy in [ISA-Matrix](ISA-Matrix#portability-policy).
+useless in the browser. Follow the portability policy in [ISA-Matrix](ISA-Matrix.md#portability-policy).
 
 ### B3. `vpternlogd` for the NaN-aware min/max/select triples
 
