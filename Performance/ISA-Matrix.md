@@ -39,6 +39,25 @@ its `.VL` (128/256-bit EVEX) and `.X64` variants.
 code, but `Vector<T>` and the JIT's own auto-widening stay at 256 bits. Any AVX-512 win has to be
 asked for explicitly.
 
+**What the first sweep actually emitted** (31 classes, 62 benchmark bodies, 2 147 instructions):
+
+| ISA | Call sites | Instructions |
+| --- | --- | --- |
+| AVX | 62 | 1 344 |
+| Scalar | 62 | 674 |
+| FMA | 11 | 45 |
+| LZCNT | 11 | 34 |
+| AVX-512 | 7 | 26 |
+| BMI | 5 | 16 |
+| POPCNT | 2 | 6 |
+| BMI1 | 2 | 6 |
+| AVX2 | 2 | 2 |
+
+Two things stand out. Almost everything is VEX-128 AVX — `ymm` operands appear in only two bodies, so
+the 256-bit register file is essentially unused by this part of the library. And AVX-512 does appear,
+but incidentally: `vpternlogd`, `vfixupimmss`, `vmovdqu32`, `kortestb`, `vpcmpnleud` — the JIT reaching
+for EVEX encodings on its own, not Sia asking for them.
+
 ## Instruction opportunities by operation family
 
 The instructions the classifier flags as `notable` — either because reaching them is the win, or
@@ -50,12 +69,16 @@ because their absence explains a loss.
 | --- | --- | --- |
 | `dpps` / `vdpps` | SSE4.1 | Single-instruction dot product **with a per-lane broadcast control byte** — the broadcast is free, which removes the usual shuffle-after-reduce. Already exploited by `normalize`/`normalizesafe`. |
 | `vrsqrtps` | SSE/AVX | 12-bit reciprocal square root approximation; one Newton step reaches float precision. |
-| `vrsqrt14ps` | AVX-512F | 14-bit version — often removes the need for a Newton step entirely. **Unexploited.** |
-| `vrcp14ps` | AVX-512F | Same story for `rcp`. **Unexploited.** |
+| `vrsqrt14ps` | AVX-512F | 14-bit version — often removes the need for a Newton step entirely. **Not observed.** |
+| `vrcp14ps` | AVX-512F | Same story for `rcp`. **Not observed.** |
 
 `dpps` has a real caveat: it is high-latency (~11–14 cycles on most Intel parts) and on some
 microarchitectures a `mulps` + shuffle chain wins. It is worth measuring per operation, not adopting
 globally.
+
+**Measured:** `vdpps` appears at 6 call sites, all in Quaternion, 20 instructions total — consistent
+with the `normalize`/`normalizesafe` broadcast work. No `vrsqrt*` or `vrcp*` form has been observed
+in any measured path.
 
 ### Multiply-accumulate
 
@@ -65,9 +88,14 @@ globally.
 
 This is already the biggest landed win in the library: `MatrixMultiplicationEmitter` emits explicit
 `Vector128/256.FusedMultiplyAdd` for `mul()` accumulation, which is what put `Matrix4x4Mul`,
-`Matrix3x2Mul` and `QuaternionMul` ahead of `System.Numerics`. The same reasoning has *not* been
-applied everywhere: `mad`, `lerp`, `smoothstep`, `remap`, `unlerp` and the transform paths are all
-multiply-accumulate shaped.
+`Matrix3x2Mul` and `QuaternionMul` ahead of `System.Numerics`.
+
+**Measured (first sweep, 31 classes):** FMA reaches 11 call sites — `vfmadd231ps` (3 sites),
+`vfmadd213ps` (6), `vfmadd132ps` (1), plus the `pd` forms at `ymm` width in the double paths. It is
+already emitted for `Matrix4x4` `Transform`/`TransformPoint`/`TransformNormal`, `Float4 Lerp` and
+`Float4 Exp`, on **both** the Sia and the `System.Numerics` side — so those are not FMA gaps. The
+multiply-accumulate operations with *no* FMA in the emitted code are `mad`, `smoothstep`, `remap`
+and `unlerp` (`Float3 Unlerp` compiles to 6 AVX instructions and no FMA at all).
 
 ⚠️ FMA changes results. A true FMA rounds once where `a * b + c` rounds twice, so anything converted
 must be re-checked against the fuzz suite's `Loose` tier, not `Exact`.
@@ -77,8 +105,8 @@ must be re-checked against the fuzz suite's `Loose` tier, not `Exact`.
 | Instruction | ISA | Why it matters |
 | --- | --- | --- |
 | `vblendvps` | AVX | Variable blend from a mask — the standard `select()` lowering. |
-| `vblendmps` | AVX-512F | Blend under an **opmask register** rather than a vector mask; frees a vector register and removes the mask materialisation. **Unexploited.** |
-| `vpternlogd` | AVX-512F | Arbitrary 3-input bitwise function in one instruction. Collapses the `and`/`andnot`/`or` triples that appear all over the NaN-aware `min`/`max`/`select` paths. **Unexploited.** |
+| `vblendmps` | AVX-512F | Blend under an **opmask register** rather than a vector mask; frees a vector register and removes the mask materialisation. **Not observed** — though `kortestb` and `vpcmpnleud` show the JIT already reaches for opmasks elsewhere. |
+| `vpternlogd` | AVX-512F | Arbitrary 3-input bitwise function in one instruction. Collapses the `and`/`andnot`/`or` triples that appear all over the NaN-aware `min`/`max`/`select` paths. **Already emitted** at 3 Quaternion sites (10 instructions), but not on the `min`/`max` paths. |
 
 A prior `select()` SIMD rewrite measured faster and was **reverted** once the mask was made to vary per
 call — see [Methodology](Methodology.md#traps-that-have-already-produced-false-results-here). Any new
@@ -89,10 +117,10 @@ attempt must vary the mask.
 | Instruction | ISA | Why it matters |
 | --- | --- | --- |
 | `vroundps` | SSE4.1 | `floor`/`ceil`/`round`/`trunc` in one instruction. |
-| `vrndscaleps` | AVX-512F | Rounding with an explicit scale — folds a multiply into the rounding step. **Unexploited.** |
-| `vgetexpps` / `vgetmantps` | AVX-512F | Direct exponent/mantissa extraction — the first two steps of every `log`/`exp2`/`frexp` implementation, done in hardware. **Unexploited; the single most promising untried avenue for the transcendental set.** |
-| `vscalefps` | AVX-512F | Scale by 2^k without constructing the float — the last step of every `exp` implementation. **Unexploited.** |
-| `vfixupimm` | AVX-512F | Table-driven special-case fixup (NaN, ±Inf, ±0, negative). Could replace the branchy edge-case handling in `normalizesafe`, `rcp` and the log family. **Unexploited.** |
+| `vrndscaleps` | AVX-512F | Rounding with an explicit scale — folds a multiply into the rounding step. **Not observed** — and `Float4` `Ceil`/`Floor`/`Round`/`Trunc` currently compile to 3 instructions against the baseline's 2, for a measured 1.52–1.55x. |
+| `vgetexpps` / `vgetmantps` | AVX-512F | Direct exponent/mantissa extraction — the first two steps of every `log`/`exp2`/`frexp` implementation, done in hardware. **Not observed; the single most promising untried avenue for the transcendental set.** |
+| `vscalefps` | AVX-512F | Scale by 2^k without constructing the float — the last step of every `exp` implementation. **Not observed.** |
+| `vfixupimm` | AVX-512F | Table-driven special-case fixup (NaN, ±Inf, ±0, negative). Could replace the branchy edge-case handling in `normalizesafe`, `rcp` and the log family. **Already emitted** as `vfixupimmss` at 1 site (8 instructions) — scalar form only, so the vector opportunity stands. |
 
 ### Bit manipulation
 

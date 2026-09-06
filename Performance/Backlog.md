@@ -1,63 +1,143 @@
 # Optimisation Backlog
 
-Open hypotheses, each with the evidence that motivates it and the check that would confirm or kill it.
-This page is hand-maintained; [Reports/Leaderboard](Reports/Leaderboard.md) is the mechanical version and
-should be consulted first — it ranks by measured ratio, this page ranks by expected value.
+Open hypotheses, ranked by expected value, each with the evidence that motivates it and the check that
+would confirm or kill it. [Reports/Leaderboard](Reports/Leaderboard.md) is the mechanical
+ranking by measured ratio; this page is the human one, and it says *why*.
 
-Every entry follows the same shape so it can be picked up cold:
+Every entry has the same shape so it can be picked up cold:
 
-> **Hypothesis** · what to change · **Evidence** · why it might work · **Check** · the command that
-> decides it · **Risk** · what it could break.
+> **Hypothesis** · what to change · **Evidence** · why it might work · **Check** · what decides it ·
+> **Risk** · what it could break.
+
+Entries marked 📊 are grounded in measured data. Entries marked 💭 are still priors — treat their
+numbers as guesses until a sweep says otherwise.
+
+**Data behind this page:** one sweep, 31 of the 33 `HighPriority` classes, 62 benchmark bodies, one
+machine, one repetition. Ratios from a single repetition are weak (see
+[Methodology](Methodology.md#noise-and-the-min-of-mins-rule)) — an 8% row means nothing yet, a 10x row
+means something.
 
 ---
 
-## A. Measurement gaps — close these first
+## A. Measured findings — act on these first
 
-Nothing on this list is an optimisation; they are all "we cannot currently tell". Every one of them
-costs less than the optimisations below and makes those optimisations measurable.
+### 📊 A1. `quaternion.RotationFromMatrix` is 10x slower and compiles to 7.6x more code
 
-### A1. Benchmark `Frustum`
+**Hypothesis** — this is not an instruction-selection problem. Sia emits **739 instructions / 4 213
+bytes** against `System.Numerics.Quaternion.CreateFromRotationMatrix`'s **97 instructions / 551
+bytes**, and measures 13.70 ns against 1.36 ns. That is an algorithmic difference: Sia is running the
+SVD-based extraction path where the BCL runs the classic branch-on-trace formula.
+
+**Evidence** — [Reports/ISA-Usage](Reports/ISA-Usage.md) body-size outliers; the matchup sits at the
+top of [Reports/Leaderboard](Reports/Leaderboard.md) at **10.06x**. The sibling
+`CreateFromRotationMatrix` is **3.73x** with 5.10 ns, so the two entry points disagree by 2.7x with each
+other — worth understanding before optimising either.
+
+**Check** — read the two disassemblies side by side. If the SVD fallback is being taken
+unconditionally for well-conditioned matrices, gating it behind a conditioning test is the whole fix.
+This is also the exact function whose `AggressiveInlining` once dragged a 1 672-byte stack frame into
+every caller, so check whether the fallback is inlined here too.
+
+**Risk** — low on correctness (the fuzz suite covers `math.rotation()`'s SVD path deeply, including
+near-singular matrices), high on subtlety: the SVD path exists precisely for the matrices the fast
+formula gets wrong.
+
+### 📊 A2. `Float4` `Ceil`/`Floor`/`Round`/`Trunc` cost one extra instruction for 50% more time
+
+**Hypothesis** — all four compile to **3 instructions against the baseline's 2** and measure
+1.52–1.55x. One instruction should not cost 50%; either it is a dependent-chain stall or the extra
+instruction is a register move that a different formulation would avoid.
+
+**Evidence** — [Reports/ISA-Usage](Reports/ISA-Usage.md); all four are pure AVX with no scalar
+fallback, so nothing exotic is going on. Note the `Float3` forms of the same four operations sit at
+**0.90–1.08x** — same operation, same ISA, different width, very different result.
+
+**Check** — diff the `Float3` and `Float4` disassembly for `Round`. At three instructions the timing
+is not the evidence; the emitted code is.
+
+**Risk** — none.
+
+### 📊 A3. `UInt2/3/4` bit operations are 1.3–3.1x slower than per-lane `BitOperations`
+
+**Hypothesis** — the vector forms compose per lane and lose to four scalar calls. `UInt4
+LeadingZeroCount` is **3.12x** (1.47 ns vs 0.47 ns) with 113 bytes against 69; `UInt4 Log2` is 1.94x;
+`UInt4 IsPow2` 1.70x.
+
+**Evidence** — the leaderboard, plus `lzcnt` appearing at 11 sites and `blsr` at 4: the scalar
+instructions *are* being reached, they are just being reached one lane at a time.
+
+**Check** — `UInt4 LeadingZeroCount` is tagged `LowPriority`, i.e. a previous sweep concluded it was at
+parity. Either that conclusion was wrong or something regressed; the ledger cannot say which, because
+it starts here. Re-run and confirm, then compare against a `Vector128` formulation.
+
+**Risk** — this is the same shape as `ceilpow2`, where delegating per lane to `BitOperations`
+**regressed** and was reverted (see D3). Do not assume the fix is the same.
+
+### 📊 A4. The 256-bit register file is essentially unused
+
+**Hypothesis** — of 2 147 emitted instructions, `ymm` operands appear in **two** benchmark bodies.
+Everything else is VEX-128. For `float4` that is correct — four floats fit in `xmm` — but it means
+every 256-bit-wide opportunity in the library is currently untaken.
+
+**Evidence** — [ISA-Matrix](ISA-Matrix.md#reference-host); AVX2 totals 2 instructions across the whole
+sweep.
+
+**Check** — this is a reason to prioritise [A3 in section B](#b3-benchmark-double234) (double vectors,
+where `Vector256` is the natural width) over further `float4` micro-work.
+
+**Risk** — none; it is an observation, not a change.
+
+---
+
+## B. Measurement gaps — cheap, and everything else depends on them
+
+Nothing here is an optimisation; they are all "we cannot currently tell".
+
+### B1. Benchmark `Frustum`
 
 **Hypothesis** — `Frustum.Contains`/`Intersects`/`CreateFromViewProjection` were rewritten to
 `Vector256` SoA (from six branchy scalar dot products) and to `math.transpose` (from a scalar gather),
-but there is no benchmark, so the win is unrecorded and unprotected.
-**Evidence** — the rewrite landed; the ledger has zero rows for it.
-**Check** — add `FrustumContains` / `FrustumIntersects` / `FrustumFromViewProjection` classes;
-Tier 4 (trend-only, no BCL baseline). Then `siaperf run --filter '*Frustum*' --repeat 3`.
+but there is no benchmark, so the win is unrecorded and unprotected. Given A4, this is also the most
+likely place `ymm` is actually being used — and nothing is watching it.
+**Check** — add `FrustumContains` / `FrustumIntersects` / `FrustumFromViewProjection`; Tier 4
+(trend-only, no BCL baseline). Then `siaperf run --filter '*Frustum*' --repeat 3`.
 **Risk** — none.
 
-### A2. Benchmark the scalar `math` surface
+### B2. Benchmark the scalar `math` surface
 
 **Hypothesis** — the scalar overloads were swept and concluded optimal, but that conclusion is not in
-the ledger and cannot be regression-checked.
+the ledger and cannot be regression-checked. A3 shows exactly how such a conclusion decays.
 **Evidence** — 0 of 272 classes target scalar `math`; the baselines (`System.Math`, `MathF`) are Tier 1
 and trivially available.
 **Check** — a `scalar.cs` suite mirroring the vector one.
 **Risk** — none.
 
-### A3. Benchmark `double2/3/4`
+### <a id="b3-benchmark-double234"></a>B3. Benchmark `double2/3/4`
 
-**Hypothesis** — the double vector types are the largest untracked surface with real AVX-512 headroom
-(4-wide doubles fit `Vector256`, 8-wide fit `Vector512`), and nothing watches them.
-**Evidence** — 12 of 15 generated vector types have no benchmark at all.
-**Check** — a `double4.cs` suite; no BCL baseline exists, so Tier 4 unless the Unity oracle is wired in.
+**Hypothesis** — the double vector types are the largest untracked surface and the one place where
+`Vector256` is the natural width rather than an upsell. A4 says nothing else is using it.
+**Evidence** — 12 of 15 generated vector types have no benchmark at all. The two `ymm` bodies observed
+so far are both `vfmadd*pd` — the double paths — so the width *is* reachable there.
+**Check** — a `double4.cs` suite; no BCL baseline exists, so Tier 4 unless B4 lands first.
 **Risk** — none.
 
-### A4. Wire the Unity oracle in as a *performance* competitor
+### B4. Wire the Unity oracle in as a *performance* competitor
 
 **Hypothesis** — `com.unity.mathematics` is already available locally as a correctness oracle and is
 the only Tier 1 baseline that exists for `double*`, `int*`, `uint*`, `float3x3`, quaternion
 `exp`/`log`, and scalar `math` — exactly the untracked components.
-**Evidence** — see [Baselines](Baselines.md#the-unity-oracle-as-a-performance-competitor). The tracker
-already handles arbitrary provider prefixes, so `Unity_` methods need no ingestion change.
+**Evidence** — see [Baselines](Baselines.md#the-unity-oracle-as-a-performance-competitor). The ledger
+already handles several baselines per benchmark: `role` is `candidate` only for the `Sia_` prefix, and
+`v_matchup` emits one row per baseline provider, so `Unity_` methods need no schema change.
 **Check** — add `Unity_` methods behind `#if HAS_UNITY_ORACLE`; confirm a fresh clone still builds.
 **Risk** — licensing — the constraint is on vendoring source, not on benchmarking a local checkout;
 publish results as "Unity 1.3.2, local checkout", never as vendored data.
 
-### A5. Replace the per-lane `MathF` baselines
+### B5. Replace the per-lane `MathF` baselines
 
 **Hypothesis** — nine transcendental matchups compare 4-lane SIMD against four scalar calls, so their
-ratios mostly measure lane width.
+ratios mostly measure lane width. A3 is the mirror image of this: there, Sia's per-lane composition
+loses to scalar; here, scalar composition loses to Sia and we learn nothing.
 **Evidence** — [Baselines](Baselines.md#per-lane-scalar-baselines-are-weak).
 **Check** — hand-written `Vector128<float>` polynomial references for `Acos`, `Asin`, `Atan`, `Pow`,
 `Sign`, `Sinh`, `Cosh`, `Tan`, `Tanh`.
@@ -65,108 +145,127 @@ ratios mostly measure lane width.
 
 ---
 
-## B. Instruction-selection hypotheses
+## C. Instruction-selection hypotheses
 
-### B1. Extend explicit FMA beyond `mul()`
+### 📊 C1. Extend explicit FMA to the remaining multiply-accumulate operations
 
-**Hypothesis** — the JIT never fuses `a * b + c` on its own. `MatrixMultiplicationEmitter` was changed
-to emit explicit `FusedMultiplyAdd` and that single change put `Matrix4x4Mul`, `Matrix3x2Mul` and
-`QuaternionMul` 2–5× ahead of `System.Numerics`. `mad`, `lerp`, `smoothstep`, `remap`, `unlerp` and
-the transform paths are all the same shape and were not converted.
-**Evidence** — the landed win; plus the ISA report will show which candidates emit zero FMA
-instructions on an FMA-capable host (query in [ISA-Matrix](ISA-Matrix.md#reading-the-evidence)).
-**Check** — convert one (`mad` is the cleanest), `siaperf run --filter '*Mad*' --repeat 3`, compare
-labels `before`/`after`.
+**Hypothesis** — the JIT never fuses `a * b + c` on its own; it has to be written as an explicit
+`FusedMultiplyAdd`.
+**Evidence** — FMA already reaches 11 call sites, and the operations that have it are the fast ones:
+`Float4 Lerp` is **0.64x** and `Matrix4x4 Transform` is **0.74x** — the two biggest wins in the sweep.
+The multiply-accumulate operations with **no** FMA in their emitted code are `mad`, `smoothstep`,
+`remap` and `unlerp`; `Float3 Unlerp` compiles to six AVX instructions and no FMA, and sits at 0.89x —
+a win, but against a nine-instruction baseline that also has no FMA.
+**Check** — convert `mad` first (cleanest), then `siaperf run --filter '*Mad*' --repeat 3` with
+`--label before` / `--label after`. Confirm `vfmadd*` appears in the disassembly before reading the
+timing.
 **Risk** — FMA rounds once where `a*b+c` rounds twice. Results change in the last ulp; the fuzz suite's
 `Exact` tier will fail and those functions must move to `Loose`. Do not convert anything whose exact
 rounding is contractual.
 
-### B2. AVX-512 exponent/mantissa instructions for the transcendental set
+### 📊 C2. `vpternlogd` on the NaN-aware `min`/`max` paths
+
+**Hypothesis** — `min`/`max` build a mask with `BitwiseOr(LessThan(x, y), IsNaN(y))` and then
+`ConditionalSelect` — three bitwise ops that `vpternlogd` computes in one.
+**Evidence** — the pattern is visible in `MathFunctionCatalog`'s emitters, and `vpternlogd` is
+**already emitted at 3 Quaternion sites** (10 instructions), so the JIT will select it here — it just
+is not selecting it on the `min`/`max` shape. That makes this a much better bet than it looked before
+the sweep.
+**Check** — rewrite one, verify the disassembly actually contains `vpternlog` (sub-2ns operation: **the
+disassembly is the evidence, not the timing**), then measure.
+**Risk** — medium. `min`/`max` were deliberately routed through `float.MinNumber`/`MaxNumber` to get
+Sia's NaN semantics right — any rewrite must preserve that exactly, and the fuzz suite is the check.
+
+### 💭 C3. AVX-512 exponent/mantissa instructions for the transcendental set
 
 **Hypothesis** — `vgetexpps`/`vgetmantps`/`vscalefps` do in hardware what every `log`/`exp` software
 implementation does by hand in its first and last steps.
 **Evidence** — the host supports `Avx512F` with `.VL`, so these are available on 128- and 256-bit
-operands, not just `zmm`. The ISA report currently shows no AVX-512 mnemonics anywhere.
-**Check** — prototype `exp2` and `log2` behind `Avx512F.IsSupported` with the existing portable path
-as fallback; `siaperf run --filter '*Exp2*|*Log2*' --repeat 3`.
-**Risk** — high. This is the biggest single opportunity and also the one most likely to fail on
-portability grounds: the fallback must stay first-class, and a `Vector512`-only implementation is
-useless in the browser. Follow the portability policy in [ISA-Matrix](ISA-Matrix.md#portability-policy).
+operands, not just `zmm`. None has been observed in any measured path. The related `vfixupimmss` **is**
+already emitted (1 site, scalar form), which is weak evidence that the JIT will cooperate.
+**Check** — prototype `exp2` and `log2` behind `Avx512F.IsSupported` with the existing portable path as
+fallback; `siaperf run --filter '*Exp2*|*Log2*' --repeat 3`.
+**Risk** — high. The biggest single opportunity and the one most likely to fail on portability grounds:
+the fallback must stay first-class, and a `Vector512`-only implementation is useless in the browser.
+Follow the portability policy in [ISA-Matrix](ISA-Matrix.md#portability-policy).
 
-### B3. `vpternlogd` for the NaN-aware min/max/select triples
+### 💭 C4. `vrsqrt14ps` / `vrcp14ps` for `rsqrt` and `rcp`
 
-**Hypothesis** — `min`/`max` currently build a mask with `BitwiseOr(LessThan(x, y), IsNaN(y))` and
-then `ConditionalSelect` — three bitwise ops that `vpternlogd` computes in one.
-**Evidence** — the pattern is visible in `MathFunctionCatalog`'s `min`/`max` emitters; AVX-512F is
-supported on the host.
-**Check** — rewrite one, verify the disassembly actually contains `vpternlog` (this is a sub-2ns
-operation, so **the disassembly is the evidence, not the timing**), then measure.
-**Risk** — medium. `min`/`max` were deliberately routed through `float.MinNumber`/`MaxNumber` to get
-Sia's NaN semantics right — any rewrite must preserve that exactly, and the fuzz suite is the check.
-
-### B4. `vrsqrt14ps` / `vrcp14ps` for `rsqrt` and `rcp`
-
-**Hypothesis** — the AVX-512 14-bit approximations may remove the Newton-Raphson step the 12-bit
-SSE forms require.
-**Evidence** — `rsqrt`/`rcp` are on the physics hot path (`PhysicsFloat3RcpFull`,
-`PhysicsFloat3RsqrtFull` already exist as benchmarks, so this is immediately measurable).
+**Hypothesis** — the AVX-512 14-bit approximations may remove the Newton-Raphson step the 12-bit SSE
+forms require.
+**Evidence** — no `vrsqrt*` or `vrcp*` form has been observed in any measured path.
+`PhysicsFloat3RcpFull` and `PhysicsFloat3RsqrtFull` already exist as benchmarks, so this is immediately
+measurable — but they are not `HighPriority`, so the first sweep did not cover them.
 **Check** — `siaperf run --filter '*Rcp*|*Rsqrt*' --repeat 3` before and after.
-**Risk** — precision changes; and dropping a Newton step is only valid if callers tolerate ~14 bits.
+**Risk** — precision changes; dropping a Newton step is only valid if callers tolerate ~14 bits.
 
-### B5. `vblendmps` opmask selection
+### 💭 C5. `vblendmps` opmask selection
 
 **Hypothesis** — blending under an opmask register instead of a vector mask frees a vector register and
 removes the mask materialisation.
-**Evidence** — `vblendvps` shows up throughout `select()`-shaped code.
+**Evidence** — `vblendvps` appears at 2 sites; `kortestb` and `vpcmpnleud` show the JIT already reaches
+for opmask registers elsewhere, so the encoding is not off the table.
 **Check** — disassembly first; timing second.
 **Risk** — a previous `select()` SIMD rewrite was a **false positive** caused by a loop-invariant mask
-and was reverted. Any new attempt must vary the mask per call.
+and was reverted. Any new attempt must vary the mask per call. `Float3 Select` currently measures 0.92x
+with 3 AVX + 6 scalar instructions against 4 + 6 — there is not much room here.
 
 ---
 
-## C. Known open gaps with a diagnosis
+## D. Known gaps with a diagnosis
 
-### C1. `TransformPoint` / `TransformNormal` shuffle overhead
+### 📊 D1. `TransformPoint` / `TransformNormal` shuffle overhead
 
-**Hypothesis** — after the `mul()` FMA fix and the vector copy-constructor fix, these went from 2.49×
-and 1.40× slower to 1.38× and 0.98×. The residual gap was diagnosed as shuffle overhead, not
-arithmetic, and was judged to need a **new dedicated API** rather than a further micro-optimisation.
-**Evidence** — the diagnosis is recorded but the API was never designed.
-**Check** — design the API (a point/normal transform that avoids the round-trip through the general
-`mul(matrix, vector)` shape), then measure against `Vector3.Transform`/`TransformNormal`.
+**Hypothesis** — after the `mul()` FMA fix and the vector copy-constructor fix these went from 2.49x
+and 1.40x slower to 1.38x and 0.98x. The residual was diagnosed as shuffle overhead, not arithmetic,
+and judged to need a **new dedicated API** rather than further micro-optimisation.
+**Evidence** — the sweep now measures **1.33x** and **1.32x** respectively, and confirms the diagnosis
+from the other side: both Sia and `System.Numerics` emit FMA here (3 and 2 instructions), so the gap is
+*not* arithmetic. Meanwhile the general `Matrix4x4 Transform` — same machinery, no point/normal
+specialisation — is a **0.74x win**. The specialised entry points are the slow ones.
+**Check** — design a point/normal transform that avoids the round-trip through the general
+`mul(matrix, vector)` shape, then measure against `Vector3.Transform`/`TransformNormal`.
 **Risk** — public API surface change. The repo has not shipped a release, so an incompatible change is
 cheap right now — that will not stay true.
 
-### C2. `mul(squareMatrix, rectangularMatrix)` overloads do not exist
+### 📊 D2. `Matrix4x4 Invert` is 1.23x slower and 1.5x larger
 
-**Hypothesis** — `MatrixMultiplicationEmitter.GetSignatures` only emits both-square and both-non-square
-combinations, so mixed shapes are simply missing from the API.
-**Evidence** — noted in the code repo's `CLAUDE.md`; unrelated to the convention fix.
-**Check** — not a performance item; it is an API gap that blocks benchmarking the rectangular shapes.
-**Risk** — none.
+**Hypothesis** — 17.94 ns against 14.58 ns, 1 319 bytes against 854. The baseline emits 3 AVX-512
+instructions here and Sia emits none, which is the one place in the sweep where `System.Numerics`
+reaches an ISA Sia does not.
+**Check** — read both disassemblies; find what the BCL is doing with EVEX that Sia is not.
+**Risk** — low.
 
-### C3. `ceilpow2` vector form — closed, do not retry blindly
+### D3. `ceilpow2` vector form — closed, do not retry blindly
 
 Delegating the per-lane `ceilpow2` to `BitOperations` **regressed** and was reverted: unlike
 `popcount`/`lzcnt`/`tzcnt`, `ceilpow2` is not a single hardware instruction, so the per-lane extract
-and re-pack cost more than the composed SIMD form. Recorded here so the idea is not re-proposed.
+and re-pack cost more than the composed SIMD form. Recorded so the idea is not re-proposed — and see
+A3, which is the same shape from the opposite direction.
+
+### D4. `mul(squareMatrix, rectangularMatrix)` overloads do not exist
+
+`MatrixMultiplicationEmitter.GetSignatures` only emits both-square and both-non-square combinations, so
+mixed shapes are missing from the API. Not a performance item; an API gap that blocks benchmarking the
+rectangular shapes.
 
 ---
 
-## D. Platform
+## E. Platform
 
-### D1. Browser/WASM sweep
+### E1. Browser/WASM sweep
 
 **Hypothesis** — the browser target has different economics: without AOT, **dispatch count dominates
 instruction count**, so an implementation with more instructions but fewer virtual calls wins.
 **Evidence** — earlier WASM work fixed the 4x4 inverse, quaternion conjugate/inverse, and gave
-`transpose()` a portable non-`Sse` fallback for exactly this reason.
-**Check** — `siaperf run --platform browser` against the `Sia.Math.Benchmarks.Browser` project. The
-tracker records `platform` and never mixes it with desktop, but the browser runner is **not yet
+`transpose()` a portable non-`Sse` fallback for exactly this reason. Given A4 — the library is almost
+entirely VEX-128 — the desktop code should map onto WASM SIMD128 cleanly, which makes this cheap to try.
+**Check** — `siaperf run --platform browser` against `Sia.Math.Benchmarks.Browser`. The ledger keeps
+browser and desktop numbers in separate aggregations already, but the browser runner is **not yet
 wired** — `BenchmarkInvocation` only launches the desktop project today.
-**Risk** — none; this is a tooling gap.
+**Risk** — none; a tooling gap.
 
-### D2. No ARM data
+### E2. No ARM data
 
 Every `Arm.*` ISA reports unsupported on the only collection host, so the `AdvSimd` classification path
 in the ingester has never executed. Any claim about ARM performance in this repo is currently

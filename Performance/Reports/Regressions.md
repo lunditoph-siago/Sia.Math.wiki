@@ -2,11 +2,11 @@
 
 # Regressions
 
-Every benchmark whose newest observation is materially slower than its own historical best on the same machine. A single entry here is weak evidence (this host is noisy); re-run the named filter and see whether it survives before treating it as a real regression.
+Every benchmark whose newest observation is materially slower than its own historical best on the same machine and platform. A single entry here is weak evidence (this host is noisy); re-run the named filter and see whether it survives before treating it as a real regression. `Runtime moved` flags rows whose record was set on a different .NET build — codegen changed, so it is not a like-for-like comparison.
 
-_Generated 2026-09-06 20:59 UTC._
+_Generated 2026-09-06 21:47 UTC._
 
-| Component | Operation | Method | Best ever (ns) | Newest (ns) | Δ | Run | Commit |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | — | — |
+| Type | Operation | Impl | Best ever (ns) | Newest (ns) | Δ | Runtime moved | Run | Commit |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — | — | — |
 

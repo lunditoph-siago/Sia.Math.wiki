@@ -4,17 +4,112 @@
 
 What the JIT actually emitted, harvested from BenchmarkDotNet's disassembly export. This is the evidence layer for instruction-set work: it separates "the host supports AVX-512" from "this call site reached it".
 
-_Generated 2026-09-06 20:59 UTC._
+_Generated 2026-09-06 21:47 UTC._
+
+## `b930af2f482b` — 11th Gen Intel Core i5-11400H 2.70GHz
+
+### Host support
+
+**Supported (60)** — `Vector128.IsHardwareAccelerated` · `Vector256.IsHardwareAccelerated` · `Vector512.IsHardwareAccelerated` · `Vector<T>.Count` · `X86.Aes` · `X86.Aes.X64` · `X86.Avx` · `X86.Avx.X64` · `X86.Avx2` · `X86.Avx2.X64` · `X86.Avx512BW` · `X86.Avx512BW.VL` · `X86.Avx512BW.X64` · `X86.Avx512CD` · `X86.Avx512CD.VL` · `X86.Avx512CD.X64` · `X86.Avx512DQ` · `X86.Avx512DQ.VL` · `X86.Avx512DQ.X64` · `X86.Avx512F` · `X86.Avx512F.VL` · `X86.Avx512F.X64` · `X86.Avx512Vbmi` · `X86.Avx512Vbmi.VL` · `X86.Avx512Vbmi.X64` · `X86.Avx512Vbmi2` · `X86.Avx512Vbmi2.VL` · `X86.Avx512Vbmi2.X64` · `X86.Bmi1` · `X86.Bmi1.X64` · `X86.Bmi2` · `X86.Bmi2.X64` · `X86.Fma` · `X86.Fma.X64` · `X86.Gfni` · `X86.Gfni.V256` · `X86.Gfni.V512` · `X86.Gfni.X64` · `X86.Lzcnt` · `X86.Lzcnt.X64` · `X86.Pclmulqdq` · `X86.Pclmulqdq.V256` · `X86.Pclmulqdq.V512` · `X86.Pclmulqdq.X64` · `X86.Popcnt` · `X86.Popcnt.X64` · `X86.Sse` · `X86.Sse.X64` · `X86.Sse2` · `X86.Sse2.X64` · `X86.Sse3` · `X86.Sse3.X64` · `X86.Sse41` · `X86.Sse41.X64` · `X86.Sse42` · `X86.Sse42.X64` · `X86.Ssse3` · `X86.Ssse3.X64` · `X86.X86Base` · `X86.X86Base.X64`
+
+<details><summary>Unsupported (40)</summary>
+
+`Arm.AdvSimd` · `Arm.AdvSimd.Arm64` · `Arm.Aes` · `Arm.Aes.Arm64` · `Arm.ArmBase` · `Arm.ArmBase.Arm64` · `Arm.Crc32` · `Arm.Crc32.Arm64` · `Arm.Dp` · `Arm.Dp.Arm64` · `Arm.Rdm` · `Arm.Rdm.Arm64` · `Arm.Sha1` · `Arm.Sha1.Arm64` · `Arm.Sha256` · `Arm.Sha256.Arm64` · `Arm.Sve` · `Arm.Sve.Arm64` · `Arm.Sve2` · `Arm.Sve2.Arm64` · `Vector64.IsHardwareAccelerated` · `Wasm.PackedSimd` · `X86.Avx10v1` · `X86.Avx10v1.V512` · `X86.Avx10v1.V512.X64` · `X86.Avx10v1.X64` · `X86.Avx10v2` · `X86.Avx10v2.V512` · `X86.Avx10v2.V512.X64` · `X86.Avx10v2.X64` · `X86.AvxVnni` · `X86.AvxVnni.X64` · `X86.AvxVnniInt16` · `X86.AvxVnniInt16.V512` · `X86.AvxVnniInt16.X64` · `X86.AvxVnniInt8` · `X86.AvxVnniInt8.V512` · `X86.AvxVnniInt8.X64` · `X86.X86Serialize` · `X86.X86Serialize.X64`
+
+</details>
 
 ## Emitted instruction families
 
-No disassembly captured yet — runs must keep `[DisassemblyDiagnoser]` enabled on `BenchBase`.
+| Type | Operation | Impl | AVX | AVX2 | AVX512 | BMI | BMI1 | FMA | LZCNT | POPCNT | Scalar |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Float3 | Ceil | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float3 | Ceil | Sys | 4 | · | · | · | · | · | · | · | 1 |
+| Float3 | Floor | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float3 | Floor | Sys | 4 | · | · | · | · | · | · | · | 1 |
+| Float3 | Round | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float3 | Round | Sys | 4 | · | · | · | · | · | · | · | 1 |
+| Float3 | Select | Sia | 3 | · | · | · | · | · | · | · | 6 |
+| Float3 | Select | Sys | 4 | · | · | · | · | · | · | · | 6 |
+| Float3 | Trunc | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float3 | Trunc | Sys | 4 | · | · | · | · | · | · | · | 1 |
+| Float3 | Unlerp | Sia | 6 | · | · | · | · | · | · | · | 1 |
+| Float3 | Unlerp | Sys | 9 | · | · | · | · | · | · | · | 1 |
+| Float4 | Add | Sia | 6 | · | · | · | · | · | · | · | 1 |
+| Float4 | Add | Sys | 5 | · | · | · | · | · | · | · | 1 |
+| Float4 | Ceil | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float4 | Ceil | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Float4 | Exp | Sia | 24 | 1 | 2 | · | · | 5 | · | · | 5 |
+| Float4 | Exp | Sys | 21 | 1 | 2 | · | · | 5 | · | · | 3 |
+| Float4 | Floor | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float4 | Floor | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Float4 | Lerp | Sia | 4 | · | · | · | · | 1 | · | · | 1 |
+| Float4 | Lerp | Sys | 7 | · | · | · | · | 1 | · | · | 1 |
+| Float4 | Round | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float4 | Round | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Float4 | Trunc | Sia | 2 | · | · | · | · | · | · | · | 1 |
+| Float4 | Trunc | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Matrix4x4 | Invert | Sia | 1 | · | · | · | · | · | · | · | 11 |
+| Matrix4x4 | Invert | Sys | 3 | · | 3 | · | · | · | · | · | 12 |
+| Matrix4x4 | Transform | Sia | 12 | · | · | · | · | 3 | · | · | 2 |
+| Matrix4x4 | Transform | Sys | 15 | · | · | · | · | 3 | · | · | 2 |
+| Matrix4x4 | TransformNormal | Sia | 14 | · | · | · | · | 2 | · | · | 2 |
+| Matrix4x4 | TransformNormal | Sys | 12 | · | · | · | · | 2 | · | · | 2 |
+| Matrix4x4 | TransformPoint | Sia | 18 | · | · | · | · | 3 | · | · | 2 |
+| Matrix4x4 | TransformPoint | Sys | 13 | · | · | · | · | 2 | · | · | 2 |
+| Quaternion | CreateFromRotationMatrix | Sia | 49 | · | 2 | · | · | · | · | · | 8 |
+| Quaternion | CreateFromRotationMatrix | Sys | 84 | · | · | · | · | · | · | · | 13 |
+| Quaternion | LookRotationSafe | Sia | 109 | · | 10 | · | · | · | · | · | 27 |
+| Quaternion | LookRotationSafe | Sys | 155 | · | 1 | · | · | · | · | · | 40 |
+| Quaternion | NormalizeSafe | Sia | 9 | · | · | · | · | · | · | · | 14 |
+| Quaternion | NormalizeSafe | Sys | 9 | · | · | · | · | · | · | · | 6 |
+| Quaternion | RotationFromMatrix | Sia | 446 | · | 6 | · | · | 18 | · | · | 269 |
+| Quaternion | RotationFromMatrix | Sys | 84 | · | · | · | · | · | · | · | 13 |
+| UInt2 | Log2 | Sia | 14 | · | · | · | · | · | 2 | · | 3 |
+| UInt2 | Log2 | Sys | 5 | · | · | · | · | · | 2 | · | 6 |
+| UInt2 | RoundUpToPowerOf2 | Sia | 18 | · | · | · | · | · | · | · | 2 |
+| UInt2 | RoundUpToPowerOf2 | Sys | 5 | · | · | 2 | · | · | 2 | · | 6 |
+| UInt3 | IsPow2 | Sia | 4 | · | · | 3 | · | · | · | · | 31 |
+| UInt3 | IsPow2 | Sys | 4 | · | · | 3 | · | · | · | · | 27 |
+| UInt3 | LeadingZeroCount | Sia | 13 | · | · | · | · | · | 3 | · | 4 |
+| UInt3 | LeadingZeroCount | Sys | 6 | · | · | · | · | · | 3 | · | 3 |
+| UInt3 | Log2 | Sia | 16 | · | · | · | · | · | 3 | · | 4 |
+| UInt3 | Log2 | Sys | 6 | · | · | · | · | · | 3 | · | 9 |
+| UInt3 | PopCount | Sia | 13 | · | · | · | · | · | · | 3 | 4 |
+| UInt3 | PopCount | Sys | 6 | · | · | · | · | · | · | 3 | 3 |
+| UInt3 | TrailingZeroCount | Sia | 13 | · | · | · | 3 | · | · | · | 4 |
+| UInt3 | TrailingZeroCount | Sys | 6 | · | · | · | 3 | · | · | · | 3 |
+| UInt4 | IsPow2 | Sia | 5 | · | · | 4 | · | · | · | · | 41 |
+| UInt4 | IsPow2 | Sys | 5 | · | · | 4 | · | · | · | · | 33 |
+| UInt4 | LeadingZeroCount | Sia | 15 | · | · | · | · | · | 4 | · | 4 |
+| UInt4 | LeadingZeroCount | Sys | 7 | · | · | · | · | · | 4 | · | 4 |
+| UInt4 | Log2 | Sia | 18 | · | · | · | · | · | 4 | · | 4 |
+| UInt4 | Log2 | Sys | 7 | · | · | · | · | · | 4 | · | 12 |
 
 ## Notable instructions
 
-Instructions that are either a deliberate win or a known missed opportunity — see [ISA-Matrix](../ISA-Matrix) for what each one buys.
+Instructions that are either a deliberate win or a known missed opportunity — see [ISA-Matrix](../ISA-Matrix.md) for what each one buys.
 
-| Mnemonic | ISA | Call sites | Total | Components |
-| --- | --- | --- | --- | --- |
-| — | — | — | — | — |
+| Mnemonic | ISA | Operands | Call sites | Total | Components |
+| --- | --- | --- | --- | --- | --- |
+| `vinsertps` | AVX | xmm | 15 | 122 | Float3,Matrix4x4,Quaternion |
+| `vpermilps` | AVX | xmm | 4 | 42 | Quaternion |
+| `vmovshdup` | AVX | xmm | 12 | 38 | Float4,Matrix4x4,Quaternion |
+| `vunpckhps` | AVX | xmm | 10 | 29 | Matrix4x4,Quaternion |
+| `vdpps` | AVX | xmm | 6 | 20 | Quaternion |
+| `blsr` | BMI | gpr | 4 | 14 | BitOps |
+| `vpternlogd` | AVX512 | xmm | 3 | 10 | Quaternion |
+| `vshufps` | AVX | xmm | 3 | 3 | Matrix4x4 |
+| `vblendvps` | AVX | xmm | 2 | 2 | Float4 |
+
+## Body-size outliers (5)
+
+Matchups where one side compiled to a body at least 3x smaller than the other, or to two instructions or fewer. Often legitimate — a single intrinsic plus the sink — but a candidate that is much smaller *and* much faster is what dead-code elimination looks like. Read the disassembly before trusting the timing; see [Methodology](../Methodology.md).
+
+| Type | Operation | Class | Baseline instr. | Sia instr. | Ratio |
+| --- | --- | --- | --- | --- | --- |
+| Float4 | Ceil | `Float4Ceil` | 2 | 3 | 1.50x |
+| Float4 | Floor | `Float4Floor` | 2 | 3 | 1.50x |
+| Float4 | Round | `Float4Round` | 2 | 3 | 1.50x |
+| Float4 | Trunc | `Float4Trunc` | 2 | 3 | 1.50x |
+| Quaternion | RotationFromMatrix | `QuaternionRotationFromMatrix` | 97 | 739 | 7.62x |
 

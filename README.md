@@ -18,7 +18,7 @@ repo, and rendered into the report pages below.
 | [Performance/Playbook](Performance/Playbook.md) | The commands: how to collect, re-render, and publish data |
 | [Performance/Methodology](Performance/Methodology.md) | How a number is produced and what makes it trustworthy |
 
-**Design references** (hand-written, stable)
+**Design references** (hand-written, stable) — index at [Performance/](Performance/README.md)
 
 | Page | What it is |
 | --- | --- |

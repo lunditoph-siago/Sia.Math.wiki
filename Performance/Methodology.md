@@ -27,8 +27,13 @@ worthless here.
 
 The defence is structural, in the `v_best` view:
 
-> For each `(machine, benchmark)`, keep `MIN(min_ns)` across **every run that ever measured it**, then
-> compare the candidate's best against the baseline's best.
+> For each `(machine, platform, benchmark)`, keep `MIN(min_ns)` across **every run that ever measured
+> it**, then compare the candidate's best against each baseline's best.
+
+The grouping key is exactly that and nothing more. It does **not** include the benchmark's component or
+operation, because those are labels that get renamed and a rename would split the history in two; the
+views read the current labels from the benchmark registry instead. It does include `platform`, so a
+browser/WASM measurement can never merge into a desktop record.
 
 A best-of-N estimate converges from above towards the true cost of the code, because noise only ever
 *adds* time — it cannot make a routine run faster than its own instruction stream allows. Means, by
@@ -44,6 +49,13 @@ Practical consequences:
   attributed entirely to the second variant.
 - **A single regression row is not a regression.** [Regressions](Reports/Regressions.md) flags anything
   >10% above its own historical best; re-run the named filter before believing it.
+- **Check the `Runtime moved` column.** A record set on a different .NET build is not a like-for-like
+  comparison — codegen changed underneath it. The regression report flags those rows explicitly rather
+  than silently mixing runtimes into one "best ever".
+
+The runtime version is deliberately *not* part of the aggregation key. Including it would restart every
+benchmark's history at each SDK bump; flagging it keeps the history continuous while making the
+discontinuity visible.
 
 ## Verdict bands
 
@@ -64,9 +76,11 @@ These are recorded because each one cost real time in this project.
 
 **Dead-code elimination inside the benchmark.** A benchmark that computes a value and never sinks it
 measures nothing. This has happened in this suite before (a matrix rotation benchmark whose result
-was optimised away entirely). If a `Sia_*` method reports a suspiciously flat sub-nanosecond time,
-check the disassembly export before celebrating — [ISA-Usage](Reports/ISA-Usage.md) will show an
-implausibly small instruction count.
+was optimised away entirely). [ISA-Usage](Reports/ISA-Usage.md) has a **Body-size outliers** section
+for exactly this: it lists matchups where one side compiled to a body at least 3x smaller than the
+other. A candidate that is both much smaller and much faster is the signature. An absolute instruction
+threshold is useless here — half the suite is a single intrinsic plus the sink — which is why the check
+compares the two sides of a matchup against each other instead.
 
 **`ZeroMeasurement` warnings.** BenchmarkDotNet emits these when a method's duration is
 indistinguishable from an empty method. The number is then an artifact of the harness, not of the

@@ -4,6 +4,47 @@
 
 Per-matchup ratio over the last runs that measured it. Use this to tell a real change from noise: a genuine optimisation moves the whole column, a noisy sample moves one cell.
 
-_Generated 2026-09-06 20:59 UTC._
+_Generated 2026-09-06 21:47 UTC._
 
-No runs ingested yet.
+Columns, oldest first:
+
+| # | Run | Started (UTC) | Label | Commit |
+| --- | --- | --- | --- | --- |
+| 1 | `20260906-214614-401073c` | 2026-09-06T21:46:14Z | baseline-2026-09-06 | `401073cd` |
+
+## Ratio (Sia / baseline) by run
+
+| Type | Operation | #1 |
+| --- | --- | --- |
+| Float3 | Ceil | 0.96x |
+| Float3 | Floor | 0.90x |
+| Float3 | Round | 1.08x |
+| Float3 | Select | 0.92x |
+| Float3 | Trunc | 1.01x |
+| Float3 | Unlerp | 0.89x |
+| Float4 | Add | 0.93x |
+| Float4 | Ceil | 1.55x |
+| Float4 | Exp | 1.05x |
+| Float4 | Floor | 1.52x |
+| Float4 | Lerp | 0.64x |
+| Float4 | Round | 1.54x |
+| Float4 | Trunc | 1.54x |
+| Matrix4x4 | Invert | 1.23x |
+| Matrix4x4 | Transform | 0.74x |
+| Matrix4x4 | TransformNormal | 1.32x |
+| Matrix4x4 | TransformPoint | 1.33x |
+| Quaternion | CreateFromRotationMatrix | 3.73x |
+| Quaternion | LookRotationSafe | 0.97x |
+| Quaternion | NormalizeSafe | 0.99x |
+| Quaternion | RotationFromMatrix | 10.06x |
+| UInt2 | Log2 | 1.01x |
+| UInt2 | RoundUpToPowerOf2 | 0.98x |
+| UInt3 | IsPow2 | 1.01x |
+| UInt3 | LeadingZeroCount | 1.29x |
+| UInt3 | Log2 | 1.70x |
+| UInt3 | PopCount | 1.32x |
+| UInt3 | TrailingZeroCount | 1.30x |
+| UInt4 | IsPow2 | 1.70x |
+| UInt4 | LeadingZeroCount | 3.12x |
+| UInt4 | Log2 | 1.94x |
+

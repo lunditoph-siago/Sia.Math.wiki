@@ -4,6 +4,11 @@ The tracking matrix: every component of Sia.Math, what it is measured against, a
 actually measured today. This page is the *plan*; [Reports/Coverage](Reports/Coverage.md) is the
 mechanically-scanned *state*, and [Reports/Leaderboard](Reports/Leaderboard.md) is the current standings.
 
+Note that a component is not fine-grained enough to name a benchmark: `bitops.cs` measures `UInt`,
+`UInt2`, `UInt3` and `UInt4` against the same six operations, so the reports identify a row by its
+**Type** (the concrete type under test) rather than by its component. Component stays the unit of
+navigation and coverage.
+
 Status vocabulary:
 
 | Status | Meaning |

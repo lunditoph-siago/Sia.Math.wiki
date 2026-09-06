@@ -1,0 +1,5414 @@
+{
+  "SchemaVersion": 2,
+  "ToolVersion": "1.0.0\u002B401073cdc186a701757c2f40ef500a2dbf184aa8",
+  "Machine": {
+    "Id": "b930af2f482b",
+    "ProcessorName": "11th Gen Intel Core i5-11400H 2.70GHz",
+    "Architecture": "X64",
+    "PhysicalProcessorCount": 1,
+    "PhysicalCoreCount": 6,
+    "LogicalCoreCount": 12,
+    "OsVersion": "Windows 11 (10.0.26200.9168)",
+    "IsaSupport": {
+      "Wasm.PackedSimd": false,
+      "Arm.AdvSimd": false,
+      "Arm.AdvSimd.Arm64": false,
+      "Arm.Aes": false,
+      "Arm.Aes.Arm64": false,
+      "Arm.ArmBase": false,
+      "Arm.ArmBase.Arm64": false,
+      "Arm.Crc32": false,
+      "Arm.Crc32.Arm64": false,
+      "Arm.Dp": false,
+      "Arm.Dp.Arm64": false,
+      "Arm.Rdm": false,
+      "Arm.Rdm.Arm64": false,
+      "Arm.Sha1": false,
+      "Arm.Sha1.Arm64": false,
+      "Arm.Sha256": false,
+      "Arm.Sha256.Arm64": false,
+      "Arm.Sve": false,
+      "Arm.Sve.Arm64": false,
+      "Arm.Sve2": false,
+      "Arm.Sve2.Arm64": false,
+      "X86.X86Base": true,
+      "X86.X86Base.X64": true,
+      "X86.Aes": true,
+      "X86.Aes.X64": true,
+      "X86.Avx": true,
+      "X86.Avx.X64": true,
+      "X86.Avx2": true,
+      "X86.Avx2.X64": true,
+      "X86.Avx10v1": false,
+      "X86.Avx10v1.X64": false,
+      "X86.Avx10v1.V512": false,
+      "X86.Avx10v1.V512.X64": false,
+      "X86.Avx10v2": false,
+      "X86.Avx10v2.X64": false,
+      "X86.Avx10v2.V512": false,
+      "X86.Avx10v2.V512.X64": false,
+      "X86.AvxVnniInt8": false,
+      "X86.AvxVnniInt8.X64": false,
+      "X86.AvxVnniInt8.V512": false,
+      "X86.AvxVnniInt16": false,
+      "X86.AvxVnniInt16.X64": false,
+      "X86.AvxVnniInt16.V512": false,
+      "X86.Avx512BW": true,
+      "X86.Avx512BW.VL": true,
+      "X86.Avx512BW.X64": true,
+      "X86.Avx512CD": true,
+      "X86.Avx512CD.VL": true,
+      "X86.Avx512CD.X64": true,
+      "X86.Avx512DQ": true,
+      "X86.Avx512DQ.VL": true,
+      "X86.Avx512DQ.X64": true,
+      "X86.Avx512F": true,
+      "X86.Avx512F.VL": true,
+      "X86.Avx512F.X64": true,
+      "X86.Avx512Vbmi": true,
+      "X86.Avx512Vbmi.VL": true,
+      "X86.Avx512Vbmi.X64": true,
+      "X86.Avx512Vbmi2": true,
+      "X86.Avx512Vbmi2.VL": true,
+      "X86.Avx512Vbmi2.X64": true,
+      "X86.AvxVnni": false,
+      "X86.AvxVnni.X64": false,
+      "X86.Bmi1": true,
+      "X86.Bmi1.X64": true,
+      "X86.Bmi2": true,
+      "X86.Bmi2.X64": true,
+      "X86.Fma": true,
+      "X86.Fma.X64": true,
+      "X86.Gfni": true,
+      "X86.Gfni.X64": true,
+      "X86.Gfni.V256": true,
+      "X86.Gfni.V512": true,
+      "X86.Lzcnt": true,
+      "X86.Lzcnt.X64": true,
+      "X86.Pclmulqdq": true,
+      "X86.Pclmulqdq.X64": true,
+      "X86.Pclmulqdq.V256": true,
+      "X86.Pclmulqdq.V512": true,
+      "X86.Popcnt": true,
+      "X86.Popcnt.X64": true,
+      "X86.Sse": true,
+      "X86.Sse.X64": true,
+      "X86.Sse2": true,
+      "X86.Sse2.X64": true,
+      "X86.Sse3": true,
+      "X86.Sse3.X64": true,
+      "X86.Sse41": true,
+      "X86.Sse41.X64": true,
+      "X86.Sse42": true,
+      "X86.Sse42.X64": true,
+      "X86.Ssse3": true,
+      "X86.Ssse3.X64": true,
+      "X86.X86Serialize": false,
+      "X86.X86Serialize.X64": false,
+      "Vector64.IsHardwareAccelerated": false,
+      "Vector128.IsHardwareAccelerated": true,
+      "Vector256.IsHardwareAccelerated": true,
+      "Vector512.IsHardwareAccelerated": true,
+      "Vector\u003CT\u003E.Count": true
+    }
+  },
+  "Run": {
+    "Id": "20260906-214614-401073c",
+    "StartedUtc": "2026-09-06T21:46:14Z",
+    "MachineId": "b930af2f482b",
+    "Label": "baseline-2026-09-06",
+    "RepoCommit": "401073cdc186a701757c2f40ef500a2dbf184aa8",
+    "RepoBranch": "master",
+    "RepoDirty": true,
+    "RuntimeVersion": ".NET 10.0.11 (10.0.1126.37416)",
+    "SdkVersion": "10.0.400",
+    "Configuration": "RELEASE",
+    "BdnVersion": "0.15.0",
+    "Job": "DefaultJob",
+    "Filter": "any:HighPriority",
+    "Platform": "desktop",
+    "Intrinsics": "AVX-512F\u002BCD\u002BBW\u002BDQ\u002BVL\u002BVBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256",
+    "Notes": "first HighPriority sweep; interrupted after 31 of 33 classes"
+  },
+  "Measurements": [
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Ceil",
+      "Method": "Sys_Ceil",
+      "FullName": "Sia.Math.Benchmarks.Float3Ceil.Sys_Ceil",
+      "Parameters": "",
+      "Operation": "Ceil",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.4762602970004082,
+      "MinNs": 0.4611058160662651,
+      "MedianNs": 0.4726910963654518,
+      "P95Ns": 0.4921226389706135,
+      "StdDevNs": 0.011201329245223483,
+      "StdErrNs": 0.0029936811651483874,
+      "ErrorNs": 0.012635824440475256,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 36,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Ceil",
+      "Method": "Sia_Ceil",
+      "FullName": "Sia.Math.Benchmarks.Float3Ceil.Sia_Ceil",
+      "Parameters": "",
+      "Operation": "Ceil",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 13,
+      "MeanNs": 0.4537176484098801,
+      "MinNs": 0.44119488447904587,
+      "MedianNs": 0.452500581741333,
+      "P95Ns": 0.46595312654972076,
+      "StdDevNs": 0.008557617595389711,
+      "StdErrNs": 0.002373456079691573,
+      "ErrorNs": 0.01024808797015375,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 0.95
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Floor",
+      "Method": "Sys_Floor",
+      "FullName": "Sia.Math.Benchmarks.Float3Floor.Sys_Floor",
+      "Parameters": "",
+      "Operation": "Floor",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 0.467646150634839,
+      "MinNs": 0.4570895805954933,
+      "MedianNs": 0.4671318456530571,
+      "P95Ns": 0.4759547486901283,
+      "StdDevNs": 0.006625198947702735,
+      "StdErrNs": 0.0018374995781609445,
+      "ErrorNs": 0.007933939660076123,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 36,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Floor",
+      "Method": "Sia_Floor",
+      "FullName": "Sia.Math.Benchmarks.Float3Floor.Sia_Floor",
+      "Parameters": "",
+      "Operation": "Floor",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 16,
+      "MeanNs": 0.4568941192701459,
+      "MinNs": 0.41189976036548615,
+      "MedianNs": 0.44787945225834846,
+      "P95Ns": 0.5002239253371954,
+      "StdDevNs": 0.0330769183003575,
+      "StdErrNs": 0.008269229575089375,
+      "ErrorNs": 0.03367863039285019,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 0.98
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Round",
+      "Method": "Sys_Round",
+      "FullName": "Sia.Math.Benchmarks.Float3Round.Sys_Round",
+      "Parameters": "",
+      "Operation": "Round",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.4668094962835312,
+      "MinNs": 0.41697006672620773,
+      "MedianNs": 0.4717588424682617,
+      "P95Ns": 0.517814215272665,
+      "StdDevNs": 0.03099087028707793,
+      "StdErrNs": 0.008001808300421806,
+      "ErrorNs": 0.03313112007359492,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 36,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Round",
+      "Method": "Sia_Round",
+      "FullName": "Sia.Math.Benchmarks.Float3Round.Sia_Round",
+      "Parameters": "",
+      "Operation": "Round",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.5513280257582664,
+      "MinNs": 0.4515761509537697,
+      "MedianNs": 0.5599291995167732,
+      "P95Ns": 0.5732663907110691,
+      "StdDevNs": 0.02980154524335651,
+      "StdErrNs": 0.007694725894584442,
+      "ErrorNs": 0.031859659463903754,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 1.19
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Select",
+      "Method": "Sys_Select",
+      "FullName": "Sia.Math.Benchmarks.Float3Select.Sys_Select",
+      "Parameters": "",
+      "Operation": "Select",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 24,
+      "MeanNs": 0.7458401067803303,
+      "MinNs": 0.67264623939991,
+      "MedianNs": 0.7369104772806168,
+      "P95Ns": 0.8312501944601536,
+      "StdDevNs": 0.05133071581510172,
+      "StdErrNs": 0.010477838489900828,
+      "ErrorNs": 0.03947658513444039,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 44,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Select",
+      "Method": "Sia_Select",
+      "FullName": "Sia.Math.Benchmarks.Float3Select.Sia_Select",
+      "Parameters": "",
+      "Operation": "Select",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.6437429785728455,
+      "MinNs": 0.6171327084302902,
+      "MedianNs": 0.6501436233520508,
+      "P95Ns": 0.6730302423238754,
+      "StdDevNs": 0.020783415283842272,
+      "StdErrNs": 0.005366254751442254,
+      "ErrorNs": 0.022218731546738077,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 34,
+      "BdnRatio": 0.87
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Trunc",
+      "Method": "Sys_Trunc",
+      "FullName": "Sia.Math.Benchmarks.Float3Trunc.Sys_Trunc",
+      "Parameters": "",
+      "Operation": "Trunc",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.45992668718099594,
+      "MinNs": 0.43561849743127823,
+      "MedianNs": 0.45891255140304565,
+      "P95Ns": 0.476927999407053,
+      "StdDevNs": 0.012196784544853746,
+      "StdErrNs": 0.003149196227966571,
+      "ErrorNs": 0.013039102468697317,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 36,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Trunc",
+      "Method": "Sia_Trunc",
+      "FullName": "Sia.Math.Benchmarks.Float3Trunc.Sia_Trunc",
+      "Parameters": "",
+      "Operation": "Trunc",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 13,
+      "MeanNs": 0.45340978182279146,
+      "MinNs": 0.44079236686229706,
+      "MedianNs": 0.4523973912000656,
+      "P95Ns": 0.46483833342790604,
+      "StdDevNs": 0.007409118802535309,
+      "StdErrNs": 0.0020549198268111856,
+      "ErrorNs": 0.008872714914324736,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 0.99
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Unlerp",
+      "Method": "Sys_Unlerp",
+      "FullName": "Sia.Math.Benchmarks.Float3Unlerp.Sys_Unlerp",
+      "Parameters": "",
+      "Operation": "Unlerp",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.5250599235296249,
+      "MinNs": 0.4998348653316498,
+      "MedianNs": 0.5186595022678375,
+      "P95Ns": 0.5600166320800781,
+      "StdDevNs": 0.023040542545214062,
+      "StdErrNs": 0.0059490425043465,
+      "ErrorNs": 0.024631737494140406,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 60,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float3",
+      "Component": "Float3",
+      "Subject": "Float3",
+      "BenchClass": "Float3Unlerp",
+      "Method": "Sia_Unlerp",
+      "FullName": "Sia.Math.Benchmarks.Float3Unlerp.Sia_Unlerp",
+      "Parameters": "",
+      "Operation": "Unlerp",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.45042864978313446,
+      "MinNs": 0.4432300105690956,
+      "MedianNs": 0.45110415667295456,
+      "P95Ns": 0.45809775590896606,
+      "StdDevNs": 0.004802795087121255,
+      "StdErrNs": 0.001240076359177828,
+      "ErrorNs": 0.00513447925941706,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 39,
+      "BdnRatio": 0.86
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Add",
+      "Method": "Sys_Add",
+      "FullName": "Sia.Math.Benchmarks.Float4Add.Sys_Add",
+      "Parameters": "",
+      "Operation": "Add",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 0.487065243606384,
+      "MinNs": 0.4799213260412216,
+      "MedianNs": 0.486968457698822,
+      "P95Ns": 0.494609996676445,
+      "StdDevNs": 0.005091479952428404,
+      "StdErrNs": 0.001412122464344428,
+      "ErrorNs": 0.006097250066288379,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 34,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Add",
+      "Method": "Sia_Add",
+      "FullName": "Sia.Math.Benchmarks.Float4Add.Sia_Add",
+      "Parameters": "",
+      "Operation": "Add",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.4638588676850001,
+      "MinNs": 0.4440225660800934,
+      "MedianNs": 0.4629841074347496,
+      "P95Ns": 0.47841597348451614,
+      "StdDevNs": 0.010028964350447967,
+      "StdErrNs": 0.002589467460599524,
+      "ErrorNs": 0.010721571192759932,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 38,
+      "BdnRatio": 0.95
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Ceil",
+      "Method": "Sys_Ceil",
+      "FullName": "Sia.Math.Benchmarks.Float4Ceil.Sys_Ceil",
+      "Parameters": "",
+      "Operation": "Ceil",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.44539328664541245,
+      "MinNs": 0.4343044012784958,
+      "MedianNs": 0.44483160600066185,
+      "P95Ns": 0.46261560171842575,
+      "StdDevNs": 0.009236569329311557,
+      "StdErrNs": 0.0024685769899620157,
+      "ErrorNs": 0.010419448078202664,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 19,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Ceil",
+      "Method": "Sia_Ceil",
+      "FullName": "Sia.Math.Benchmarks.Float4Ceil.Sia_Ceil",
+      "Parameters": "",
+      "Operation": "Ceil",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.6887941222105708,
+      "MinNs": 0.6739869713783264,
+      "MedianNs": 0.6869576871395111,
+      "P95Ns": 0.7042987644672394,
+      "StdDevNs": 0.010968817095101231,
+      "StdErrNs": 0.0029315396791469864,
+      "ErrorNs": 0.012373535684837168,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 1.55
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Exp",
+      "Method": "Sys_Exp",
+      "FullName": "Sia.Math.Benchmarks.Float4Exp.Sys_Exp",
+      "Parameters": "",
+      "Operation": "Exp",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 1.5174702554941177,
+      "MinNs": 1.450226828455925,
+      "MedianNs": 1.5092633664608002,
+      "P95Ns": 1.589355580508709,
+      "StdDevNs": 0.04652044845798877,
+      "StdErrNs": 0.012011528142392734,
+      "ErrorNs": 0.04973318107758223,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 209,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Exp",
+      "Method": "Sia_Exp",
+      "FullName": "Sia.Math.Benchmarks.Float4Exp.Sia_Exp",
+      "Parameters": "",
+      "Operation": "Exp",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 1.5757531176010768,
+      "MinNs": 1.519552618265152,
+      "MedianNs": 1.5709497034549713,
+      "P95Ns": 1.616334281861782,
+      "StdDevNs": 0.024904473901903507,
+      "StdErrNs": 0.006430307511208635,
+      "ErrorNs": 0.026624393170324046,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 233,
+      "BdnRatio": 1.04
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Floor",
+      "Method": "Sys_Floor",
+      "FullName": "Sia.Math.Benchmarks.Float4Floor.Sys_Floor",
+      "Parameters": "",
+      "Operation": "Floor",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.4462568834424019,
+      "MinNs": 0.43647754937410355,
+      "MedianNs": 0.44531915336847305,
+      "P95Ns": 0.4559057764708996,
+      "StdDevNs": 0.007084503610816903,
+      "StdErrNs": 0.0018292109667226784,
+      "ErrorNs": 0.0075737640672085375,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 19,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Floor",
+      "Method": "Sia_Floor",
+      "FullName": "Sia.Math.Benchmarks.Float4Floor.Sia_Floor",
+      "Parameters": "",
+      "Operation": "Floor",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.6732827673355738,
+      "MinNs": 0.6646286696195602,
+      "MedianNs": 0.672120600938797,
+      "P95Ns": 0.6808727979660034,
+      "StdDevNs": 0.005670201011403914,
+      "StdErrNs": 0.0014640396057877206,
+      "ErrorNs": 0.0060617888045749165,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 1.51
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Lerp",
+      "Method": "Sys_Lerp",
+      "FullName": "Sia.Math.Benchmarks.Float4Lerp.Sys_Lerp",
+      "Parameters": "",
+      "Operation": "Lerp",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 0.7014027008643517,
+      "MinNs": 0.6937198340892792,
+      "MedianNs": 0.6998918950557709,
+      "P95Ns": 0.7082713395357132,
+      "StdDevNs": 0.004746641808476342,
+      "StdErrNs": 0.0013164815712863515,
+      "ErrorNs": 0.005684292651997148,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 52,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Lerp",
+      "Method": "Sia_Lerp",
+      "FullName": "Sia.Math.Benchmarks.Float4Lerp.Sia_Lerp",
+      "Parameters": "",
+      "Operation": "Lerp",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.45526699473460513,
+      "MinNs": 0.4415977746248245,
+      "MedianNs": 0.45593250542879105,
+      "P95Ns": 0.46816762536764145,
+      "StdDevNs": 0.00806047800100876,
+      "StdErrNs": 0.0020812064706918786,
+      "ErrorNs": 0.00861713988759273,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 35,
+      "BdnRatio": 0.65
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Round",
+      "Method": "Sys_Round",
+      "FullName": "Sia.Math.Benchmarks.Float4Round.Sys_Round",
+      "Parameters": "",
+      "Operation": "Round",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.4451278331024306,
+      "MinNs": 0.43212901800870895,
+      "MedianNs": 0.44314246624708176,
+      "P95Ns": 0.4597097635269165,
+      "StdDevNs": 0.00807027323056284,
+      "StdErrNs": 0.002156871246172818,
+      "ErrorNs": 0.009103790585527478,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 19,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Round",
+      "Method": "Sia_Round",
+      "FullName": "Sia.Math.Benchmarks.Float4Round.Sia_Round",
+      "Parameters": "",
+      "Operation": "Round",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.6807800134023031,
+      "MinNs": 0.6652776151895523,
+      "MedianNs": 0.6806567311286926,
+      "P95Ns": 0.6917942315340042,
+      "StdDevNs": 0.009782562997755885,
+      "StdErrNs": 0.0025258469049022295,
+      "ErrorNs": 0.010458153201373561,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 1.53
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Trunc",
+      "Method": "Sys_Trunc",
+      "FullName": "Sia.Math.Benchmarks.Float4Trunc.Sys_Trunc",
+      "Parameters": "",
+      "Operation": "Trunc",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.4434346283475558,
+      "MinNs": 0.431959331035614,
+      "MedianNs": 0.4412565380334854,
+      "P95Ns": 0.45311275869607925,
+      "StdDevNs": 0.0062188324066002705,
+      "StdErrNs": 0.0016056956229078558,
+      "ErrorNs": 0.006648309043019896,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 19,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "float4",
+      "Component": "Float4",
+      "Subject": "Float4",
+      "BenchClass": "Float4Trunc",
+      "Method": "Sia_Trunc",
+      "FullName": "Sia.Math.Benchmarks.Float4Trunc.Sia_Trunc",
+      "Parameters": "",
+      "Operation": "Trunc",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.6841169546047846,
+      "MinNs": 0.663318857550621,
+      "MedianNs": 0.6846554577350616,
+      "P95Ns": 0.701131671667099,
+      "StdDevNs": 0.01238988859450529,
+      "StdErrNs": 0.0031990554791922806,
+      "ErrorNs": 0.013245542410410423,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 23,
+      "BdnRatio": 1.54
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4Invert",
+      "Method": "Sys_Invert",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Invert.Sys_Invert",
+      "Parameters": "",
+      "Operation": "Invert",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 14.640276829401651,
+      "MinNs": 14.581376314163208,
+      "MedianNs": 14.631849527359009,
+      "P95Ns": 14.720931649208069,
+      "StdDevNs": 0.04466497193566706,
+      "StdErrNs": 0.011532446164377345,
+      "ErrorNs": 0.04774956413216171,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 33554432,
+      "CodeSizeBytes": 854,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4Invert",
+      "Method": "Sia_Invert",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Invert.Sia_Invert",
+      "Parameters": "",
+      "Operation": "Invert",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 18.025379947253636,
+      "MinNs": 17.943212389945984,
+      "MedianNs": 17.995266616344452,
+      "P95Ns": 18.14844459295273,
+      "StdDevNs": 0.07459287151235003,
+      "StdErrNs": 0.019935783478204572,
+      "ErrorNs": 0.08414558739471978,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 33554432,
+      "CodeSizeBytes": 1319,
+      "BdnRatio": 1.23
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4Transform",
+      "Method": "Sys_Transform",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Transform.Sys_Transform",
+      "Parameters": "",
+      "Operation": "Transform",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.88441401720047,
+      "MinNs": 0.8727662265300751,
+      "MedianNs": 0.8820094168186188,
+      "P95Ns": 0.8996067196130753,
+      "StdDevNs": 0.00970908925097203,
+      "StdErrNs": 0.002506876065057074,
+      "ErrorNs": 0.010379605309545955,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 112,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4Transform",
+      "Method": "Sia_Transform",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Transform.Sia_Transform",
+      "Parameters": "",
+      "Operation": "Transform",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.6546512778316226,
+      "MinNs": 0.6442159414291382,
+      "MedianNs": 0.655200332403183,
+      "P95Ns": 0.6654196418821812,
+      "StdDevNs": 0.006728315283939769,
+      "StdErrNs": 0.001798217898764089,
+      "ErrorNs": 0.007589975158018232,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 92,
+      "BdnRatio": 0.74
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4TransformNormal",
+      "Method": "Sys_TransformNormal",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformNormal.Sys_TransformNormal",
+      "Parameters": "",
+      "Operation": "TransformNormal",
+      "Priority": "LowPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.7094248632589976,
+      "MinNs": 0.6891027092933655,
+      "MedianNs": 0.710676982998848,
+      "P95Ns": 0.7224716246128082,
+      "StdDevNs": 0.010835212959332246,
+      "StdErrNs": 0.0027976399562736377,
+      "ErrorNs": 0.011583499858288625,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 86,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4TransformNormal",
+      "Method": "Sia_TransformNormal",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformNormal.Sia_TransformNormal",
+      "Parameters": "",
+      "Operation": "TransformNormal",
+      "Priority": "LowPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 13,
+      "MeanNs": 0.9258209799344723,
+      "MinNs": 0.9062185883522034,
+      "MedianNs": 0.9272534400224686,
+      "P95Ns": 0.9411586076021194,
+      "StdDevNs": 0.011327619092888763,
+      "StdErrNs": 0.0031417162667950246,
+      "ErrorNs": 0.013565275108677105,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 95,
+      "BdnRatio": 1.31
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4TransformPoint",
+      "Method": "Sys_TransformPoint",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformPoint.Sys_TransformPoint",
+      "Parameters": "",
+      "Operation": "TransformPoint",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 0.707490942799128,
+      "MinNs": 0.6918083876371384,
+      "MedianNs": 0.7012948393821716,
+      "P95Ns": 0.7352800667285919,
+      "StdDevNs": 0.014353817154598145,
+      "StdErrNs": 0.0039810325961183255,
+      "ErrorNs": 0.017189267838641362,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 95,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "matrix4x4",
+      "Component": "Matrix4x4",
+      "Subject": "Matrix4x4",
+      "BenchClass": "Matrix4x4TransformPoint",
+      "Method": "Sia_TransformPoint",
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformPoint.Sia_TransformPoint",
+      "Parameters": "",
+      "Operation": "TransformPoint",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 17,
+      "MeanNs": 0.9429776712375528,
+      "MinNs": 0.9179618209600449,
+      "MedianNs": 0.934542715549469,
+      "P95Ns": 0.9821708500385284,
+      "StdDevNs": 0.026565025773255296,
+      "StdErrNs": 0.006442965130022768,
+      "ErrorNs": 0.02586848131542705,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 126,
+      "BdnRatio": 1.33
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionCreateFromRotationMatrix",
+      "Method": "Sys_CreateFromRotationMatrix",
+      "FullName": "Sia.Math.Benchmarks.QuaternionCreateFromRotationMatrix.Sys_CreateFromRotationMatrix",
+      "Parameters": "",
+      "Operation": "CreateFromRotationMatrix",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 31,
+      "MeanNs": 1.472569473328129,
+      "MinNs": 1.366635039448738,
+      "MedianNs": 1.4692898839712143,
+      "P95Ns": 1.6003098338842392,
+      "StdDevNs": 0.08025803458070169,
+      "StdErrNs": 0.014414768540942272,
+      "ErrorNs": 0.05255564980234239,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 551,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionCreateFromRotationMatrix",
+      "Method": "Sia_CreateFromRotationMatrix",
+      "FullName": "Sia.Math.Benchmarks.QuaternionCreateFromRotationMatrix.Sia_CreateFromRotationMatrix",
+      "Parameters": "",
+      "Operation": "CreateFromRotationMatrix",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 24,
+      "MeanNs": 5.382056192805369,
+      "MinNs": 5.101092904806137,
+      "MedianNs": 5.4028477519750595,
+      "P95Ns": 5.64073633402586,
+      "StdDevNs": 0.17256877893752479,
+      "StdErrNs": 0.0352254544943404,
+      "ErrorNs": 0.1327163665087518,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 323,
+      "BdnRatio": 3.67
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionLookRotationSafe",
+      "Method": "Sys_LookRotationSafe",
+      "FullName": "Sia.Math.Benchmarks.QuaternionLookRotationSafe.Sys_LookRotationSafe",
+      "Parameters": "",
+      "Operation": "LookRotationSafe",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 28.464231888453167,
+      "MinNs": 27.870625257492065,
+      "MedianNs": 28.450578451156616,
+      "P95Ns": 29.188580811023712,
+      "StdDevNs": 0.4882369759691397,
+      "StdErrNs": 0.12606224512874326,
+      "ErrorNs": 0.5219549410959001,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 33554432,
+      "CodeSizeBytes": 1187,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionLookRotationSafe",
+      "Method": "Sia_LookRotationSafe",
+      "FullName": "Sia.Math.Benchmarks.QuaternionLookRotationSafe.Sia_LookRotationSafe",
+      "Parameters": "",
+      "Operation": "LookRotationSafe",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 23,
+      "MeanNs": 28.679959152055822,
+      "MinNs": 27.146542072296143,
+      "MedianNs": 28.799182176589966,
+      "P95Ns": 29.702807068824768,
+      "StdDevNs": 0.7385312341075216,
+      "StdErrNs": 0.15399440754277818,
+      "ErrorNs": 0.583966915959427,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 16777216,
+      "CodeSizeBytes": 798,
+      "BdnRatio": 1.01
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionNormalizeSafe",
+      "Method": "Sys_NormalizeSafe",
+      "FullName": "Sia.Math.Benchmarks.QuaternionNormalizeSafe.Sys_NormalizeSafe",
+      "Parameters": "",
+      "Operation": "NormalizeSafe",
+      "Priority": "LowPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 1.4150468489298453,
+      "MinNs": 1.3945028185844421,
+      "MedianNs": 1.4119572937488556,
+      "P95Ns": 1.4376898854970932,
+      "StdDevNs": 0.01388699792406595,
+      "StdErrNs": 0.003851560236729366,
+      "ErrorNs": 0.016630233213954376,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 72,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionNormalizeSafe",
+      "Method": "Sia_NormalizeSafe",
+      "FullName": "Sia.Math.Benchmarks.QuaternionNormalizeSafe.Sia_NormalizeSafe",
+      "Parameters": "",
+      "Operation": "NormalizeSafe",
+      "Priority": "LowPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 12,
+      "MeanNs": 1.4050178229808807,
+      "MinNs": 1.3870347291231155,
+      "MedianNs": 1.403682492673397,
+      "P95Ns": 1.4260686933994293,
+      "StdDevNs": 0.013634092407409511,
+      "StdErrNs": 0.003935823460787058,
+      "ErrorNs": 0.017463167370169924,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 129,
+      "BdnRatio": 0.99
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionRotationFromMatrix",
+      "Method": "Sys_RotationFromMatrix",
+      "FullName": "Sia.Math.Benchmarks.QuaternionRotationFromMatrix.Sys_RotationFromMatrix",
+      "Parameters": "",
+      "Operation": "RotationFromMatrix",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 1.3769170126089683,
+      "MinNs": 1.3616304844617844,
+      "MedianNs": 1.3784408569335938,
+      "P95Ns": 1.3914316147565842,
+      "StdDevNs": 0.01081873840546961,
+      "StdErrNs": 0.003000578158211708,
+      "ErrorNs": 0.012955870213815559,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 551,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionRotationFromMatrix",
+      "Method": "Sia_RotationFromMatrix",
+      "FullName": "Sia.Math.Benchmarks.QuaternionRotationFromMatrix.Sia_RotationFromMatrix",
+      "Parameters": "",
+      "Operation": "RotationFromMatrix",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 12,
+      "MeanNs": 13.810611267884573,
+      "MinNs": 13.702166080474854,
+      "MedianNs": 13.778352737426758,
+      "P95Ns": 13.9979587495327,
+      "StdDevNs": 0.10480496048979564,
+      "StdErrNs": 0.030254586075595804,
+      "ErrorNs": 0.13423897327134895,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 33554432,
+      "CodeSizeBytes": 4213,
+      "BdnRatio": 10.03
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt2",
+      "BenchClass": "UInt2Log2",
+      "Method": "Sys_Log2",
+      "FullName": "Sia.Math.Benchmarks.UInt2Log2.Sys_Log2",
+      "Parameters": "",
+      "Operation": "Log2",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.7039513438940048,
+      "MinNs": 0.68235844373703,
+      "MedianNs": 0.700705498456955,
+      "P95Ns": 0.7291068136692047,
+      "StdDevNs": 0.015984293541134627,
+      "StdErrNs": 0.004127126845713679,
+      "ErrorNs": 0.017088179315304146,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 57,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt2",
+      "BenchClass": "UInt2Log2",
+      "Method": "Sia_Log2",
+      "FullName": "Sia.Math.Benchmarks.UInt2Log2.Sia_Log2",
+      "Parameters": "",
+      "Operation": "Log2",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 13,
+      "MeanNs": 0.7174295015059985,
+      "MinNs": 0.6906069815158844,
+      "MedianNs": 0.7173705846071243,
+      "P95Ns": 0.7378264516592026,
+      "StdDevNs": 0.013519625264176407,
+      "StdErrNs": 0.003749669393465109,
+      "ErrorNs": 0.016190289819147198,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 97,
+      "BdnRatio": 1.02
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt2",
+      "BenchClass": "UInt2RoundUpToPowerOf2",
+      "Method": "Sys_RoundUpToPowerOf2",
+      "FullName": "Sia.Math.Benchmarks.UInt2RoundUpToPowerOf2.Sys_RoundUpToPowerOf2",
+      "Parameters": "",
+      "Operation": "RoundUpToPowerOf2",
+      "Priority": "LowPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.7088617732127508,
+      "MinNs": 0.6911441683769226,
+      "MedianNs": 0.7059145718812943,
+      "P95Ns": 0.7216563448309898,
+      "StdDevNs": 0.010988473364461094,
+      "StdErrNs": 0.0028372116227201065,
+      "ErrorNs": 0.011747344527309387,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 81,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt2",
+      "BenchClass": "UInt2RoundUpToPowerOf2",
+      "Method": "Sia_RoundUpToPowerOf2",
+      "FullName": "Sia.Math.Benchmarks.UInt2RoundUpToPowerOf2.Sia_RoundUpToPowerOf2",
+      "Parameters": "",
+      "Operation": "RoundUpToPowerOf2",
+      "Priority": "LowPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.6965919264725277,
+      "MinNs": 0.6789449602365494,
+      "MedianNs": 0.6922002881765366,
+      "P95Ns": 0.7221410237252712,
+      "StdDevNs": 0.013700542102880806,
+      "StdErrNs": 0.0036616238972893827,
+      "ErrorNs": 0.015455098315689907,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 102,
+      "BdnRatio": 0.98
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3IsPow2",
+      "Method": "Sys_IsPow2",
+      "FullName": "Sia.Math.Benchmarks.UInt3IsPow2.Sys_IsPow2",
+      "Parameters": "",
+      "Operation": "IsPow2",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.708186998963356,
+      "MinNs": 0.6910588592290878,
+      "MedianNs": 0.7066857069730759,
+      "P95Ns": 0.7244153320789337,
+      "StdDevNs": 0.010890739809939192,
+      "StdErrNs": 0.002811976927451508,
+      "ErrorNs": 0.011642861429542543,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 111,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3IsPow2",
+      "Method": "Sia_IsPow2",
+      "FullName": "Sia.Math.Benchmarks.UInt3IsPow2.Sia_IsPow2",
+      "Parameters": "",
+      "Operation": "IsPow2",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.7196182509263357,
+      "MinNs": 0.6993386894464493,
+      "MedianNs": 0.7142547518014908,
+      "P95Ns": 0.7392942905426025,
+      "StdDevNs": 0.01381069448826624,
+      "StdErrNs": 0.003565905983507581,
+      "ErrorNs": 0.014764470089156285,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 133,
+      "BdnRatio": 1.02
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3LeadingZeroCount",
+      "Method": "Sys_LeadingZeroCount",
+      "FullName": "Sia.Math.Benchmarks.UInt3LeadingZeroCount.Sys_LeadingZeroCount",
+      "Parameters": "",
+      "Operation": "LeadingZeroCount",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.7086930423974991,
+      "MinNs": 0.6928596645593643,
+      "MedianNs": 0.7036536931991577,
+      "P95Ns": 0.7255902141332626,
+      "StdDevNs": 0.01171670580495148,
+      "StdErrNs": 0.0030252404303325897,
+      "ErrorNs": 0.01252586917679089,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 57,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3LeadingZeroCount",
+      "Method": "Sia_LeadingZeroCount",
+      "FullName": "Sia.Math.Benchmarks.UInt3LeadingZeroCount.Sia_LeadingZeroCount",
+      "Parameters": "",
+      "Operation": "LeadingZeroCount",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.9086790929238001,
+      "MinNs": 0.8927568793296814,
+      "MedianNs": 0.90908482670784,
+      "P95Ns": 0.9201868996024132,
+      "StdDevNs": 0.007792728790489552,
+      "StdErrNs": 0.00201207392180514,
+      "ErrorNs": 0.008330899741344855,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 97,
+      "BdnRatio": 1.28
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3Log2",
+      "Method": "Sys_Log2",
+      "FullName": "Sia.Math.Benchmarks.UInt3Log2.Sys_Log2",
+      "Parameters": "",
+      "Operation": "Log2",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.7220723533204624,
+      "MinNs": 0.6874937564134598,
+      "MedianNs": 0.7115988060832024,
+      "P95Ns": 0.7630730606615543,
+      "StdDevNs": 0.024556405203137677,
+      "StdErrNs": 0.006562975351495296,
+      "ErrorNs": 0.027701214582933197,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 75,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3Log2",
+      "Method": "Sia_Log2",
+      "FullName": "Sia.Math.Benchmarks.UInt3Log2.Sia_Log2",
+      "Parameters": "",
+      "Operation": "Log2",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 1.1851397209933825,
+      "MinNs": 1.1688526719808578,
+      "MedianNs": 1.1858327314257622,
+      "P95Ns": 1.199457198381424,
+      "StdDevNs": 0.008896359755604065,
+      "StdErrNs": 0.0023776521567824547,
+      "ErrorNs": 0.010035669657604062,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 115,
+      "BdnRatio": 1.64
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3PopCount",
+      "Method": "Sys_PopCount",
+      "FullName": "Sia.Math.Benchmarks.UInt3PopCount.Sys_PopCount",
+      "Parameters": "",
+      "Operation": "PopCount",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.7001859002879688,
+      "MinNs": 0.6754033267498016,
+      "MedianNs": 0.7003070786595345,
+      "P95Ns": 0.7236574031412601,
+      "StdDevNs": 0.016745211020652125,
+      "StdErrNs": 0.004475345893465103,
+      "ErrorNs": 0.01888968193358825,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 57,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3PopCount",
+      "Method": "Sia_PopCount",
+      "FullName": "Sia.Math.Benchmarks.UInt3PopCount.Sia_PopCount",
+      "Parameters": "",
+      "Operation": "PopCount",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.9020369748274485,
+      "MinNs": 0.8889947086572647,
+      "MedianNs": 0.9011648595333099,
+      "P95Ns": 0.9146580472588539,
+      "StdDevNs": 0.009066840333793333,
+      "StdErrNs": 0.002341048107700218,
+      "ErrorNs": 0.009693002261774945,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 97,
+      "BdnRatio": 1.29
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3TrailingZeroCount",
+      "Method": "Sys_TrailingZeroCount",
+      "FullName": "Sia.Math.Benchmarks.UInt3TrailingZeroCount.Sys_TrailingZeroCount",
+      "Parameters": "",
+      "Operation": "TrailingZeroCount",
+      "Priority": "HighPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.704700251420339,
+      "MinNs": 0.6831411272287369,
+      "MedianNs": 0.6998468190431595,
+      "P95Ns": 0.7314414158463478,
+      "StdDevNs": 0.016524042182414926,
+      "StdErrNs": 0.004266489345634791,
+      "ErrorNs": 0.01766520335103359,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 57,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt3",
+      "BenchClass": "UInt3TrailingZeroCount",
+      "Method": "Sia_TrailingZeroCount",
+      "FullName": "Sia.Math.Benchmarks.UInt3TrailingZeroCount.Sia_TrailingZeroCount",
+      "Parameters": "",
+      "Operation": "TrailingZeroCount",
+      "Priority": "HighPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.909398173292478,
+      "MinNs": 0.8910875767469406,
+      "MedianNs": 0.9054902940988541,
+      "P95Ns": 0.9261659532785416,
+      "StdDevNs": 0.01098930436429206,
+      "StdErrNs": 0.0028374261859538423,
+      "ErrorNs": 0.011748232916532595,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 97,
+      "BdnRatio": 1.29
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt4",
+      "BenchClass": "UInt4IsPow2",
+      "Method": "Sys_IsPow2",
+      "FullName": "Sia.Math.Benchmarks.UInt4IsPow2.Sys_IsPow2",
+      "Parameters": "",
+      "Operation": "IsPow2",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.7091441998879114,
+      "MinNs": 0.6975192576646805,
+      "MedianNs": 0.7096614688634872,
+      "P95Ns": 0.7196275517344475,
+      "StdDevNs": 0.007487647381174175,
+      "StdErrNs": 0.0019333022406374104,
+      "ErrorNs": 0.008004749210216856,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 130,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt4",
+      "BenchClass": "UInt4IsPow2",
+      "Method": "Sia_IsPow2",
+      "FullName": "Sia.Math.Benchmarks.UInt4IsPow2.Sia_IsPow2",
+      "Parameters": "",
+      "Operation": "IsPow2",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 1.20126304349729,
+      "MinNs": 1.1846020817756653,
+      "MedianNs": 1.2024082243442535,
+      "P95Ns": 1.2155920825898647,
+      "StdDevNs": 0.01053287812209624,
+      "StdErrNs": 0.0028150300878236455,
+      "ErrorNs": 0.011881768305353962,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 168,
+      "BdnRatio": 1.69
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt4",
+      "BenchClass": "UInt4LeadingZeroCount",
+      "Method": "Sys_LeadingZeroCount",
+      "FullName": "Sia.Math.Benchmarks.UInt4LeadingZeroCount.Sys_LeadingZeroCount",
+      "Parameters": "",
+      "Operation": "LeadingZeroCount",
+      "Priority": "LowPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.4892066387193544,
+      "MinNs": 0.4701618105173111,
+      "MedianNs": 0.48275263980031013,
+      "P95Ns": 0.519345048815012,
+      "StdDevNs": 0.01630676694948424,
+      "StdErrNs": 0.004358166786495634,
+      "ErrorNs": 0.018395088641224574,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 69,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt4",
+      "BenchClass": "UInt4LeadingZeroCount",
+      "Method": "Sia_LeadingZeroCount",
+      "FullName": "Sia.Math.Benchmarks.UInt4LeadingZeroCount.Sia_LeadingZeroCount",
+      "Parameters": "",
+      "Operation": "LeadingZeroCount",
+      "Priority": "LowPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 1.486009731888771,
+      "MinNs": 1.465979591012001,
+      "MedianNs": 1.486092433333397,
+      "P95Ns": 1.4981180056929588,
+      "StdDevNs": 0.010065974877905504,
+      "StdErrNs": 0.0025990235376980165,
+      "ErrorNs": 0.01076113769146823,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 113,
+      "BdnRatio": 3.04
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt4",
+      "BenchClass": "UInt4Log2",
+      "Method": "Sys_Log2",
+      "FullName": "Sia.Math.Benchmarks.UInt4Log2.Sys_Log2",
+      "Parameters": "",
+      "Operation": "Log2",
+      "Priority": "LowPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.9071943908929825,
+      "MinNs": 0.8816402405500412,
+      "MedianNs": 0.90169757604599,
+      "P95Ns": 0.9349498897790909,
+      "StdDevNs": 0.017727946235034705,
+      "StdErrNs": 0.004577336035383326,
+      "ErrorNs": 0.01895224980552005,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 93,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "bitops",
+      "Component": "BitOps",
+      "Subject": "UInt4",
+      "BenchClass": "UInt4Log2",
+      "Method": "Sia_Log2",
+      "FullName": "Sia.Math.Benchmarks.UInt4Log2.Sia_Log2",
+      "Parameters": "",
+      "Operation": "Log2",
+      "Priority": "LowPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 1.7644822331411498,
+      "MinNs": 1.7076753079891205,
+      "MedianNs": 1.768437772989273,
+      "P95Ns": 1.8105456419289112,
+      "StdDevNs": 0.038858909896427735,
+      "StdErrNs": 0.010385480518282275,
+      "ErrorNs": 0.0438353656650962,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 131,
+      "BdnRatio": 1.95
+    }
+  ],
+  "Instructions": [
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Ceil.Sia_Ceil",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Ceil.Sys_Ceil",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Floor.Sia_Floor",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Floor.Sys_Floor",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Round.Sia_Round",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Round.Sys_Round",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Select.Sia_Select",
+      "Instructions": [
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "cmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Select.Sys_Select",
+      "Instructions": [
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "cmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Trunc.Sia_Trunc",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Trunc.Sys_Trunc",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Unlerp.Sia_Unlerp",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float3Unlerp.Sys_Unlerp",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Add.Sia_Add",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Add.Sys_Add",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Ceil.Sia_Ceil",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Ceil.Sys_Ceil",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Exp.Sia_Exp",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastsd",
+          "OperandShape": "ymm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd213pd",
+          "OperandShape": "ymm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmulpd",
+          "OperandShape": "ymm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vandps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsubpd",
+          "OperandShape": "ymm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "kortestb",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddpd",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vblendvps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpnltps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtpd2ps",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtps2pd",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd231pd",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpaddq",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpcmpnleud",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpsllq",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vzeroupper",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Exp.Sys_Exp",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastsd",
+          "OperandShape": "ymm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd213pd",
+          "OperandShape": "ymm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmulpd",
+          "OperandShape": "ymm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vandps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsubpd",
+          "OperandShape": "ymm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "kortestb",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddpd",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vblendvps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpnltps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtpd2ps",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtps2pd",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd231pd",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpaddq",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpcmpnleud",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpsllq",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vzeroupper",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Floor.Sia_Floor",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Floor.Sys_Floor",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Lerp.Sia_Lerp",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Lerp.Sys_Lerp",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Round.Sia_Round",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Round.Sys_Round",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Trunc.Sia_Trunc",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Float4Trunc.Sys_Trunc",
+      "Instructions": [
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vroundps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Invert.Sia_Invert",
+      "Instructions": [
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "cmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Invert.Sys_Invert",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovdqu32",
+          "OperandShape": "zmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "nop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vzeroupper",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Transform.Sia_Transform",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4Transform.Sys_Transform",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformNormal.Sia_TransformNormal",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformNormal.Sys_TransformNormal",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformPoint.Sia_TransformPoint",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.Matrix4x4TransformPoint.Sys_TransformPoint",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionCreateFromRotationMatrix.Sia_CreateFromRotationMatrix",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpand",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpxord",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "and",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "sar",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpandd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpor",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpternlogd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionCreateFromRotationMatrix.Sys_CreateFromRotationMatrix",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 16
+        },
+        {
+          "Mnemonic": "vmulss",
+          "OperandShape": "xmm",
+          "Count": 16
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 13
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vsubss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jb",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionLookRotationSafe.Sia_LookRotationSafe",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 14
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 13
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "vfixupimmss",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "and",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vrangess",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpand",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpandd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpxord",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "sar",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpor",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpternlogd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "seta",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionLookRotationSafe.Sys_LookRotationSafe",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 29
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 23
+        },
+        {
+          "Mnemonic": "vmulss",
+          "OperandShape": "xmm",
+          "Count": 16
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vsubss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jb",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "nop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "seta",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovdqu32",
+          "OperandShape": "zmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "ymm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionNormalizeSafe.Sia_NormalizeSafe",
+      "Instructions": [
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionNormalizeSafe.Sys_NormalizeSafe",
+      "Instructions": [
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionRotationFromMatrix.Sia_RotationFromMatrix",
+      "Instructions": [
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 78
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 57
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 55
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 44
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 40
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 34
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 30
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 29
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 27
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 25
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 22
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 20
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 20
+        },
+        {
+          "Mnemonic": "jne",
+          "OperandShape": "gpr",
+          "Count": 17
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 16
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 14
+        },
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 14
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 13
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 10
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 10
+        },
+        {
+          "Mnemonic": "and",
+          "OperandShape": "gpr",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vorps",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vfmadd132ps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpternlogd",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "seta",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "sar",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovdqu32",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmulss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vpand",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vpxord",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovdqa32",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovdqu32",
+          "OperandShape": "ymm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "ja",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmaxss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpandd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpandn",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpor",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsubss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "ymm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "cmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "nop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovddup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovdqu",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpxor",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vzeroupper",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionRotationFromMatrix.Sys_RotationFromMatrix",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 16
+        },
+        {
+          "Mnemonic": "vmulss",
+          "OperandShape": "xmm",
+          "Count": 16
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 13
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vsubss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jb",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt2Log2.Sia_Log2",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpaddd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpsubd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt2Log2.Sys_Log2",
+      "Instructions": [
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "or",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt2RoundUpToPowerOf2.Sia_RoundUpToPowerOf2",
+      "Instructions": [
+        {
+          "Mnemonic": "vpor",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vpsrld",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vpaddd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtusi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpcmpeqd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt2RoundUpToPowerOf2.Sys_RoundUpToPowerOf2",
+      "Instructions": [
+        {
+          "Mnemonic": "dec",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "shrx",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtusi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3IsPow2.Sia_IsPow2",
+      "Instructions": [
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "blsr",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "cmovne",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "or",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3IsPow2.Sys_IsPow2",
+      "Instructions": [
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "blsr",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jne",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "setne",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3LeadingZeroCount.Sia_LeadingZeroCount",
+      "Instructions": [
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3LeadingZeroCount.Sys_LeadingZeroCount",
+      "Instructions": [
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3Log2.Sia_Log2",
+      "Instructions": [
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpaddd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpsubd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3Log2.Sys_Log2",
+      "Instructions": [
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "or",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3PopCount.Sia_PopCount",
+      "Instructions": [
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "popcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3PopCount.Sys_PopCount",
+      "Instructions": [
+        {
+          "Mnemonic": "popcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3TrailingZeroCount.Sia_TrailingZeroCount",
+      "Instructions": [
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "tzcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt3TrailingZeroCount.Sys_TrailingZeroCount",
+      "Instructions": [
+        {
+          "Mnemonic": "tzcnt",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt4IsPow2.Sia_IsPow2",
+      "Instructions": [
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "blsr",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "or",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "cmovne",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt4IsPow2.Sys_IsPow2",
+      "Instructions": [
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "blsr",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "jne",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "setne",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt4LeadingZeroCount.Sia_LeadingZeroCount",
+      "Instructions": [
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt4LeadingZeroCount.Sys_LeadingZeroCount",
+      "Instructions": [
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt4Log2.Sia_Log2",
+      "Instructions": [
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpinsrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpaddd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpsubd",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.UInt4Log2.Sys_Log2",
+      "Instructions": [
+        {
+          "Mnemonic": "lzcnt",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "or",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpextrd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcvtsi2ss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.float3.get_x",
+      "Instructions": [
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.float3.get_y",
+      "Instructions": [
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.float3.get_z",
+      "Instructions": [
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.float4.get_x",
+      "Instructions": [
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

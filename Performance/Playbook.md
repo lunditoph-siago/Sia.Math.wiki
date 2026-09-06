@@ -118,9 +118,18 @@ do not need requesting.
 siaperf rebuild
 ```
 
-That deletes the file and replays every shard in `data/runs/`. Use it after a merge conflict on the
-binary, after hand-editing anything, or when the schema version changes. A malformed shard is skipped
-with a warning rather than aborting the import.
+That deletes the file and replays every shard in `data/runs/`. An unreadable shard is skipped with a
+warning rather than aborting the import; a shard written by a *newer* `siaperf` is skipped too, rather
+than imported with fields this build would silently drop.
+
+Run it after:
+
+- a merge conflict on the binary `perf.db`;
+- hand-editing anything under `data/`;
+- a schema version bump;
+- **any change to instruction classification** — `isa` and `notable` are derived on insert, not stored
+  in the shard, so a fix to `IsaClassifier` reaches every historical run through `rebuild` alone. No
+  benchmark has to be re-measured.
 
 ## Two machines at once
 
@@ -173,3 +182,10 @@ BenchmarkDotNet writes no `*-asm.md` and the instruction evidence layer is empty
 **A benchmark shows up under the wrong operation** — the scanner takes the *last* `[BenchmarkCategory]`
 as the operation and treats earlier ones as group tags. `[BenchmarkCategory("Physics", "PlaneConstruct")]`
 is right; `[BenchmarkCategory("PlaneConstruct", "Physics")]` is not.
+
+**"cannot pull with rebase: You have unstaged changes"** — should not happen any more; the pull uses
+`--autostash`. If it does, the wiki has changes that are not from the tracker; commit or stash them.
+
+**A row's Type column shows the whole class name** — `Subject` is the class name with the operation
+suffix stripped, so it only works when the class is named `<Type><Operation>` (`UInt4Log2`). A class
+whose name does not end with its operation keeps its full name, which is still unique but noisier.

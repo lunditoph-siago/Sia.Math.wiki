@@ -46,6 +46,11 @@ export carries full-precision statistics but no categories, the CSV carries cate
 the native code size but rounds the timings, and the disassembly export carries neither but is the only
 source for what instructions were emitted.
 
+The disassembly is stored **unclassified** — a shard keeps the mnemonic and its operand shape, nothing
+more. Which instruction-set family that belongs to is an interpretation, and interpretations live in
+code. Improving the classifier and running `siaperf rebuild` therefore reclassifies every historical
+run without re-measuring anything.
+
 ## Why shards *and* a database
 
 `data/runs/<run-id>.json` is append-only and one file per run, so two machines collecting concurrently
@@ -72,3 +77,6 @@ ever conflicts or corrupts, `siaperf rebuild` throws it away and regenerates it 
 - **Timings are only compared within one `machine_id`.** The id hashes CPU model, architecture and
   core counts, deliberately ignoring OS build numbers so a Windows patch does not orphan history.
 - **The tracker never edits the benchmark suite.** Coverage gaps are reported, not silently filled.
+- **Several baselines per benchmark are supported.** `role` is `candidate` only for the `Sia_` method
+  prefix; every other prefix is a baseline, and the scoreboard emits one row per baseline provider. A
+  second competitor can be added without a schema change.

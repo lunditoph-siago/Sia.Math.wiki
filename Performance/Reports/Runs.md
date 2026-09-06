@@ -4,9 +4,9 @@
 
 The run ledger. Every row corresponds to one `data/runs/<id>.json` shard, which is the raw record the database is rebuilt from.
 
-_Generated 2026-09-06 20:59 UTC._
+_Generated 2026-09-06 21:47 UTC._
 
-| Run | Started (UTC) | Machine | Label | Commit | Dirty | Job | Filter | Benchmarks | Platform |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | — | — | — | — |
+| Run | Started (UTC) | Machine | Platform | Label | Commit | Dirty | Job | Filter | Benchmarks | siaperf |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `20260906-214614-401073c` | 2026-09-06T21:46:14Z | `b930af2f482b` | desktop | baseline-2026-09-06 | `401073cd` | yes | DefaultJob | `any:HighPriority` | 62 | 1.0.0 |
 

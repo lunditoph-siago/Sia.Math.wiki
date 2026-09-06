@@ -4,5 +4,55 @@
 
 Best-of-all-runs (`MIN(min_ns)`) for Sia against its baseline, per machine. Taking each side's own best observation cancels most of the host's run-to-run variance, so this — not any single run — is the number to act on. Sorted worst first: the top of each table is the current optimisation backlog.
 
-_Generated 2026-09-06 20:59 UTC._
+_Generated 2026-09-06 21:47 UTC._
+
+## `b930af2f482b` — 11th Gen Intel Core i5-11400H 2.70GHz · desktop
+
+**31 matchups** · 🟢 3 faster · ⚪ 12 parity · 🟠 16 slower · geometric-mean ratio **1.32x**
+
+### Opportunities — Sia slower than baseline
+
+| Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Samples |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Quaternion | RotationFromMatrix | Normal | 1.3616 | 13.70 | 10.06x | 🔴 much slower | 1/1 |
+| Quaternion | CreateFromRotationMatrix | HighPriority | 1.3666 | 5.1011 | 3.73x | 🔴 much slower | 1/1 |
+| UInt4 | LeadingZeroCount | LowPriority | 0.4702 | 1.4660 | 3.12x | 🔴 much slower | 1/1 |
+| UInt4 | Log2 | LowPriority | 0.8816 | 1.7077 | 1.94x | 🟠 slower | 1/1 |
+| UInt3 | Log2 | HighPriority | 0.6875 | 1.1689 | 1.70x | 🟠 slower | 1/1 |
+| UInt4 | IsPow2 | Normal | 0.6975 | 1.1846 | 1.70x | 🟠 slower | 1/1 |
+| Float4 | Ceil | Normal | 0.4343 | 0.6740 | 1.55x | 🟠 slower | 1/1 |
+| Float4 | Round | HighPriority | 0.4321 | 0.6653 | 1.54x | 🟠 slower | 1/1 |
+| Float4 | Trunc | HighPriority | 0.4320 | 0.6633 | 1.54x | 🟠 slower | 1/1 |
+| Float4 | Floor | HighPriority | 0.4365 | 0.6646 | 1.52x | 🟠 slower | 1/1 |
+| Matrix4x4 | TransformPoint | HighPriority | 0.6918 | 0.9180 | 1.33x | 🟠 slower | 1/1 |
+| UInt3 | PopCount | HighPriority | 0.6754 | 0.8890 | 1.32x | 🟠 slower | 1/1 |
+| Matrix4x4 | TransformNormal | LowPriority | 0.6891 | 0.9062 | 1.32x | 🟠 slower | 1/1 |
+| UInt3 | TrailingZeroCount | HighPriority | 0.6831 | 0.8911 | 1.30x | 🟠 slower | 1/1 |
+| UInt3 | LeadingZeroCount | HighPriority | 0.6929 | 0.8928 | 1.29x | 🟠 slower | 1/1 |
+| Matrix4x4 | Invert | HighPriority | 14.58 | 17.94 | 1.23x | 🟠 slower | 1/1 |
+
+### At parity
+
+| Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Samples |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Float3 | Round | HighPriority | 0.4170 | 0.4516 | 1.08x | ⚪ parity | 1/1 |
+| Float4 | Exp | Normal | 1.4502 | 1.5196 | 1.05x | ⚪ parity | 1/1 |
+| UInt2 | Log2 | HighPriority | 0.6824 | 0.6906 | 1.01x | ⚪ parity | 1/1 |
+| UInt3 | IsPow2 | HighPriority | 0.6911 | 0.6993 | 1.01x | ⚪ parity | 1/1 |
+| Float3 | Trunc | HighPriority | 0.4356 | 0.4408 | 1.01x | ⚪ parity | 1/1 |
+| Quaternion | NormalizeSafe | LowPriority | 1.3945 | 1.3870 | 0.99x | ⚪ parity | 1/1 |
+| UInt2 | RoundUpToPowerOf2 | LowPriority | 0.6911 | 0.6789 | 0.98x | ⚪ parity | 1/1 |
+| Quaternion | LookRotationSafe | HighPriority | 27.87 | 27.15 | 0.97x | ⚪ parity | 1/1 |
+| Float3 | Ceil | Normal | 0.4611 | 0.4412 | 0.96x | ⚪ parity | 1/1 |
+| Float4 | Add | HighPriority | 0.4799 | 0.4440 | 0.93x | ⚪ parity | 1/1 |
+| Float3 | Select | Normal | 0.6726 | 0.6171 | 0.92x | ⚪ parity | 1/1 |
+| Float3 | Floor | HighPriority | 0.4571 | 0.4119 | 0.90x | ⚪ parity | 1/1 |
+
+### Wins — Sia faster than baseline
+
+| Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Samples |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Float4 | Lerp | Normal | 0.6937 | 0.4416 | 0.64x | 🟢 faster | 1/1 |
+| Matrix4x4 | Transform | HighPriority | 0.8728 | 0.6442 | 0.74x | 🟢 faster | 1/1 |
+| Float3 | Unlerp | Normal | 0.4998 | 0.4432 | 0.89x | 🟢 faster | 1/1 |
 
