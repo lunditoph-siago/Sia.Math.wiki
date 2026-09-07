@@ -23,26 +23,70 @@ a 3x row means something.
 
 ## A. Measured findings — act on these first
 
-### 📊 A1. `quaternion.RotationFromMatrix` is 10x slower and compiles to 7.6x more code
+### ✅ A1a. SVD fallback was being inlined into every caller — **fixed**
 
-**Hypothesis** — this is not an instruction-selection problem. Sia emits **739 instructions / 4 213
-bytes** against `System.Numerics.Quaternion.CreateFromRotationMatrix`'s **97 instructions / 551
-bytes**, and measures 13.70 ns against 1.36 ns. That is an algorithmic difference: Sia is running the
-SVD-based extraction path where the BCL runs the classic branch-on-trace formula.
+`math.rotation(float3x3)` takes a fast path for well-conditioned matrices and falls back to an SVD
+extraction otherwise. Every method in `svd.cs` was marked `AggressiveInlining`, including
+`svdRotation`, `svdInverse` and `singularValuesDecomposition`, so the entire cold SVD body was inlined
+into the hot path of every `rotation()` and `inverse()` call site.
 
-**Evidence** — [Reports/ISA-Usage](Reports/ISA-Usage.md) body-size outliers; the matchup sits at the
-top of [Reports/Leaderboard](Reports/Leaderboard.md) at **10.06x**. The sibling
-`CreateFromRotationMatrix` is **3.73x** with 5.10 ns, so the two entry points disagree by 2.7x with each
-other — worth understanding before optimising either.
+Marking those three `NoInlining` — they are cold fallbacks of hundreds of instructions each, so call
+overhead is noise — gave, measured on the original benchmark:
 
-**Check** — read the two disassemblies side by side. If the SVD fallback is being taken
-unconditionally for well-conditioned matrices, gating it behind a conditioning test is the whole fix.
-This is also the exact function whose `AggressiveInlining` once dragged a 1 672-byte stack frame into
-every caller, so check whether the fallback is inlined here too.
+| | before | after |
+| --- | --- | --- |
+| `Quaternion RotationFromMatrix` | 11.60 ns | **7.72 ns** (−33%) |
+| native code size | 4 213 B | **1 138 B** (−73%) |
 
-**Risk** — low on correctness (the fuzz suite covers `math.rotation()`'s SVD path deeply, including
-near-singular matrices), high on subtlety: the SVD path exists precisely for the matrices the fast
-formula gets wrong.
+1863 tests pass. No numerical change — the fast path and the fallback are untouched, only their
+inlining. This is the same failure mode that once dragged a 1 672-byte SVD stack frame into every
+caller, which is enough repetition to make it a rule: **a cold fallback reached through a fast-path
+guard is `NoInlining`, not `AggressiveInlining`.**
+
+### 📊 A1b. The remaining `quaternion(float3x3)` gap is lane movement, not arithmetic
+
+**Hypothesis** — after A1a, and after fixing the benchmark's constant input (below), the conversion
+itself is still **2.45x** slower — 5.66 ns against 2.31 ns. The cost is lane movement, not arithmetic:
+the emitted body contains 7 `vmovd`, 6 `vinsertps` and 6 `vpinsrd`, i.e. 19 instructions that do
+nothing but move values between lanes and between vector and general-purpose registers.
+
+**Evidence** — the constructor computes `u_sign`, `t` and `t_mask` as **scalars** and then broadcasts
+them (`uint4((int)u_sign >> 31)`), forcing xmm→gpr→xmm round trips; and it builds
+`float4(tr, u.y, w.x, v.z)` and `float4(t, v.x, u.z, w.y)` by inserting four scalars each. The actual
+arithmetic is a handful of adds and xors around one `vdpps`/`vsqrtps`/`vdivps` normalize.
+
+**Check** — keep the mask computation in vector registers (`ShiftRightArithmetic` on a broadcast lane
+instead of a scalar shift) and build the two gathers with blends instead of scalar inserts. This is
+**pure data movement, so the result is bit-identical** and needs no numerical validation — unlike any
+change to the trailing `normalize`, which would.
+
+**Risk** — low numerically, moderate in effort: the gather is a genuine four-source shuffle and the
+portable `Vector128` API has no two-vector shuffle, so it likely needs an x86/ARM split with a portable
+fallback. Follow the policy in [ISA-Matrix](ISA-Matrix.md#portability-policy), and prove the win in the
+disassembly rather than in a sub-nanosecond timing.
+
+**Blocked for anything beyond data movement** — changing the arithmetic or the `normalize` needs the
+`com.unity.mathematics` oracle checkout, which is not present, so `Fuzz.*.cs` compiles out and the
+1863 passing tests do not cover ULP-level agreement.
+
+### 📊 A1c. Those two benchmarks were measuring the branch predictor
+
+`QuaternionRotationFromMatrix` and `QuaternionCreateFromRotationMatrix` built **one** rotation matrix in
+`OnSetup` and fed it to every iteration. `System.Numerics` branches on the matrix trace to pick one of
+four formulas, so a constant input takes the same branch every time and never mispredicts; Sia's
+branchless implementation gets no such gift.
+
+Feeding a pool of eight varied rotations instead:
+
+| | fixed input | varied input |
+| --- | --- | --- |
+| `CreateFromRotationMatrix` baseline | 1.33 ns | **2.31 ns** (+74%) |
+| `CreateFromRotationMatrix` ratio | 3.55x | **2.45x** |
+| `RotationFromMatrix` ratio (post-A1a) | 5.81x | **4.29x** |
+
+Roughly two thirds of the headline gap was the benchmark, not the code. This is also why measurements
+now carry a `revision` hash of the benchmark's source — see
+[Schema](Schema.md#why-revision-exists).
 
 ### 📊 A2. `Float4` `Ceil`/`Floor`/`Round`/`Trunc` cost one extra instruction for 50% more time
 

@@ -87,9 +87,26 @@ indistinguishable from an empty method. The number is then an artifact of the ha
 code. Treat any such matchup as "unmeasurable at this granularity" and, if it matters, benchmark a
 loop of the operation instead of a single call.
 
-**Static, predictable inputs.** A `select()` rewrite once measured faster purely because the mask was
-loop-invariant and the branch predictor learned it. Once the mask varied per call the "optimisation"
-was slower and was reverted. Inputs must vary the way real call sites vary.
+**Static, predictable inputs.** This one has now bitten twice, in both directions.
+
+A `select()` rewrite once measured faster purely because the mask was loop-invariant and the branch
+predictor learned it. Once the mask varied per call the "optimisation" was slower and was reverted.
+
+More recently, `QuaternionRotationFromMatrix` and `QuaternionCreateFromRotationMatrix` built **one**
+rotation matrix in `OnSetup` and fed it to every iteration. `System.Numerics`' implementation branches
+on the matrix trace to pick one of four formulas; with a constant input it takes the same branch every
+time and the predictor never misses. Sia's implementation is branchless and gets no such gift. Feeding
+a pool of eight varied rotations instead made the **baseline 70% slower** (1.33 → 2.31 ns) and cut the
+reported ratio from 3.55x to 2.45x. Two thirds of that "gap" was the benchmark, not the code.
+
+The rule: inputs must vary the way real call sites vary. Be especially suspicious when the baseline is
+branchy and the candidate is branchless — that is the shape where a constant input flatters the
+baseline most.
+
+**A rewritten benchmark is a different experiment.** Because of the above, changing a benchmark
+invalidates its own history. Each measurement records a `revision` — a hash of the benchmark class's
+source — and the aggregation groups on it, so a rewrite starts a fresh record instead of inheriting an
+old one it can no longer beat. See [Schema](Schema.md#why-revision-exists).
 
 **Tiny render/output targets.** The general form of the above: a test whose input space is small
 enough to be degenerate will produce a confidently wrong answer. A cube's centre pixel sitting exactly

@@ -13,7 +13,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.IsPow2",
-      "SourceLine": 323
+      "SourceLine": 323,
+      "Revision": "58ddffa1"
     },
     {
       "BenchClass": "UInt2LeadingZeroCount",
@@ -28,7 +29,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.LeadingZeroCount",
-      "SourceLine": 83
+      "SourceLine": 83,
+      "Revision": "9bbe3a77"
     },
     {
       "BenchClass": "UInt2Log2",
@@ -43,7 +45,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.Log2",
-      "SourceLine": 203
+      "SourceLine": 203,
+      "Revision": "dd58bcc8"
     },
     {
       "BenchClass": "UInt2PopCount",
@@ -58,7 +61,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.PopCount",
-      "SourceLine": 23
+      "SourceLine": 23,
+      "Revision": "08022019"
     },
     {
       "BenchClass": "UInt2RoundUpToPowerOf2",
@@ -73,7 +77,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.RoundUpToPowerOf2",
-      "SourceLine": 263
+      "SourceLine": 263,
+      "Revision": "6c44fb22"
     },
     {
       "BenchClass": "UInt2TrailingZeroCount",
@@ -88,7 +93,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.TrailingZeroCount",
-      "SourceLine": 143
+      "SourceLine": 143,
+      "Revision": "cb5768aa"
     },
     {
       "BenchClass": "UInt3IsPow2",
@@ -103,7 +109,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.IsPow2",
-      "SourceLine": 337
+      "SourceLine": 337,
+      "Revision": "91e1d6f4"
     },
     {
       "BenchClass": "UInt3LeadingZeroCount",
@@ -118,7 +125,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.LeadingZeroCount",
-      "SourceLine": 97
+      "SourceLine": 97,
+      "Revision": "0917517d"
     },
     {
       "BenchClass": "UInt3Log2",
@@ -133,7 +141,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.Log2",
-      "SourceLine": 217
+      "SourceLine": 217,
+      "Revision": "c286b627"
     },
     {
       "BenchClass": "UInt3PopCount",
@@ -148,7 +157,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.PopCount",
-      "SourceLine": 37
+      "SourceLine": 37,
+      "Revision": "a02c88c7"
     },
     {
       "BenchClass": "UInt3RoundUpToPowerOf2",
@@ -163,7 +173,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.RoundUpToPowerOf2",
-      "SourceLine": 277
+      "SourceLine": 277,
+      "Revision": "d7f7f894"
     },
     {
       "BenchClass": "UInt3TrailingZeroCount",
@@ -178,7 +189,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.TrailingZeroCount",
-      "SourceLine": 157
+      "SourceLine": 157,
+      "Revision": "a1686b1c"
     },
     {
       "BenchClass": "UInt4IsPow2",
@@ -193,7 +205,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.IsPow2",
-      "SourceLine": 351
+      "SourceLine": 351,
+      "Revision": "48b6df6e"
     },
     {
       "BenchClass": "UInt4LeadingZeroCount",
@@ -208,7 +221,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.LeadingZeroCount",
-      "SourceLine": 111
+      "SourceLine": 111,
+      "Revision": "cad1ad2d"
     },
     {
       "BenchClass": "UInt4Log2",
@@ -223,7 +237,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.Log2",
-      "SourceLine": 231
+      "SourceLine": 231,
+      "Revision": "dbe0e18b"
     },
     {
       "BenchClass": "UInt4PopCount",
@@ -238,7 +253,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.PopCount",
-      "SourceLine": 51
+      "SourceLine": 51,
+      "Revision": "f771ecb7"
     },
     {
       "BenchClass": "UInt4RoundUpToPowerOf2",
@@ -253,7 +269,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.RoundUpToPowerOf2",
-      "SourceLine": 291
+      "SourceLine": 291,
+      "Revision": "22412005"
     },
     {
       "BenchClass": "UInt4TrailingZeroCount",
@@ -268,7 +285,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.TrailingZeroCount",
-      "SourceLine": 171
+      "SourceLine": 171,
+      "Revision": "fd9c77cf"
     },
     {
       "BenchClass": "UIntIsPow2",
@@ -283,7 +301,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.IsPow2",
-      "SourceLine": 309
+      "SourceLine": 309,
+      "Revision": "bd35472f"
     },
     {
       "BenchClass": "UIntLeadingZeroCount",
@@ -298,7 +317,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.LeadingZeroCount",
-      "SourceLine": 69
+      "SourceLine": 69,
+      "Revision": "be0c5ecc"
     },
     {
       "BenchClass": "UIntLog2",
@@ -313,7 +333,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.Log2",
-      "SourceLine": 189
+      "SourceLine": 189,
+      "Revision": "fd7777b2"
     },
     {
       "BenchClass": "UIntPopCount",
@@ -328,7 +349,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.PopCount",
-      "SourceLine": 9
+      "SourceLine": 9,
+      "Revision": "e101c291"
     },
     {
       "BenchClass": "UIntRoundUpToPowerOf2",
@@ -343,7 +365,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.RoundUpToPowerOf2",
-      "SourceLine": 249
+      "SourceLine": 249,
+      "Revision": "48854907"
     },
     {
       "BenchClass": "UIntTrailingZeroCount",
@@ -358,7 +381,8 @@
         "Sia"
       ],
       "BaselineApi": "BitOperations.TrailingZeroCount",
-      "SourceLine": 129
+      "SourceLine": 129,
+      "Revision": "4657a6f6"
     },
     {
       "BenchClass": "Float2Abs",
@@ -373,7 +397,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Abs",
-      "SourceLine": 151
+      "SourceLine": 151,
+      "Revision": "291c185e"
     },
     {
       "BenchClass": "Float2Acos",
@@ -388,7 +413,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Acos",
-      "SourceLine": 1073
+      "SourceLine": 1073,
+      "Revision": "f84c2f83"
     },
     {
       "BenchClass": "Float2Add",
@@ -403,7 +429,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 9
+      "SourceLine": 9,
+      "Revision": "da523755"
     },
     {
       "BenchClass": "Float2All",
@@ -418,7 +445,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 708
+      "SourceLine": 708,
+      "Revision": "3b36ac4b"
     },
     {
       "BenchClass": "Float2Any",
@@ -433,7 +461,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 686
+      "SourceLine": 686,
+      "Revision": "fb991f40"
     },
     {
       "BenchClass": "Float2Asin",
@@ -448,7 +477,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Asin",
-      "SourceLine": 1051
+      "SourceLine": 1051,
+      "Revision": "138e0b8f"
     },
     {
       "BenchClass": "Float2Atan",
@@ -463,7 +493,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Atan",
-      "SourceLine": 1095
+      "SourceLine": 1095,
+      "Revision": "3e7178e8"
     },
     {
       "BenchClass": "Float2Atan2",
@@ -478,7 +509,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Atan2",
-      "SourceLine": 1117
+      "SourceLine": 1117,
+      "Revision": "37919e28"
     },
     {
       "BenchClass": "Float2Ceil",
@@ -493,7 +525,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Ceiling",
-      "SourceLine": 851
+      "SourceLine": 851,
+      "Revision": "2f0aa0d9"
     },
     {
       "BenchClass": "Float2Clamp",
@@ -508,7 +541,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Clamp",
-      "SourceLine": 313
+      "SourceLine": 313,
+      "Revision": "4a6f7584"
     },
     {
       "BenchClass": "Float2Cos",
@@ -523,7 +557,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Cos",
-      "SourceLine": 963
+      "SourceLine": 963,
+      "Revision": "aa8c43f5"
     },
     {
       "BenchClass": "Float2Cosh",
@@ -538,7 +573,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Cosh",
-      "SourceLine": 1187
+      "SourceLine": 1187,
+      "Revision": "6737f3eb"
     },
     {
       "BenchClass": "Float2Csum",
@@ -553,7 +589,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 475
+      "SourceLine": 475,
+      "Revision": "6f901b46"
     },
     {
       "BenchClass": "Float2Degrees",
@@ -568,7 +605,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.RadiansToDegrees",
-      "SourceLine": 636
+      "SourceLine": 636,
+      "Revision": "fae3ae7f"
     },
     {
       "BenchClass": "Float2Dot",
@@ -583,7 +621,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Dot",
-      "SourceLine": 57
+      "SourceLine": 57,
+      "Revision": "3ff3876f"
     },
     {
       "BenchClass": "Float2Exp",
@@ -598,7 +637,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 985
+      "SourceLine": 985,
+      "Revision": "6a6a7c1b"
     },
     {
       "BenchClass": "Float2Exp10",
@@ -613,7 +653,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 221
+      "SourceLine": 221,
+      "Revision": "a4b06dff"
     },
     {
       "BenchClass": "Float2Exp2",
@@ -628,7 +669,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 197
+      "SourceLine": 197,
+      "Revision": "1662f19e"
     },
     {
       "BenchClass": "Float2Floor",
@@ -643,7 +685,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Floor",
-      "SourceLine": 829
+      "SourceLine": 829,
+      "Revision": "c296d08a"
     },
     {
       "BenchClass": "Float2Fmod",
@@ -658,7 +701,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 917
+      "SourceLine": 917,
+      "Revision": "7e8b681b"
     },
     {
       "BenchClass": "Float2Frac",
@@ -673,7 +717,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Floor",
-      "SourceLine": 873
+      "SourceLine": 873,
+      "Revision": "5d1c98ec"
     },
     {
       "BenchClass": "Float2Length",
@@ -688,7 +733,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 383
+      "SourceLine": 383,
+      "Revision": "9c41b978"
     },
     {
       "BenchClass": "Float2LengthSq",
@@ -703,7 +749,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 361
+      "SourceLine": 361,
+      "Revision": "18ab1cdc"
     },
     {
       "BenchClass": "Float2Lerp",
@@ -718,7 +765,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Lerp",
-      "SourceLine": 173
+      "SourceLine": 173,
+      "Revision": "27829085"
     },
     {
       "BenchClass": "Float2Log",
@@ -733,7 +781,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log",
-      "SourceLine": 1007
+      "SourceLine": 1007,
+      "Revision": "0e1ea3e1"
     },
     {
       "BenchClass": "Float2Log10",
@@ -748,7 +797,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log",
-      "SourceLine": 267
+      "SourceLine": 267,
+      "Revision": "e5d7403c"
     },
     {
       "BenchClass": "Float2Log2",
@@ -763,7 +813,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log2",
-      "SourceLine": 245
+      "SourceLine": 245,
+      "Revision": "dac87d95"
     },
     {
       "BenchClass": "Float2Mad",
@@ -778,7 +829,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 449
+      "SourceLine": 449,
+      "Revision": "4506751a"
     },
     {
       "BenchClass": "Float2Max",
@@ -793,7 +845,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Max",
-      "SourceLine": 127
+      "SourceLine": 127,
+      "Revision": "9a0bbda8"
     },
     {
       "BenchClass": "Float2Min",
@@ -808,7 +861,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Min",
-      "SourceLine": 103
+      "SourceLine": 103,
+      "Revision": "b8a92e3c"
     },
     {
       "BenchClass": "Float2Mul",
@@ -823,7 +877,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 33
+      "SourceLine": 33,
+      "Revision": "60167661"
     },
     {
       "BenchClass": "Float2Norm",
@@ -838,7 +893,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Normalize",
-      "SourceLine": 81
+      "SourceLine": 81,
+      "Revision": "66f336cf"
     },
     {
       "BenchClass": "Float2NormalizeSafe",
@@ -853,7 +909,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Dot",
-      "SourceLine": 756
+      "SourceLine": 756,
+      "Revision": "305615ab"
     },
     {
       "BenchClass": "Float2Pow",
@@ -868,7 +925,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Pow",
-      "SourceLine": 1141
+      "SourceLine": 1141,
+      "Revision": "45847389"
     },
     {
       "BenchClass": "Float2Radians",
@@ -883,7 +941,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.DegreesToRadians",
-      "SourceLine": 614
+      "SourceLine": 614,
+      "Revision": "b5eb1797"
     },
     {
       "BenchClass": "Float2Rcp",
@@ -898,7 +957,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.One",
-      "SourceLine": 405
+      "SourceLine": 405,
+      "Revision": "c8670a1d"
     },
     {
       "BenchClass": "Float2Remap",
@@ -913,7 +973,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Lerp",
-      "SourceLine": 523
+      "SourceLine": 523,
+      "Revision": "e62c008f"
     },
     {
       "BenchClass": "Float2Round",
@@ -928,7 +989,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Round",
-      "SourceLine": 785
+      "SourceLine": 785,
+      "Revision": "56c5f27e"
     },
     {
       "BenchClass": "Float2Rsqrt",
@@ -943,7 +1005,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.One",
-      "SourceLine": 427
+      "SourceLine": 427,
+      "Revision": "b9b8f1ee"
     },
     {
       "BenchClass": "Float2Saturate",
@@ -958,7 +1021,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Clamp",
-      "SourceLine": 339
+      "SourceLine": 339,
+      "Revision": "8892da2c"
     },
     {
       "BenchClass": "Float2Select",
@@ -973,7 +1037,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 730
+      "SourceLine": 730,
+      "Revision": "840b1078"
     },
     {
       "BenchClass": "Float2Sign",
@@ -988,7 +1053,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sign",
-      "SourceLine": 895
+      "SourceLine": 895,
+      "Revision": "f938585e"
     },
     {
       "BenchClass": "Float2Sin",
@@ -1003,7 +1069,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Sin",
-      "SourceLine": 941
+      "SourceLine": 941,
+      "Revision": "4c4b597c"
     },
     {
       "BenchClass": "Float2SinCos",
@@ -1018,7 +1085,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Sin",
-      "SourceLine": 658
+      "SourceLine": 658,
+      "Revision": "bc650f1b"
     },
     {
       "BenchClass": "Float2Sinh",
@@ -1033,7 +1101,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sinh",
-      "SourceLine": 1165
+      "SourceLine": 1165,
+      "Revision": "718ba71d"
     },
     {
       "BenchClass": "Float2SmoothStep",
@@ -1048,7 +1117,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Clamp",
-      "SourceLine": 583
+      "SourceLine": 583,
+      "Revision": "5bda6c06"
     },
     {
       "BenchClass": "Float2Sqrt",
@@ -1063,7 +1133,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.SquareRoot",
-      "SourceLine": 291
+      "SourceLine": 291,
+      "Revision": "e8185403"
     },
     {
       "BenchClass": "Float2Step",
@@ -1078,7 +1149,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.ConditionalSelect",
-      "SourceLine": 553
+      "SourceLine": 553,
+      "Revision": "77bf35f7"
     },
     {
       "BenchClass": "Float2Tan",
@@ -1093,7 +1165,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Tan",
-      "SourceLine": 1029
+      "SourceLine": 1029,
+      "Revision": "6efedb5f"
     },
     {
       "BenchClass": "Float2Tanh",
@@ -1108,7 +1181,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Tanh",
-      "SourceLine": 1209
+      "SourceLine": 1209,
+      "Revision": "1563dfdb"
     },
     {
       "BenchClass": "Float2Trunc",
@@ -1123,7 +1197,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Truncate",
-      "SourceLine": 807
+      "SourceLine": 807,
+      "Revision": "8d85d062"
     },
     {
       "BenchClass": "Float2Unlerp",
@@ -1138,7 +1213,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 497
+      "SourceLine": 497,
+      "Revision": "845ef778"
     },
     {
       "BenchClass": "Float3Abs",
@@ -1153,7 +1229,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Abs",
-      "SourceLine": 175
+      "SourceLine": 175,
+      "Revision": "1561ee72"
     },
     {
       "BenchClass": "Float3Acos",
@@ -1168,7 +1245,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Acos",
-      "SourceLine": 1103
+      "SourceLine": 1103,
+      "Revision": "e44dce09"
     },
     {
       "BenchClass": "Float3Add",
@@ -1183,7 +1261,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 9
+      "SourceLine": 9,
+      "Revision": "86b32898"
     },
     {
       "BenchClass": "Float3All",
@@ -1198,7 +1277,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 821
+      "SourceLine": 821,
+      "Revision": "a2c123aa"
     },
     {
       "BenchClass": "Float3Any",
@@ -1213,7 +1293,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 799
+      "SourceLine": 799,
+      "Revision": "44da27dd"
     },
     {
       "BenchClass": "Float3Asin",
@@ -1228,7 +1309,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Asin",
-      "SourceLine": 1081
+      "SourceLine": 1081,
+      "Revision": "c7708fa3"
     },
     {
       "BenchClass": "Float3Atan",
@@ -1243,7 +1325,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Atan",
-      "SourceLine": 1125
+      "SourceLine": 1125,
+      "Revision": "35f416fc"
     },
     {
       "BenchClass": "Float3Atan2",
@@ -1258,7 +1341,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Atan2",
-      "SourceLine": 1147
+      "SourceLine": 1147,
+      "Revision": "77dfcb31"
     },
     {
       "BenchClass": "Float3Ceil",
@@ -1273,7 +1357,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Ceiling",
-      "SourceLine": 969
+      "SourceLine": 969,
+      "Revision": "04d9c5b2"
     },
     {
       "BenchClass": "Float3Clamp",
@@ -1288,7 +1373,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Clamp",
-      "SourceLine": 425
+      "SourceLine": 425,
+      "Revision": "7b5c58a3"
     },
     {
       "BenchClass": "Float3Cos",
@@ -1303,7 +1389,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Cos",
-      "SourceLine": 243
+      "SourceLine": 243,
+      "Revision": "ecd44f0d"
     },
     {
       "BenchClass": "Float3Cosh",
@@ -1318,7 +1405,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Cosh",
-      "SourceLine": 1217
+      "SourceLine": 1217,
+      "Revision": "1cdc6996"
     },
     {
       "BenchClass": "Float3Cross",
@@ -1333,7 +1421,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Cross",
-      "SourceLine": 81
+      "SourceLine": 81,
+      "Revision": "5074c61d"
     },
     {
       "BenchClass": "Float3Csum",
@@ -1348,7 +1437,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 587
+      "SourceLine": 587,
+      "Revision": "bd38aae8"
     },
     {
       "BenchClass": "Float3Degrees",
@@ -1363,7 +1453,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.RadiansToDegrees",
-      "SourceLine": 749
+      "SourceLine": 749,
+      "Revision": "be8a4e10"
     },
     {
       "BenchClass": "Float3Dot",
@@ -1378,7 +1469,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Dot",
-      "SourceLine": 57
+      "SourceLine": 57,
+      "Revision": "6cb93f3c"
     },
     {
       "BenchClass": "Float3Exp",
@@ -1393,7 +1485,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 265
+      "SourceLine": 265,
+      "Revision": "0f060f09"
     },
     {
       "BenchClass": "Float3Exp10",
@@ -1408,7 +1501,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 333
+      "SourceLine": 333,
+      "Revision": "e29f9363"
     },
     {
       "BenchClass": "Float3Exp2",
@@ -1423,7 +1517,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 309
+      "SourceLine": 309,
+      "Revision": "cc3095b2"
     },
     {
       "BenchClass": "Float3Floor",
@@ -1438,7 +1533,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Floor",
-      "SourceLine": 946
+      "SourceLine": 946,
+      "Revision": "43312798"
     },
     {
       "BenchClass": "Float3Fmod",
@@ -1453,7 +1549,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 1035
+      "SourceLine": 1035,
+      "Revision": "b815fee5"
     },
     {
       "BenchClass": "Float3Frac",
@@ -1468,7 +1565,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Floor",
-      "SourceLine": 991
+      "SourceLine": 991,
+      "Revision": "5dd95a39"
     },
     {
       "BenchClass": "Float3Length",
@@ -1483,7 +1581,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 495
+      "SourceLine": 495,
+      "Revision": "d1a619c0"
     },
     {
       "BenchClass": "Float3LengthSq",
@@ -1498,7 +1597,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 473
+      "SourceLine": 473,
+      "Revision": "ec07cfc8"
     },
     {
       "BenchClass": "Float3Lerp",
@@ -1513,7 +1613,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Lerp",
-      "SourceLine": 197
+      "SourceLine": 197,
+      "Revision": "e58d7aa2"
     },
     {
       "BenchClass": "Float3Log",
@@ -1528,7 +1629,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log",
-      "SourceLine": 287
+      "SourceLine": 287,
+      "Revision": "04167be8"
     },
     {
       "BenchClass": "Float3Log10",
@@ -1543,7 +1645,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log",
-      "SourceLine": 379
+      "SourceLine": 379,
+      "Revision": "a0f79781"
     },
     {
       "BenchClass": "Float3Log2",
@@ -1558,7 +1661,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log2",
-      "SourceLine": 357
+      "SourceLine": 357,
+      "Revision": "17a73ff0"
     },
     {
       "BenchClass": "Float3Mad",
@@ -1573,7 +1677,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 561
+      "SourceLine": 561,
+      "Revision": "feeade4f"
     },
     {
       "BenchClass": "Float3Max",
@@ -1588,7 +1693,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Max",
-      "SourceLine": 151
+      "SourceLine": 151,
+      "Revision": "004fe667"
     },
     {
       "BenchClass": "Float3Min",
@@ -1603,7 +1709,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Min",
-      "SourceLine": 127
+      "SourceLine": 127,
+      "Revision": "7ca03b2b"
     },
     {
       "BenchClass": "Float3Mul",
@@ -1618,7 +1725,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 33
+      "SourceLine": 33,
+      "Revision": "5c90702b"
     },
     {
       "BenchClass": "Float3Norm",
@@ -1633,7 +1741,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Normalize",
-      "SourceLine": 105
+      "SourceLine": 105,
+      "Revision": "e9c05ce4"
     },
     {
       "BenchClass": "Float3NormalizeSafe",
@@ -1648,7 +1757,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Dot",
-      "SourceLine": 870
+      "SourceLine": 870,
+      "Revision": "e875ed2e"
     },
     {
       "BenchClass": "Float3Pow",
@@ -1663,7 +1773,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Pow",
-      "SourceLine": 1171
+      "SourceLine": 1171,
+      "Revision": "921eb2b0"
     },
     {
       "BenchClass": "Float3Radians",
@@ -1678,7 +1789,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.DegreesToRadians",
-      "SourceLine": 727
+      "SourceLine": 727,
+      "Revision": "fc6ccdb9"
     },
     {
       "BenchClass": "Float3Rcp",
@@ -1693,7 +1805,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.One",
-      "SourceLine": 517
+      "SourceLine": 517,
+      "Revision": "4794684a"
     },
     {
       "BenchClass": "Float3Remap",
@@ -1708,7 +1821,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Lerp",
-      "SourceLine": 636
+      "SourceLine": 636,
+      "Revision": "3a80aeb7"
     },
     {
       "BenchClass": "Float3Round",
@@ -1723,7 +1837,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Round",
-      "SourceLine": 900
+      "SourceLine": 900,
+      "Revision": "275be6d7"
     },
     {
       "BenchClass": "Float3Rsqrt",
@@ -1738,7 +1853,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.One",
-      "SourceLine": 539
+      "SourceLine": 539,
+      "Revision": "e0fe23a6"
     },
     {
       "BenchClass": "Float3Saturate",
@@ -1753,7 +1869,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Clamp",
-      "SourceLine": 451
+      "SourceLine": 451,
+      "Revision": "4e261def"
     },
     {
       "BenchClass": "Float3Select",
@@ -1768,7 +1885,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 844
+      "SourceLine": 844,
+      "Revision": "78528242"
     },
     {
       "BenchClass": "Float3Sign",
@@ -1783,7 +1901,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sign",
-      "SourceLine": 1013
+      "SourceLine": 1013,
+      "Revision": "c97a429f"
     },
     {
       "BenchClass": "Float3Sin",
@@ -1798,7 +1917,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Sin",
-      "SourceLine": 221
+      "SourceLine": 221,
+      "Revision": "dad7c426"
     },
     {
       "BenchClass": "Float3SinCos",
@@ -1813,7 +1933,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Sin",
-      "SourceLine": 771
+      "SourceLine": 771,
+      "Revision": "ca0c7a60"
     },
     {
       "BenchClass": "Float3Sinh",
@@ -1828,7 +1949,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sinh",
-      "SourceLine": 1195
+      "SourceLine": 1195,
+      "Revision": "71381261"
     },
     {
       "BenchClass": "Float3SmoothStep",
@@ -1843,7 +1965,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Clamp",
-      "SourceLine": 696
+      "SourceLine": 696,
+      "Revision": "7cbf8964"
     },
     {
       "BenchClass": "Float3Sqrt",
@@ -1858,7 +1981,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.SquareRoot",
-      "SourceLine": 403
+      "SourceLine": 403,
+      "Revision": "e9bca225"
     },
     {
       "BenchClass": "Float3Step",
@@ -1873,7 +1997,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.ConditionalSelect",
-      "SourceLine": 666
+      "SourceLine": 666,
+      "Revision": "43e71f9a"
     },
     {
       "BenchClass": "Float3Tan",
@@ -1888,7 +2013,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Tan",
-      "SourceLine": 1059
+      "SourceLine": 1059,
+      "Revision": "dd638ba3"
     },
     {
       "BenchClass": "Float3Tanh",
@@ -1903,7 +2029,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Tanh",
-      "SourceLine": 1239
+      "SourceLine": 1239,
+      "Revision": "518094ee"
     },
     {
       "BenchClass": "Float3Trunc",
@@ -1918,7 +2045,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Truncate",
-      "SourceLine": 923
+      "SourceLine": 923,
+      "Revision": "e4474001"
     },
     {
       "BenchClass": "Float3Unlerp",
@@ -1933,7 +2061,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 610
+      "SourceLine": 610,
+      "Revision": "b0200985"
     },
     {
       "BenchClass": "Float4Abs",
@@ -1948,7 +2077,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Abs",
-      "SourceLine": 152
+      "SourceLine": 152,
+      "Revision": "f3aaa9b9"
     },
     {
       "BenchClass": "Float4Acos",
@@ -1963,7 +2093,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Acos",
-      "SourceLine": 1080
+      "SourceLine": 1080,
+      "Revision": "7852ce15"
     },
     {
       "BenchClass": "Float4Add",
@@ -1978,7 +2109,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 10
+      "SourceLine": 10,
+      "Revision": "cfffa994"
     },
     {
       "BenchClass": "Float4All",
@@ -1993,7 +2125,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 710
+      "SourceLine": 710,
+      "Revision": "f4e38065"
     },
     {
       "BenchClass": "Float4Any",
@@ -2008,7 +2141,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 688
+      "SourceLine": 688,
+      "Revision": "1a6a2981"
     },
     {
       "BenchClass": "Float4Asin",
@@ -2023,7 +2157,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Asin",
-      "SourceLine": 1058
+      "SourceLine": 1058,
+      "Revision": "dc041b73"
     },
     {
       "BenchClass": "Float4Atan",
@@ -2038,7 +2173,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Atan",
-      "SourceLine": 1102
+      "SourceLine": 1102,
+      "Revision": "980434bc"
     },
     {
       "BenchClass": "Float4Atan2",
@@ -2053,7 +2189,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Atan2",
-      "SourceLine": 1124
+      "SourceLine": 1124,
+      "Revision": "f33fee9b"
     },
     {
       "BenchClass": "Float4Ceil",
@@ -2068,7 +2205,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Ceiling",
-      "SourceLine": 857
+      "SourceLine": 857,
+      "Revision": "5e5b85b4"
     },
     {
       "BenchClass": "Float4Clamp",
@@ -2083,7 +2221,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Clamp",
-      "SourceLine": 315
+      "SourceLine": 315,
+      "Revision": "f8d110f3"
     },
     {
       "BenchClass": "Float4Cos",
@@ -2098,7 +2237,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Cos",
-      "SourceLine": 969
+      "SourceLine": 969,
+      "Revision": "275347f0"
     },
     {
       "BenchClass": "Float4Cosh",
@@ -2113,7 +2253,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Cosh",
-      "SourceLine": 1194
+      "SourceLine": 1194,
+      "Revision": "4ff87f89"
     },
     {
       "BenchClass": "Float4Csum",
@@ -2128,7 +2269,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 477
+      "SourceLine": 477,
+      "Revision": "5068ab07"
     },
     {
       "BenchClass": "Float4Degrees",
@@ -2143,7 +2285,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.RadiansToDegrees",
-      "SourceLine": 638
+      "SourceLine": 638,
+      "Revision": "50553960"
     },
     {
       "BenchClass": "Float4Dot",
@@ -2158,7 +2301,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Dot",
-      "SourceLine": 58
+      "SourceLine": 58,
+      "Revision": "c35d4b7e"
     },
     {
       "BenchClass": "Float4Exp",
@@ -2173,7 +2317,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 992
+      "SourceLine": 992,
+      "Revision": "956e5569"
     },
     {
       "BenchClass": "Float4Exp10",
@@ -2188,7 +2333,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 223
+      "SourceLine": 223,
+      "Revision": "f4284c51"
     },
     {
       "BenchClass": "Float4Exp2",
@@ -2203,7 +2349,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Exp",
-      "SourceLine": 199
+      "SourceLine": 199,
+      "Revision": "f53d7ef6"
     },
     {
       "BenchClass": "Float4Floor",
@@ -2218,7 +2365,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Floor",
-      "SourceLine": 834
+      "SourceLine": 834,
+      "Revision": "5b596996"
     },
     {
       "BenchClass": "Float4Fmod",
@@ -2233,7 +2381,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 923
+      "SourceLine": 923,
+      "Revision": "d9633eb3"
     },
     {
       "BenchClass": "Float4Frac",
@@ -2248,7 +2397,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Floor",
-      "SourceLine": 879
+      "SourceLine": 879,
+      "Revision": "b55bed0a"
     },
     {
       "BenchClass": "Float4Length",
@@ -2263,7 +2413,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 385
+      "SourceLine": 385,
+      "Revision": "75f8a056"
     },
     {
       "BenchClass": "Float4LengthSq",
@@ -2278,7 +2429,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 363
+      "SourceLine": 363,
+      "Revision": "f1e2a714"
     },
     {
       "BenchClass": "Float4Lerp",
@@ -2293,7 +2445,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Lerp",
-      "SourceLine": 175
+      "SourceLine": 175,
+      "Revision": "6c7f3331"
     },
     {
       "BenchClass": "Float4Log",
@@ -2308,7 +2461,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log",
-      "SourceLine": 1014
+      "SourceLine": 1014,
+      "Revision": "677c3066"
     },
     {
       "BenchClass": "Float4Log10",
@@ -2323,7 +2477,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log",
-      "SourceLine": 269
+      "SourceLine": 269,
+      "Revision": "a470192e"
     },
     {
       "BenchClass": "Float4Log2",
@@ -2338,7 +2493,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Log2",
-      "SourceLine": 247
+      "SourceLine": 247,
+      "Revision": "0c25a87c"
     },
     {
       "BenchClass": "Float4Mad",
@@ -2353,7 +2509,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 451
+      "SourceLine": 451,
+      "Revision": "30f6cbc5"
     },
     {
       "BenchClass": "Float4Max",
@@ -2368,7 +2525,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Max",
-      "SourceLine": 128
+      "SourceLine": 128,
+      "Revision": "1255afef"
     },
     {
       "BenchClass": "Float4Min",
@@ -2383,7 +2541,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Min",
-      "SourceLine": 104
+      "SourceLine": 104,
+      "Revision": "9142f165"
     },
     {
       "BenchClass": "Float4Mul",
@@ -2398,7 +2557,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 34
+      "SourceLine": 34,
+      "Revision": "ef6d1d28"
     },
     {
       "BenchClass": "Float4Norm",
@@ -2413,7 +2573,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Normalize",
-      "SourceLine": 82
+      "SourceLine": 82,
+      "Revision": "67611f48"
     },
     {
       "BenchClass": "Float4NormalizeSafe",
@@ -2428,7 +2589,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Dot",
-      "SourceLine": 758
+      "SourceLine": 758,
+      "Revision": "2b880924"
     },
     {
       "BenchClass": "Float4Pow",
@@ -2443,7 +2605,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Pow",
-      "SourceLine": 1148
+      "SourceLine": 1148,
+      "Revision": "49304e81"
     },
     {
       "BenchClass": "Float4Radians",
@@ -2458,7 +2621,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.DegreesToRadians",
-      "SourceLine": 616
+      "SourceLine": 616,
+      "Revision": "a12d44dc"
     },
     {
       "BenchClass": "Float4Rcp",
@@ -2473,7 +2637,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.One",
-      "SourceLine": 407
+      "SourceLine": 407,
+      "Revision": "2b5e40df"
     },
     {
       "BenchClass": "Float4Remap",
@@ -2488,7 +2653,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Lerp",
-      "SourceLine": 525
+      "SourceLine": 525,
+      "Revision": "7918b416"
     },
     {
       "BenchClass": "Float4Round",
@@ -2503,7 +2669,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Round",
-      "SourceLine": 788
+      "SourceLine": 788,
+      "Revision": "6d154e95"
     },
     {
       "BenchClass": "Float4Rsqrt",
@@ -2518,7 +2685,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.One",
-      "SourceLine": 429
+      "SourceLine": 429,
+      "Revision": "44a6eb33"
     },
     {
       "BenchClass": "Float4Saturate",
@@ -2533,7 +2701,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Clamp",
-      "SourceLine": 341
+      "SourceLine": 341,
+      "Revision": "490ec903"
     },
     {
       "BenchClass": "Float4Select",
@@ -2548,7 +2717,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 732
+      "SourceLine": 732,
+      "Revision": "2dc4c4c8"
     },
     {
       "BenchClass": "Float4Sign",
@@ -2563,7 +2733,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sign",
-      "SourceLine": 901
+      "SourceLine": 901,
+      "Revision": "10a8ab45"
     },
     {
       "BenchClass": "Float4Sin",
@@ -2578,7 +2749,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Sin",
-      "SourceLine": 947
+      "SourceLine": 947,
+      "Revision": "0220147d"
     },
     {
       "BenchClass": "Float4SinCos",
@@ -2593,7 +2765,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Sin",
-      "SourceLine": 660
+      "SourceLine": 660,
+      "Revision": "8b7c8d88"
     },
     {
       "BenchClass": "Float4Sinh",
@@ -2608,7 +2781,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sinh",
-      "SourceLine": 1172
+      "SourceLine": 1172,
+      "Revision": "44da448a"
     },
     {
       "BenchClass": "Float4SmoothStep",
@@ -2623,7 +2797,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Clamp",
-      "SourceLine": 585
+      "SourceLine": 585,
+      "Revision": "d21a5497"
     },
     {
       "BenchClass": "Float4Sqrt",
@@ -2638,7 +2813,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.SquareRoot",
-      "SourceLine": 293
+      "SourceLine": 293,
+      "Revision": "5c652bf7"
     },
     {
       "BenchClass": "Float4Step",
@@ -2653,7 +2829,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.ConditionalSelect",
-      "SourceLine": 555
+      "SourceLine": 555,
+      "Revision": "4000cee8"
     },
     {
       "BenchClass": "Float4Tan",
@@ -2668,7 +2845,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Tan",
-      "SourceLine": 1036
+      "SourceLine": 1036,
+      "Revision": "80e7e732"
     },
     {
       "BenchClass": "Float4Tanh",
@@ -2683,7 +2861,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Tanh",
-      "SourceLine": 1216
+      "SourceLine": 1216,
+      "Revision": "bd714b94"
     },
     {
       "BenchClass": "Float4Trunc",
@@ -2698,7 +2877,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector128.Truncate",
-      "SourceLine": 811
+      "SourceLine": 811,
+      "Revision": "56518948"
     },
     {
       "BenchClass": "Float4Unlerp",
@@ -2713,7 +2893,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 499
+      "SourceLine": 499,
+      "Revision": "34680169"
     },
     {
       "BenchClass": "Matrix3x2Add",
@@ -2728,7 +2909,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix3x2.Add",
-      "SourceLine": 88
+      "SourceLine": 88,
+      "Revision": "3685612e"
     },
     {
       "BenchClass": "Matrix3x2Equals",
@@ -2743,7 +2925,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 206
+      "SourceLine": 206,
+      "Revision": "27968cda"
     },
     {
       "BenchClass": "Matrix3x2Invert",
@@ -2758,7 +2941,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix3x2.Invert",
-      "SourceLine": 34
+      "SourceLine": 34,
+      "Revision": "58976dbd"
     },
     {
       "BenchClass": "Matrix3x2Lerp",
@@ -2773,7 +2957,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix3x2.Lerp",
-      "SourceLine": 182
+      "SourceLine": 182,
+      "Revision": "5743139f"
     },
     {
       "BenchClass": "Matrix3x2Mul",
@@ -2788,7 +2973,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 56
+      "SourceLine": 56,
+      "Revision": "50c43040"
     },
     {
       "BenchClass": "Matrix3x2Negate",
@@ -2803,7 +2989,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix3x2.Negate",
-      "SourceLine": 136
+      "SourceLine": 136,
+      "Revision": "0563bf23"
     },
     {
       "BenchClass": "Matrix3x2ScalarMul",
@@ -2818,7 +3005,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix3x2.Multiply",
-      "SourceLine": 158
+      "SourceLine": 158,
+      "Revision": "dbeaa15c"
     },
     {
       "BenchClass": "Matrix3x2Subtract",
@@ -2833,7 +3021,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix3x2.Subtract",
-      "SourceLine": 112
+      "SourceLine": 112,
+      "Revision": "a66f8172"
     },
     {
       "BenchClass": "Matrix3x2Transform",
@@ -2848,7 +3037,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector2.Transform",
-      "SourceLine": 8
+      "SourceLine": 8,
+      "Revision": "13a4370e"
     },
     {
       "BenchClass": "Matrix4x4Add",
@@ -2863,7 +3053,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Add",
-      "SourceLine": 552
+      "SourceLine": 552,
+      "Revision": "cadeb336"
     },
     {
       "BenchClass": "Matrix4x4CreateAxisAngle",
@@ -2878,7 +3069,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateFromAxisAngle",
-      "SourceLine": 9
+      "SourceLine": 9,
+      "Revision": "364ff0b1"
     },
     {
       "BenchClass": "Matrix4x4CreateEulerXYZ",
@@ -2893,7 +3085,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationZ",
-      "SourceLine": 36
+      "SourceLine": 36,
+      "Revision": "f203cc90"
     },
     {
       "BenchClass": "Matrix4x4CreateEulerXZY",
@@ -2908,7 +3101,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationY",
-      "SourceLine": 63
+      "SourceLine": 63,
+      "Revision": "d7db08be"
     },
     {
       "BenchClass": "Matrix4x4CreateEulerYXZ",
@@ -2923,7 +3117,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationZ",
-      "SourceLine": 90
+      "SourceLine": 90,
+      "Revision": "b30ae005"
     },
     {
       "BenchClass": "Matrix4x4CreateEulerYZX",
@@ -2938,7 +3133,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationX",
-      "SourceLine": 117
+      "SourceLine": 117,
+      "Revision": "3fec06c4"
     },
     {
       "BenchClass": "Matrix4x4CreateEulerZXY",
@@ -2953,7 +3149,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationY",
-      "SourceLine": 144
+      "SourceLine": 144,
+      "Revision": "a057677b"
     },
     {
       "BenchClass": "Matrix4x4CreateEulerZYX",
@@ -2968,7 +3165,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationX",
-      "SourceLine": 171
+      "SourceLine": 171,
+      "Revision": "e3b17ca5"
     },
     {
       "BenchClass": "Matrix4x4CreateOrtho",
@@ -2983,7 +3181,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateOrthographic",
-      "SourceLine": 267
+      "SourceLine": 267,
+      "Revision": "5893a537"
     },
     {
       "BenchClass": "Matrix4x4CreateOrthoOffCenter",
@@ -2998,7 +3197,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateOrthographicOffCenter",
-      "SourceLine": 291
+      "SourceLine": 291,
+      "Revision": "e3204057"
     },
     {
       "BenchClass": "Matrix4x4CreatePerspectiveFov",
@@ -3013,7 +3213,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreatePerspectiveFieldOfView",
-      "SourceLine": 317
+      "SourceLine": 317,
+      "Revision": "56ba265f"
     },
     {
       "BenchClass": "Matrix4x4CreatePerspectiveOffCenter",
@@ -3028,7 +3229,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreatePerspectiveOffCenter",
-      "SourceLine": 341
+      "SourceLine": 341,
+      "Revision": "4e00b62a"
     },
     {
       "BenchClass": "Matrix4x4CreateRotateX",
@@ -3043,7 +3245,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationX",
-      "SourceLine": 198
+      "SourceLine": 198,
+      "Revision": "3c344f5c"
     },
     {
       "BenchClass": "Matrix4x4CreateRotateY",
@@ -3058,7 +3261,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationY",
-      "SourceLine": 221
+      "SourceLine": 221,
+      "Revision": "b23647be"
     },
     {
       "BenchClass": "Matrix4x4CreateRotateZ",
@@ -3073,7 +3277,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateRotationZ",
-      "SourceLine": 244
+      "SourceLine": 244,
+      "Revision": "8837f4c3"
     },
     {
       "BenchClass": "Matrix4x4CreateTRS",
@@ -3088,7 +3293,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.CreateScale",
-      "SourceLine": 367
+      "SourceLine": 367,
+      "Revision": "03138f92"
     },
     {
       "BenchClass": "Matrix4x4Equals",
@@ -3103,7 +3309,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 675
+      "SourceLine": 675,
+      "Revision": "363b8ff8"
     },
     {
       "BenchClass": "Matrix4x4Invert",
@@ -3118,7 +3325,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Invert",
-      "SourceLine": 448
+      "SourceLine": 448,
+      "Revision": "436e5293"
     },
     {
       "BenchClass": "Matrix4x4Lerp",
@@ -3133,7 +3341,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Lerp",
-      "SourceLine": 650
+      "SourceLine": 650,
+      "Revision": "f9e64848"
     },
     {
       "BenchClass": "Matrix4x4Mul",
@@ -3148,7 +3357,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Multiply",
-      "SourceLine": 400
+      "SourceLine": 400,
+      "Revision": "aa3ae685"
     },
     {
       "BenchClass": "Matrix4x4Negate",
@@ -3163,7 +3373,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Negate",
-      "SourceLine": 602
+      "SourceLine": 602,
+      "Revision": "139925fc"
     },
     {
       "BenchClass": "Matrix4x4ScalarMul",
@@ -3178,7 +3389,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Multiply",
-      "SourceLine": 625
+      "SourceLine": 625,
+      "Revision": "23aefcf7"
     },
     {
       "BenchClass": "Matrix4x4Subtract",
@@ -3193,7 +3405,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Subtract",
-      "SourceLine": 577
+      "SourceLine": 577,
+      "Revision": "2898f828"
     },
     {
       "BenchClass": "Matrix4x4Transform",
@@ -3208,7 +3421,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector4.Transform",
-      "SourceLine": 471
+      "SourceLine": 471,
+      "Revision": "16b6c3c9"
     },
     {
       "BenchClass": "Matrix4x4TransformNormal",
@@ -3223,7 +3437,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.TransformNormal",
-      "SourceLine": 525
+      "SourceLine": 525,
+      "Revision": "1bda9ac9"
     },
     {
       "BenchClass": "Matrix4x4TransformPoint",
@@ -3238,7 +3453,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Transform",
-      "SourceLine": 498
+      "SourceLine": 498,
+      "Revision": "ac862363"
     },
     {
       "BenchClass": "Matrix4x4Transpose",
@@ -3253,7 +3469,8 @@
         "Sia"
       ],
       "BaselineApi": "Matrix4x4.Transpose",
-      "SourceLine": 425
+      "SourceLine": 425,
+      "Revision": "b842063a"
     },
     {
       "BenchClass": "PhysicsAabbOverlap",
@@ -3270,7 +3487,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.GreaterThanOrEqualAll",
-      "SourceLine": 90
+      "SourceLine": 90,
+      "Revision": "9179cbf6"
     },
     {
       "BenchClass": "PhysicsFiniteFloat3",
@@ -3287,7 +3505,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.AllWhereAllBitsSet",
-      "SourceLine": 125
+      "SourceLine": 125,
+      "Revision": "a3f25149"
     },
     {
       "BenchClass": "PhysicsPlaneConstruct",
@@ -3304,7 +3523,8 @@
         "Sia"
       ],
       "BaselineApi": "Plane.Normalize",
-      "SourceLine": 7
+      "SourceLine": 7,
+      "Revision": "929e12fe"
     },
     {
       "BenchClass": "PhysicsPlaneDistance",
@@ -3321,7 +3541,8 @@
         "Sia"
       ],
       "BaselineApi": "Plane.DotCoordinate",
-      "SourceLine": 35
+      "SourceLine": 35,
+      "Revision": "5306730b"
     },
     {
       "BenchClass": "PhysicsPlaneProjection",
@@ -3338,7 +3559,8 @@
         "Sia"
       ],
       "BaselineApi": "Plane.Normal",
-      "SourceLine": 58
+      "SourceLine": 58,
+      "Revision": "8b35f72f"
     },
     {
       "BenchClass": "PhysicsRigidTransformPoint",
@@ -3355,7 +3577,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Transform",
-      "SourceLine": 143
+      "SourceLine": 143,
+      "Revision": "bed360b3"
     },
     {
       "BenchClass": "PhysicsAabbContains",
@@ -3372,7 +3595,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.GreaterThanOrEqualAll",
-      "SourceLine": 389
+      "SourceLine": 389,
+      "Revision": "365c29f2"
     },
     {
       "BenchClass": "PhysicsAabbUnion",
@@ -3389,7 +3613,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Min",
-      "SourceLine": 353
+      "SourceLine": 353,
+      "Revision": "a93b5157"
     },
     {
       "BenchClass": "PhysicsFloat3CompareAll",
@@ -3406,7 +3631,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.LessThanOrEqualAll",
-      "SourceLine": 6
+      "SourceLine": 6,
+      "Revision": "979b192d"
     },
     {
       "BenchClass": "PhysicsFloat3LerpFull",
@@ -3423,7 +3649,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Lerp",
-      "SourceLine": 124
+      "SourceLine": 124,
+      "Revision": "4b24d891"
     },
     {
       "BenchClass": "PhysicsFloat3NaNAny",
@@ -3440,7 +3667,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.AnyWhereAllBitsSet",
-      "SourceLine": 28
+      "SourceLine": 28,
+      "Revision": "c2dee8ce"
     },
     {
       "BenchClass": "PhysicsFloat3RcpFull",
@@ -3457,7 +3685,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.One",
-      "SourceLine": 46
+      "SourceLine": 46,
+      "Revision": "79d054e0"
     },
     {
       "BenchClass": "PhysicsFloat3RsqrtFull",
@@ -3474,7 +3703,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.One",
-      "SourceLine": 72
+      "SourceLine": 72,
+      "Revision": "c16475ca"
     },
     {
       "BenchClass": "PhysicsFloat3SqrtFull",
@@ -3491,7 +3721,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.SquareRoot",
-      "SourceLine": 98
+      "SourceLine": 98,
+      "Revision": "97b7f381"
     },
     {
       "BenchClass": "PhysicsMatrixTransformPoint",
@@ -3508,7 +3739,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Transform",
-      "SourceLine": 318
+      "SourceLine": 318,
+      "Revision": "c4e9e91b"
     },
     {
       "BenchClass": "PhysicsQuaternionConjugateFull",
@@ -3525,7 +3757,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Conjugate",
-      "SourceLine": 154
+      "SourceLine": 154,
+      "Revision": "2e2822cf"
     },
     {
       "BenchClass": "PhysicsQuaternionNormalizeFull",
@@ -3542,7 +3775,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Normalize",
-      "SourceLine": 180
+      "SourceLine": 180,
+      "Revision": "b31ea1dc"
     },
     {
       "BenchClass": "PhysicsRigidTransformCompose",
@@ -3559,7 +3793,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Transform",
-      "SourceLine": 273
+      "SourceLine": 273,
+      "Revision": "30409411"
     },
     {
       "BenchClass": "PhysicsRigidTransformInverse",
@@ -3576,7 +3811,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Inverse",
-      "SourceLine": 237
+      "SourceLine": 237,
+      "Revision": "055c76b2"
     },
     {
       "BenchClass": "PhysicsRigidTransformRotate",
@@ -3593,7 +3829,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Transform",
-      "SourceLine": 206
+      "SourceLine": 206,
+      "Revision": "9fb65b7a"
     },
     {
       "BenchClass": "PhysicsAabbUnionFair",
@@ -3610,7 +3847,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 76
+      "SourceLine": 76,
+      "Revision": "31c8777f"
     },
     {
       "BenchClass": "PhysicsMatrixTransformCompose",
@@ -3627,7 +3865,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 174
+      "SourceLine": 174,
+      "Revision": "fde51e08"
     },
     {
       "BenchClass": "PhysicsMatrixTransformInverse",
@@ -3644,7 +3883,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 116
+      "SourceLine": 116,
+      "Revision": "744bc022"
     },
     {
       "BenchClass": "PhysicsQuaternionInverseFull",
@@ -3661,7 +3901,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Inverse",
-      "SourceLine": 7
+      "SourceLine": 7,
+      "Revision": "0110a521"
     },
     {
       "BenchClass": "PhysicsQuaternionNormalizeSafeFull",
@@ -3678,7 +3919,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sqrt",
-      "SourceLine": 34
+      "SourceLine": 34,
+      "Revision": "5120cbe4"
     },
     {
       "BenchClass": "QuaternionAngle",
@@ -3693,7 +3935,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Normalize",
-      "SourceLine": 752
+      "SourceLine": 786,
+      "Revision": "d06908d3"
     },
     {
       "BenchClass": "QuaternionConjugate",
@@ -3708,7 +3951,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Conjugate",
-      "SourceLine": 460
+      "SourceLine": 494,
+      "Revision": "10fd00a6"
     },
     {
       "BenchClass": "QuaternionCreateFromAxisAngle",
@@ -3723,7 +3967,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 9
+      "SourceLine": 9,
+      "Revision": "e8505110"
     },
     {
       "BenchClass": "QuaternionCreateFromRotationMatrix",
@@ -3738,7 +3983,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromRotationMatrix",
-      "SourceLine": 351
+      "SourceLine": 351,
+      "Revision": "a2d2bf1c"
     },
     {
       "BenchClass": "QuaternionDot",
@@ -3753,7 +3999,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Dot",
-      "SourceLine": 506
+      "SourceLine": 540,
+      "Revision": "6394b5f1"
     },
     {
       "BenchClass": "QuaternionEulerXYZ",
@@ -3768,7 +4015,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 34
+      "SourceLine": 34,
+      "Revision": "5a382bea"
     },
     {
       "BenchClass": "QuaternionEulerXZY",
@@ -3783,7 +4031,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 61
+      "SourceLine": 61,
+      "Revision": "8a7142c8"
     },
     {
       "BenchClass": "QuaternionEulerYXZ",
@@ -3798,7 +4047,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 88
+      "SourceLine": 88,
+      "Revision": "17bc5482"
     },
     {
       "BenchClass": "QuaternionEulerYZX",
@@ -3813,7 +4063,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 115
+      "SourceLine": 115,
+      "Revision": "407c7713"
     },
     {
       "BenchClass": "QuaternionEulerZXY",
@@ -3828,7 +4079,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 142
+      "SourceLine": 142,
+      "Revision": "b268f525"
     },
     {
       "BenchClass": "QuaternionEulerZYX",
@@ -3843,7 +4095,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 169
+      "SourceLine": 169,
+      "Revision": "6d4d9ebe"
     },
     {
       "BenchClass": "QuaternionExp",
@@ -3858,7 +4111,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sin",
-      "SourceLine": 660
+      "SourceLine": 694,
+      "Revision": "36d5db66"
     },
     {
       "BenchClass": "QuaternionInverse",
@@ -3873,7 +4127,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Inverse",
-      "SourceLine": 483
+      "SourceLine": 517,
+      "Revision": "aaa988fc"
     },
     {
       "BenchClass": "QuaternionLength",
@@ -3888,7 +4143,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 531
+      "SourceLine": 565,
+      "Revision": "dd091de4"
     },
     {
       "BenchClass": "QuaternionLengthSq",
@@ -3903,7 +4159,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 554
+      "SourceLine": 588,
+      "Revision": "67dd3449"
     },
     {
       "BenchClass": "QuaternionLerp",
@@ -3918,7 +4175,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Lerp",
-      "SourceLine": 782
+      "SourceLine": 816,
+      "Revision": "0e3162a7"
     },
     {
       "BenchClass": "QuaternionLog",
@@ -3933,7 +4191,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Acos",
-      "SourceLine": 721
+      "SourceLine": 755,
+      "Revision": "a61d3be5"
     },
     {
       "BenchClass": "QuaternionLookRotation",
@@ -3948,7 +4207,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Normalize",
-      "SourceLine": 265
+      "SourceLine": 265,
+      "Revision": "f354dfe6"
     },
     {
       "BenchClass": "QuaternionLookRotationSafe",
@@ -3963,7 +4223,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sqrt",
-      "SourceLine": 301
+      "SourceLine": 301,
+      "Revision": "6493760d"
     },
     {
       "BenchClass": "QuaternionMul",
@@ -3978,7 +4239,8 @@
         "Sia"
       ],
       "BaselineApi": "",
-      "SourceLine": 408
+      "SourceLine": 442,
+      "Revision": "5dfece65"
     },
     {
       "BenchClass": "QuaternionNormalize",
@@ -3993,7 +4255,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Normalize",
-      "SourceLine": 577
+      "SourceLine": 611,
+      "Revision": "a97fa3f1"
     },
     {
       "BenchClass": "QuaternionNormalizeSafe",
@@ -4008,7 +4271,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sqrt",
-      "SourceLine": 600
+      "SourceLine": 634,
+      "Revision": "dc16c44e"
     },
     {
       "BenchClass": "QuaternionRotate",
@@ -4023,7 +4287,8 @@
         "Sia"
       ],
       "BaselineApi": "Vector3.Transform",
-      "SourceLine": 433
+      "SourceLine": 467,
+      "Revision": "a295da42"
     },
     {
       "BenchClass": "QuaternionRotateX",
@@ -4038,7 +4303,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 196
+      "SourceLine": 196,
+      "Revision": "b9d584bc"
     },
     {
       "BenchClass": "QuaternionRotateY",
@@ -4053,7 +4319,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 219
+      "SourceLine": 219,
+      "Revision": "fb14dba9"
     },
     {
       "BenchClass": "QuaternionRotateZ",
@@ -4068,7 +4335,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromAxisAngle",
-      "SourceLine": 242
+      "SourceLine": 242,
+      "Revision": "47e39ccc"
     },
     {
       "BenchClass": "QuaternionRotationFromMatrix",
@@ -4083,7 +4351,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.CreateFromRotationMatrix",
-      "SourceLine": 380
+      "SourceLine": 397,
+      "Revision": "9c09bd3a"
     },
     {
       "BenchClass": "QuaternionSlerp",
@@ -4098,7 +4367,8 @@
         "Sia"
       ],
       "BaselineApi": "Quaternion.Slerp",
-      "SourceLine": 807
+      "SourceLine": 841,
+      "Revision": "c4354ba2"
     },
     {
       "BenchClass": "QuaternionUnitExp",
@@ -4113,7 +4383,8 @@
         "Sia"
       ],
       "BaselineApi": "MathF.Sin",
-      "SourceLine": 628
+      "SourceLine": 662,
+      "Revision": "5f36f820"
     },
     {
       "BenchClass": "QuaternionUnitLog",
@@ -4128,7 +4399,8 @@
         "Sia"
       ],
       "BaselineApi": "System.Math.Clamp",
-      "SourceLine": 692
+      "SourceLine": 726,
+      "Revision": "b0eae99c"
     }
   ],
   "CatalogFunctions": [

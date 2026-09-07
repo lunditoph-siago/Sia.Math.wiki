@@ -51,6 +51,7 @@ CREATE TABLE IF NOT EXISTS measurement (
     component        TEXT NOT NULL DEFAULT '',
     subject          TEXT NOT NULL DEFAULT '',
     bench_class      TEXT NOT NULL,
+    revision         TEXT NOT NULL DEFAULT '',
     method           TEXT NOT NULL,
     full_name        TEXT NOT NULL,
     parameters       TEXT NOT NULL DEFAULT '',
@@ -97,6 +98,7 @@ CREATE INDEX IF NOT EXISTS ix_isa_usage_name ON isa_usage(full_name, isa);
 -- and gives the views an authoritative, current mapping from bench_class to component/operation/priority.
 CREATE TABLE IF NOT EXISTS bench_registry (
     bench_class   TEXT PRIMARY KEY,
+    revision      TEXT NOT NULL DEFAULT '',
     suite         TEXT NOT NULL,
     component     TEXT NOT NULL,
     subject       TEXT NOT NULL DEFAULT '',
@@ -120,10 +122,12 @@ CREATE TABLE IF NOT EXISTS catalog_function (
 --   * machine_id  — timings from different CPUs are not comparable;
 --   * platform    — a browser/WASM run must never merge into a desktop best;
 --   * full_name + parameters — the benchmark's real identity. Grouping by component/operation as well would
---     split a benchmark's history the moment one of its categories was renamed.
+--     split a benchmark's history the moment one of its categories was renamed;
+--   * revision — a rewritten benchmark is a different experiment. Changing what a benchmark measures (fixing
+--     a degenerate input, say) must start a new record rather than silently mixing incomparable timings.
 CREATE VIEW IF NOT EXISTS v_best AS
 SELECT r.machine_id, r.platform,
-       m.full_name, m.parameters, m.bench_class, m.method, m.provider, m.role,
+       m.full_name, m.parameters, m.bench_class, m.revision, m.method, m.provider, m.role,
        COALESCE(NULLIF(reg.component, ''), m.component) AS component,
        COALESCE(NULLIF(reg.subject,   ''), m.subject)   AS subject,
        COALESCE(NULLIF(reg.suite,     ''), m.suite)     AS suite,
@@ -136,7 +140,7 @@ SELECT r.machine_id, r.platform,
 FROM measurement m
 JOIN run r ON r.id = m.run_id
 LEFT JOIN bench_registry reg ON reg.bench_class = m.bench_class
-GROUP BY r.machine_id, r.platform, m.full_name, m.parameters;
+GROUP BY r.machine_id, r.platform, m.full_name, m.parameters, m.revision;
 
 -- The head-to-head scoreboard: the candidate's best against each baseline's best for the same benchmark class.
 -- One row per (benchmark, baseline provider), so adding a second competitor alongside System.Numerics does not
@@ -156,6 +160,7 @@ JOIN v_best s
   AND s.platform    = c.platform
   AND s.bench_class = c.bench_class
   AND s.parameters  = c.parameters
+  AND s.revision    = c.revision
   AND s.role = 'baseline'
 WHERE c.role = 'candidate';
 

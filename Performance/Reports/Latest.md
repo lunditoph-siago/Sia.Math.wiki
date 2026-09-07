@@ -4,66 +4,38 @@
 
 The most recent ingested run, exactly as measured — no cross-run aggregation. For a noise-resistant view use [Leaderboard](Leaderboard.md).
 
-_Generated 2026-09-07 01:32 UTC._
+_Generated 2026-09-07 04:49 UTC._
 
-**Run** `20260907-013226-401073c` · **label** `full-sweep-2026-09-07` · **commit** `401073cd` *(dirty tree)*  
-**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.Float4*`  
+**Run** `20260907-044940.040-401073c` · **label** `full-sweep-2026-09-07` · **commit** `401073cd` *(dirty tree)*  
+**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.UInt*`  
 **Intrinsics** `AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256`
 
 ## Head-to-head
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Code Δ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Float4 | Ceil | Normal | 0.4285 | 0.6705 | 1.56x | 🟠 slower | +4 B |
-| Float4 | Floor | HighPriority | 0.4285 | 0.6697 | 1.56x | 🟠 slower | +4 B |
-| Float4 | Round | HighPriority | 0.4324 | 0.6624 | 1.53x | 🟠 slower | +4 B |
-| Float4 | Trunc | HighPriority | 0.4372 | 0.6670 | 1.53x | 🟠 slower | +4 B |
-| Float4 | Step | Normal | 0.4712 | 0.6703 | 1.42x | 🟠 slower | +4 B |
-| Float4 | SmoothStep | Normal | 0.7975 | 0.9648 | 1.21x | 🟠 slower | -20 B |
-| Float4 | NormalizeSafe | HighPriority | 0.8714 | 1.0023 | 1.15x | 🟠 slower | +11 B |
-| Float4 | Unlerp | Normal | 0.4147 | 0.4519 | 1.09x | ⚪ parity | — |
-| Float4 | Dot | Normal | 0.6684 | 0.7247 | 1.08x | ⚪ parity | +4 B |
-| Float4 | Select | Normal | 0.4295 | 0.4615 | 1.07x | ⚪ parity | +4 B |
-| Float4 | Saturate | Normal | 0.6594 | 0.6981 | 1.06x | ⚪ parity | -20 B |
-| Float4 | Atan | Normal | 17.14 | 18.02 | 1.05x | ⚪ parity | +14 B |
-| Float4 | Exp10 | Normal | 1.6531 | 1.7265 | 1.04x | ⚪ parity | +24 B |
-| Float4 | Exp2 | Normal | 1.6390 | 1.7106 | 1.04x | ⚪ parity | +24 B |
-| Float4 | Exp | Normal | 1.4274 | 1.4856 | 1.04x | ⚪ parity | +24 B |
-| Float4 | Remap | Normal | 0.6546 | 0.6792 | 1.04x | ⚪ parity | -18 B |
-| Float4 | Clamp | Normal | 0.6311 | 0.6522 | 1.03x | ⚪ parity | -20 B |
-| Float4 | Atan2 | Normal | 22.92 | 23.54 | 1.03x | ⚪ parity | +28 B |
-| Float4 | Fmod | Normal | 24.81 | 25.48 | 1.03x | ⚪ parity | +28 B |
-| Float4 | Mul | Normal | 0.4245 | 0.4356 | 1.03x | ⚪ parity | +4 B |
-| Float4 | Acos | Normal | 16.76 | 17.11 | 1.02x | ⚪ parity | +14 B |
-| Float4 | Cos | HighPriority | 6.3383 | 6.4272 | 1.01x | ⚪ parity | — |
-| Float4 | Asin | Normal | 18.49 | 18.64 | 1.01x | ⚪ parity | +14 B |
-| Float4 | Abs | HighPriority | 0.4373 | 0.4392 | 1.00x | ⚪ parity | — |
-| Float4 | Csum | Normal | 0.4371 | 0.4388 | 1.00x | ⚪ parity | +5 B |
-| Float4 | Sin | Normal | 6.9070 | 6.8912 | 1.00x | ⚪ parity | — |
-| Float4 | Log | Normal | 3.7833 | 3.7727 | 1.00x | ⚪ parity | — |
-| Float4 | Log10 | Normal | 4.0628 | 4.0480 | 1.00x | ⚪ parity | — |
-| Float4 | Mad | Normal | 0.4576 | 0.4551 | 0.99x | ⚪ parity | +5 B |
-| Float4 | Rsqrt | Normal | 0.4422 | 0.4395 | 0.99x | ⚪ parity | +4 B |
-| Float4 | Rcp | Normal | 0.4328 | 0.4268 | 0.99x | ⚪ parity | +4 B |
-| Float4 | Frac | Normal | 0.6735 | 0.6629 | 0.98x | ⚪ parity | — |
-| Float4 | Sqrt | Normal | 0.4458 | 0.4385 | 0.98x | ⚪ parity | +4 B |
-| Float4 | Pow | Normal | 60.36 | 58.85 | 0.97x | ⚪ parity | +28 B |
-| Float4 | Log2 | Normal | 4.8528 | 4.3858 | 0.90x | ⚪ parity | — |
-| Float4 | Norm | Normal | 0.7287 | 0.6320 | 0.87x | 🟢 faster | — |
-| Float4 | LengthSq | Normal | 0.8018 | 0.6569 | 0.82x | 🟢 faster | -3 B |
-| Float4 | Length | Normal | 0.7913 | 0.6340 | 0.80x | 🟢 faster | -3 B |
-| Float4 | Min | Normal | 0.6608 | 0.4677 | 0.71x | 🟢 faster | -14 B |
-| Float4 | Max | Normal | 0.6563 | 0.4618 | 0.70x | 🟢 faster | -14 B |
-| Float4 | Add | HighPriority | 0.6796 | 0.4631 | 0.68x | 🟢 faster | +4 B |
-| Float4 | Any | Normal | 0.6613 | 0.4406 | 0.67x | 🟢 faster | -56 B |
-| Float4 | Radians | Normal | 0.6711 | 0.4445 | 0.66x | 🟢 faster | — |
-| Float4 | Degrees | Normal | 0.6653 | 0.4386 | 0.66x | 🟢 faster | — |
-| Float4 | Lerp | Normal | 0.6969 | 0.4353 | 0.62x | 🟢 faster | -17 B |
-| Float4 | SinCos | Normal | 15.24 | 8.3395 | 0.55x | 🟢 faster | -435 B |
-| Float4 | Tan | Normal | 9.4606 | 4.8679 | 0.51x | 🟢 faster | +466 B |
-| Float4 | All | Normal | 0.8976 | 0.4385 | 0.49x | 🟢 dominant | -54 B |
-| Float4 | Cosh | Normal | 17.50 | 8.3489 | 0.48x | 🟢 dominant | +341 B |
-| Float4 | Sinh | Normal | 19.19 | 8.3731 | 0.44x | 🟢 dominant | +341 B |
-| Float4 | Sign | Normal | 1.8153 | 0.6652 | 0.37x | 🟢 dominant | -477 B |
-| Float4 | Tanh | Normal | 30.51 | 6.7530 | 0.22x | 🟢 dominant | +372 B |
+| UInt4 | LeadingZeroCount | LowPriority | 0.4633 | 1.4440 | 3.12x | 🔴 much slower | +44 B |
+| UInt4 | TrailingZeroCount | LowPriority | 0.4670 | 1.4345 | 3.07x | 🔴 much slower | +44 B |
+| UInt4 | PopCount | LowPriority | 0.4783 | 1.4340 | 3.00x | 🔴 much slower | +44 B |
+| UInt4 | Log2 | LowPriority | 0.8065 | 1.6965 | 2.10x | 🔴 much slower | +38 B |
+| UInt4 | IsPow2 | Normal | 0.6704 | 1.1684 | 1.74x | 🟠 slower | +38 B |
+| UInt3 | Log2 | HighPriority | 0.6843 | 1.1807 | 1.73x | 🟠 slower | +40 B |
+| UInt2 | IsPow2 | HighPriority | 0.4522 | 0.6892 | 1.52x | 🟠 slower | +5 B |
+| UInt2 | TrailingZeroCount | HighPriority | 0.4572 | 0.6939 | 1.52x | 🟠 slower | +34 B |
+| UInt2 | LeadingZeroCount | HighPriority | 0.4556 | 0.6758 | 1.48x | 🟠 slower | +34 B |
+| UInt2 | PopCount | HighPriority | 0.4539 | 0.6730 | 1.48x | 🟠 slower | +34 B |
+| UInt3 | RoundUpToPowerOf2 | LowPriority | 0.6612 | 0.8904 | 1.35x | 🟠 slower | +10 B |
+| UInt3 | PopCount | HighPriority | 0.6893 | 0.8928 | 1.30x | 🟠 slower | +40 B |
+| UInt3 | TrailingZeroCount | HighPriority | 0.6764 | 0.8666 | 1.28x | 🟠 slower | +40 B |
+| UInt3 | LeadingZeroCount | HighPriority | 0.7010 | 0.8937 | 1.27x | 🟠 slower | +40 B |
+| UInt4 | RoundUpToPowerOf2 | LowPriority | 0.9833 | 1.1341 | 1.15x | 🟠 slower | -1 B |
+| UInt | Log2 | HighPriority | 0.4180 | 0.4407 | 1.05x | ⚪ parity | -1 B |
+| UInt2 | Log2 | HighPriority | 0.6814 | 0.7004 | 1.03x | ⚪ parity | +40 B |
+| UInt3 | IsPow2 | HighPriority | 0.6804 | 0.6949 | 1.02x | ⚪ parity | +22 B |
+| UInt | IsPow2 | LowPriority | 0.4380 | 0.4438 | 1.01x | ⚪ parity | — |
+| UInt | TrailingZeroCount | LowPriority | 0.4396 | 0.4432 | 1.01x | ⚪ parity | — |
+| UInt | PopCount | LowPriority | 0.4392 | 0.4428 | 1.01x | ⚪ parity | — |
+| UInt | RoundUpToPowerOf2 | HighPriority | 0.4354 | 0.4366 | 1.00x | ⚪ parity | — |
+| UInt | LeadingZeroCount | LowPriority | 0.4401 | 0.4398 | 1.00x | ⚪ parity | — |
+| UInt2 | RoundUpToPowerOf2 | LowPriority | 0.6934 | 0.6805 | 0.98x | ⚪ parity | +21 B |
 

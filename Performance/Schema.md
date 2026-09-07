@@ -85,6 +85,7 @@ One file per run, written once, never modified. The filename is the run id.
       "Component": "BitOps",       // coarse grouping, used for navigation and coverage
       "Subject": "UInt4",          // the concrete type under test
       "BenchClass": "UInt4Log2",
+      "Revision": "3f9c1a02",       // hash of the class's source — a rewritten benchmark is a different experiment
       "Method": "Sia_Log2",
       "FullName": "Sia.Math.Benchmarks.UInt4Log2.Sia_Log2",
       "Parameters": "",
@@ -108,6 +109,24 @@ One file per run, written once, never modified. The filename is the run id.
   ]
 }
 ```
+
+### Why `Revision` exists
+
+A benchmark's timings are only comparable to timings of *the same experiment*. Rewriting a benchmark —
+fixing a degenerate input, changing what it sinks, swapping the baseline call — makes the old numbers
+incomparable, but nothing in the run metadata would say so: same class name, same machine, same commit
+shape. The min-of-mins aggregation would then quietly mix two different experiments and report the
+faster one as the record.
+
+`Revision` is a hash of the class's source text (whitespace-collapsed, so reindenting is not a rewrite).
+It is part of the `v_best` grouping key and of the `v_matchup` join, so a rewritten benchmark starts a
+fresh record instead of inheriting a record it can no longer beat.
+
+This is not hypothetical — it is why the field exists. Two quaternion benchmarks were fed a single
+fixed rotation matrix, which handed `System.Numerics`' branch-on-trace implementation a perfectly
+predicted branch. Fixing the input made the baseline 70% slower and cut the reported gap almost in
+half; without `Revision`, the ledger would have kept reporting the old, unfairly fast baseline as the
+record forever.
 
 ### Why `Subject` exists
 
@@ -166,7 +185,8 @@ The grouping key is deliberately minimal:
 
 - `machine_id` — timings from different CPUs are not comparable;
 - `platform` — a browser/WASM run must never merge into a desktop best;
-- `full_name` + `parameters` — the benchmark's real identity.
+- `full_name` + `parameters` — the benchmark's real identity;
+- `revision` — a rewritten benchmark is a different experiment.
 
 Component, subject, operation and priority are *selected* from `bench_registry` where it still knows
 the class (`COALESCE(NULLIF(reg.x, ''), m.x)`), so renaming a category relabels the whole history
