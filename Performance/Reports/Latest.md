@@ -4,16 +4,17 @@
 
 The most recent ingested run, exactly as measured — no cross-run aggregation. For a noise-resistant view use [Leaderboard](Leaderboard.md).
 
-_Generated 2026-09-07 05:54 UTC._
+_Generated 2026-09-07 08:17 UTC._
 
-**Run** `20260907-055337.922-ed76fcb` · **label** `noise-recheck` · **commit** `ed76fcbe` *(dirty tree)*  
-**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.QuaternionEulerZXY* Sia.Math.Benchmarks.QuaternionLengthSq*`  
+**Run** `20260907-081629.035-48bb9ed` · **label** `final` · **commit** `48bb9edd` *(dirty tree)*  
+**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.Matrix4x4Invert* Sia.Math.Benchmarks.UInt4PopCount* Sia.Math.Benchmarks.UInt4LeadingZeroCount*`  
 **Intrinsics** `AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256`
 
 ## Head-to-head
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Code Δ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Quaternion | EulerZXY | LowPriority | 30.02 | 12.57 | 0.42x | 🟢 dominant | +596 B |
-| Quaternion | LengthSq | Normal | 0.8320 | 0.3446 | 0.41x | 🟢 dominant | -3 B |
+| UInt4 | LeadingZeroCount | LowPriority | 0.4627 | 1.4506 | 3.13x | 🔴 much slower | +44 B |
+| UInt4 | PopCount | LowPriority | 0.4704 | 1.4600 | 3.10x | 🔴 much slower | +44 B |
+| Matrix4x4 | Invert | HighPriority | 16.50 | 8.6055 | 0.52x | 🟢 faster | -258 B |
 

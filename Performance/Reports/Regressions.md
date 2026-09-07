@@ -4,9 +4,22 @@
 
 Every benchmark whose newest observation is materially slower than its own historical best on the same machine and platform. A single entry here is weak evidence (this host is noisy); re-run the named filter and see whether it survives before treating it as a real regression. `Runtime moved` flags rows whose record was set on a different .NET build — codegen changed, so it is not a like-for-like comparison.
 
-_Generated 2026-09-07 05:54 UTC._
+_Generated 2026-09-07 08:17 UTC._
 
 | Type | Operation | Impl | Best ever (ns) | Newest (ns) | Δ | Runtime moved | Run | Commit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | — | — | — |
+| UInt2 | LeadingZeroCount | `Sia_` | 0.6758 | 2.4133 | +257.1% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt3 | LeadingZeroCount | `Sia_` | 0.8937 | 2.6886 | +200.8% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt3 | Log2 | `Sia_` | 1.1807 | 2.9865 | +152.9% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt4 | Log2 | `Sia_` | 1.6965 | 3.3200 | +95.7% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt2 | TrailingZeroCount | `Sia_` | 0.6939 | 1.2804 | +84.5% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt3 | TrailingZeroCount | `Sia_` | 0.8666 | 1.5633 | +80.4% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt2 | PopCount | `Sia_` | 0.6730 | 0.9073 | +34.8% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| Matrix4x4 | TransformNormal | `Sia_` | 0.6781 | 0.9056 | +33.5% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt3 | PopCount | `Sia_` | 0.8928 | 1.1817 | +32.4% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| UInt4 | TrailingZeroCount | `Sia_` | 1.4345 | 1.8692 | +30.3% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| Matrix4x4 | Invert | `Sys_` | 14.46 | 16.50 | +14.1% | no | `20260907-081629.035-48bb9ed` | `48bb9edd` |
+| Float4 | Floor | `Sys_` | 0.3879 | 0.4384 | +13.0% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
+| Matrix4x4 | Invert | `Sia_` | 7.7130 | 8.6055 | +11.6% | no | `20260907-081629.035-48bb9ed` | `48bb9edd` |
+| Float4 | Floor | `Sia_` | 0.6069 | 0.6704 | +10.5% | no | `20260907-080856.474-48bb9ed` | `48bb9edd` |
 

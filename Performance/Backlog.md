@@ -174,6 +174,35 @@ it starts here. Re-run and confirm, then compare against a `Vector128` formulati
 **Risk** — this is the same shape as `ceilpow2`, where delegating per lane to `BitOperations`
 **regressed** and was reverted (see D3). Do not assume the fix is the same.
 
+#### ❌ Attempted and reverted: vector SWAR
+
+The obvious fix — replace the per-lane extract/scalar/insert with branch-free SWAR entirely inside the
+vector registers — was implemented, verified correct, measured, and **reverted because it was slower at
+every width**:
+
+| | before | with SWAR |
+| --- | --- | --- |
+| `UInt4 LeadingZeroCount` | 3.12x | **6.71x** |
+| `UInt3 Log2` | 1.73x | **4.47x** |
+| `UInt4 TrailingZeroCount` | 3.07x | **4.05x** |
+| `UInt4 PopCount` | 3.00x | 3.33x |
+| `UInt2 LeadingZeroCount` | 1.48x | **5.47x** |
+
+Why it loses: `popcnt`/`lzcnt`/`tzcnt` are single-uop instructions with one-per-cycle throughput, and the
+four scalar calls are mutually independent. SWAR replaces them with a **serial dependency chain** —
+about 13 operations for a population count, and roughly 24 for `lzcnt` once the bit-smearing prologue is
+included. Four independent one-cycle instructions plus a short insert chain beat a 24-deep dependent
+chain, and the gap widens as the chain lengthens (hence `lzcnt` being the worst hit and `popcount`,
+which has the shortest chain, being nearly a wash).
+
+This is the same lesson as D3's `ceilpow2`, from the other direction: **staying in the vector register
+file is only a win when the vector formulation is not dramatically longer.** In A1b it paid off because
+the vector form was the *same* length as the scalar one and merely better scheduled. Here it does not.
+
+Any future attempt needs a fundamentally shorter vector formulation — the `pshufb` nibble-lookup
+population count (≈8 operations, `Vector128.Shuffle` is the portable spelling) is the only candidate
+worth trying, and it only helps `countbits`, not `lzcnt`/`tzcnt`.
+
 ### 📊 A4. The library is a 128-bit library
 
 **Hypothesis** — of 14 611 emitted instructions, `xmm` carries 8 919 and `ymm` only 580, across 43 of
@@ -342,7 +371,38 @@ specialisation — is a **0.74x win**. The specialised entry points are the slow
 **Risk** — public API surface change. The repo has not shipped a release, so an incompatible change is
 cheap right now — that will not stay true.
 
-### 📊 D2. `Matrix4x4 Invert` is scalar code wearing a vector type
+### ✅ D2. `Matrix4x4 Invert` was scalar code wearing a vector type — **fixed**
+
+The generated `inverse(float4x4)` extracted all 16 components into locals, computed 18 two-by-two minors
+and 16 cofactors one float at a time, and closed with four `new float4(m00, -m10, m20, -m30) * rcpDet`
+scalar gathers.
+
+Rewritten so each output column is computed four lanes at a time. The key realisation is that the three
+operand sets are transposes:
+
+```csharp
+var p = transpose(new float4x4(r2, r2, r1, r1));   // p.c0 = (r2.x, r2.x, r1.x, r1.x)
+var q = transpose(new float4x4(r3, r3, r3, r2));
+var t = transpose(new float4x4(r1, r0, r0, r0));
+```
+
+so lane 0 of every minor is the "23" pair, lane 2 the "13" pair and lane 3 the "12" pair — exactly the
+operands the scalar cofactors consumed. Six minors and four cofactor columns then become one vector
+expression each, and the alternating signs fold into the reciprocal (`x * (-d)` and `(-x) * d` round
+identically, since negation only flips a sign bit).
+
+| | before | after |
+| --- | --- | --- |
+| `Matrix4x4 Invert` | 17.77 ns | **8.61 ns** |
+| vs `System.Numerics` | 1.23x slower | **0.59x — 1.7x faster** |
+| native code size | 1 319 B | **596 B** |
+
+`double4x4` inherits the same rewrite, since it is expressed in the library's own vector types.
+
+**Verified bit-identical** over 100 000 matrices, one in seven near-singular, comparing raw bit patterns
+against the old scalar body. Zero mismatches — the per-lane rule held.
+
+### 📊 D2-legacy. The original diagnosis
 
 **Hypothesis** — 17.76 ns against 14.46 ns, 1 319 bytes against 854. The generated `inverse(float4x4)`
 is **entirely scalar**: it opens by extracting all 16 components into locals (`var r0x = r0.x; …`),

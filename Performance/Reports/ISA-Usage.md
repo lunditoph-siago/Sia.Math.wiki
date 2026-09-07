@@ -4,7 +4,7 @@
 
 What the JIT actually emitted, harvested from BenchmarkDotNet's disassembly export. This is the evidence layer for instruction-set work: it separates "the host supports AVX-512" from "this call site reached it".
 
-_Generated 2026-09-07 05:54 UTC._
+_Generated 2026-09-07 08:17 UTC._
 
 ## `b930af2f482b` — 11th Gen Intel Core i5-11400H 2.70GHz
 
@@ -26,12 +26,12 @@ _Generated 2026-09-07 05:54 UTC._
 | Float2 | Abs | Sys | 2 | · | · | · | · | · | · | · | 1 |
 | Float2 | Acos | Sia | 9 | · | · | · | · | · | · | · | 9 |
 | Float2 | Acos | Sys | 6 | · | · | · | · | · | · | · | 9 |
-| Float2 | Add | Sia | 6 | · | · | · | · | · | · | · | 1 |
-| Float2 | Add | Sys | 6 | · | · | · | · | · | · | · | 1 |
-| Float2 | All | Sia | 7 | · | · | · | · | · | · | · | 3 |
-| Float2 | All | Sys | 6 | · | · | · | · | · | · | · | 13 |
-| Float2 | Any | Sia | 3 | · | 2 | · | · | · | · | · | 3 |
-| Float2 | Any | Sys | 6 | · | · | · | · | · | · | · | 13 |
+| Float2 | Add | Sia | 24 | · | · | · | · | · | · | · | 4 |
+| Float2 | Add | Sys | 24 | · | · | · | · | · | · | · | 4 |
+| Float2 | All | Sia | 28 | · | · | · | · | · | · | · | 12 |
+| Float2 | All | Sys | 24 | · | · | · | · | · | · | · | 52 |
+| Float2 | Any | Sia | 12 | · | 8 | · | · | · | · | · | 12 |
+| Float2 | Any | Sys | 24 | · | · | · | · | · | · | · | 52 |
 | Float2 | Asin | Sia | 9 | · | · | · | · | · | · | · | 9 |
 | Float2 | Asin | Sys | 6 | · | · | · | · | · | · | · | 9 |
 | Float2 | Atan | Sia | 9 | · | · | · | · | · | · | · | 9 |
@@ -76,12 +76,12 @@ _Generated 2026-09-07 05:54 UTC._
 | Float2 | Log10 | Sys | 5 | · | · | · | · | · | · | · | 12 |
 | Float2 | Log2 | Sia | 3 | · | · | · | · | · | · | · | 12 |
 | Float2 | Log2 | Sys | 4 | · | · | · | · | · | · | · | 12 |
-| Float2 | Mad | Sia | 3 | · | · | · | · | 1 | · | · | 1 |
-| Float2 | Mad | Sys | 5 | · | · | · | · | · | · | · | 1 |
-| Float2 | Max | Sia | 6 | · | · | · | · | · | · | · | 1 |
-| Float2 | Max | Sys | 5 | · | 2 | · | · | · | · | · | 1 |
-| Float2 | Min | Sia | 6 | · | · | · | · | · | · | · | 1 |
-| Float2 | Min | Sys | 5 | · | 2 | · | · | · | · | · | 1 |
+| Float2 | Mad | Sia | 12 | · | · | · | · | 4 | · | · | 4 |
+| Float2 | Mad | Sys | 20 | · | · | · | · | · | · | · | 4 |
+| Float2 | Max | Sia | 24 | · | · | · | · | · | · | · | 4 |
+| Float2 | Max | Sys | 20 | · | 8 | · | · | · | · | · | 4 |
+| Float2 | Min | Sia | 24 | · | · | · | · | · | · | · | 4 |
+| Float2 | Min | Sys | 20 | · | 8 | · | · | · | · | · | 4 |
 | Float2 | Mul | Sia | 3 | · | · | · | · | · | · | · | 1 |
 | Float2 | Mul | Sys | 3 | · | · | · | · | · | · | · | 1 |
 | Float2 | Norm | Sia | 8 | · | · | · | · | · | · | · | 1 |
@@ -92,8 +92,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Float2 | Pow | Sys | 8 | · | · | · | · | · | · | · | 9 |
 | Float2 | Radians | Sia | 3 | · | · | · | · | · | · | · | 1 |
 | Float2 | Radians | Sys | 4 | · | · | · | · | · | · | · | 1 |
-| Float2 | Rcp | Sia | 3 | · | · | · | · | · | · | · | 1 |
-| Float2 | Rcp | Sys | 3 | · | · | · | · | · | · | · | 1 |
+| Float2 | Rcp | Sia | 12 | · | · | · | · | · | · | · | 4 |
+| Float2 | Rcp | Sys | 12 | · | · | · | · | · | · | · | 4 |
 | Float2 | Remap | Sia | 9 | · | · | · | · | 1 | · | · | 1 |
 | Float2 | Remap | Sys | 12 | · | · | · | · | 1 | · | · | 1 |
 | Float2 | Round | Sia | 2 | · | · | · | · | · | · | · | 1 |
@@ -112,8 +112,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Float2 | SinCos | Sys | 10 | · | · | · | · | · | · | · | 15 |
 | Float2 | Sinh | Sia | 29 | 1 | 2 | · | · | 5 | · | · | 23 |
 | Float2 | Sinh | Sys | 6 | · | · | · | · | · | · | · | 9 |
-| Float2 | SmoothStep | Sia | 19 | · | · | · | · | · | · | · | 1 |
-| Float2 | SmoothStep | Sys | 16 | · | 4 | · | · | · | · | · | 1 |
+| Float2 | SmoothStep | Sia | 76 | · | · | · | · | · | · | · | 4 |
+| Float2 | SmoothStep | Sys | 64 | · | 16 | · | · | · | · | · | 4 |
 | Float2 | Sqrt | Sia | 2 | · | · | · | · | · | · | · | 1 |
 | Float2 | Sqrt | Sys | 2 | · | · | · | · | · | · | · | 1 |
 | Float2 | Step | Sia | 4 | · | · | · | · | · | · | · | 1 |
@@ -248,8 +248,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Float4 | Atan | Sys | 14 | · | · | · | · | · | · | · | 11 |
 | Float4 | Atan2 | Sia | 24 | · | · | · | · | · | · | · | 11 |
 | Float4 | Atan2 | Sys | 18 | · | · | · | · | · | · | · | 11 |
-| Float4 | Ceil | Sia | 2 | · | · | · | · | · | · | · | 1 |
-| Float4 | Ceil | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Float4 | Ceil | Sia | 8 | · | · | · | · | · | · | · | 4 |
+| Float4 | Ceil | Sys | 4 | · | · | · | · | · | · | · | 4 |
 | Float4 | Clamp | Sia | 9 | · | · | · | · | · | · | · | 1 |
 | Float4 | Clamp | Sys | 6 | · | 4 | · | · | · | · | · | 1 |
 | Float4 | Cos | Sia | 3 | · | · | · | · | · | · | · | 12 |
@@ -268,8 +268,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Float4 | Exp10 | Sys | 22 | 1 | 2 | · | · | 5 | · | · | 3 |
 | Float4 | Exp2 | Sia | 25 | 1 | 2 | · | · | 5 | · | · | 5 |
 | Float4 | Exp2 | Sys | 22 | 1 | 2 | · | · | 5 | · | · | 3 |
-| Float4 | Floor | Sia | 2 | · | · | · | · | · | · | · | 1 |
-| Float4 | Floor | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Float4 | Floor | Sia | 8 | · | · | · | · | · | · | · | 4 |
+| Float4 | Floor | Sys | 4 | · | · | · | · | · | · | · | 4 |
 | Float4 | Fmod | Sia | 24 | · | · | · | · | · | · | · | 11 |
 | Float4 | Fmod | Sys | 18 | · | · | · | · | · | · | · | 11 |
 | Float4 | Frac | Sia | 3 | · | · | · | · | · | · | · | 1 |
@@ -296,8 +296,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Float4 | Mul | Sys | 2 | · | · | · | · | · | · | · | 1 |
 | Float4 | Norm | Sia | 4 | · | · | · | · | · | · | · | 1 |
 | Float4 | Norm | Sys | 4 | · | · | · | · | · | · | · | 1 |
-| Float4 | NormalizeSafe | Sia | 9 | · | · | · | · | · | · | · | 1 |
-| Float4 | NormalizeSafe | Sys | 7 | · | · | · | · | · | · | · | 5 |
+| Float4 | NormalizeSafe | Sia | 36 | · | · | · | · | · | · | · | 4 |
+| Float4 | NormalizeSafe | Sys | 28 | · | · | · | · | · | · | · | 20 |
 | Float4 | Pow | Sia | 24 | · | · | · | · | · | · | · | 11 |
 | Float4 | Pow | Sys | 18 | · | · | · | · | · | · | · | 11 |
 | Float4 | Radians | Sia | 3 | · | · | · | · | · | · | · | 1 |
@@ -306,8 +306,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Float4 | Rcp | Sys | 2 | · | · | · | · | · | · | · | 1 |
 | Float4 | Remap | Sia | 9 | · | · | · | · | 1 | · | · | 1 |
 | Float4 | Remap | Sys | 10 | · | · | · | · | 1 | · | · | 1 |
-| Float4 | Round | Sia | 2 | · | · | · | · | · | · | · | 1 |
-| Float4 | Round | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Float4 | Round | Sia | 8 | · | · | · | · | · | · | · | 4 |
+| Float4 | Round | Sys | 4 | · | · | · | · | · | · | · | 4 |
 | Float4 | Rsqrt | Sia | 4 | · | · | · | · | · | · | · | 1 |
 | Float4 | Rsqrt | Sys | 3 | · | · | · | · | · | · | · | 1 |
 | Float4 | Saturate | Sia | 9 | · | · | · | · | · | · | · | 1 |
@@ -322,18 +322,18 @@ _Generated 2026-09-07 05:54 UTC._
 | Float4 | SinCos | Sys | 6 | · | · | · | · | · | · | · | 15 |
 | Float4 | Sinh | Sia | 28 | 1 | 2 | · | · | 5 | · | · | 26 |
 | Float4 | Sinh | Sys | 14 | · | · | · | · | · | · | · | 11 |
-| Float4 | SmoothStep | Sia | 19 | · | · | · | · | · | · | · | 1 |
-| Float4 | SmoothStep | Sys | 16 | · | 4 | · | · | · | · | · | 1 |
+| Float4 | SmoothStep | Sia | 76 | · | · | · | · | · | · | · | 4 |
+| Float4 | SmoothStep | Sys | 64 | · | 16 | · | · | · | · | · | 4 |
 | Float4 | Sqrt | Sia | 2 | · | · | · | · | · | · | · | 1 |
 | Float4 | Sqrt | Sys | 1 | · | · | · | · | · | · | · | 1 |
-| Float4 | Step | Sia | 4 | · | · | · | · | · | · | · | 1 |
-| Float4 | Step | Sys | 3 | · | · | · | · | · | · | · | 1 |
+| Float4 | Step | Sia | 16 | · | · | · | · | · | · | · | 4 |
+| Float4 | Step | Sys | 12 | · | · | · | · | · | · | · | 4 |
 | Float4 | Tan | Sia | 5 | · | · | · | · | · | · | · | 12 |
 | Float4 | Tan | Sys | 14 | · | · | · | · | · | · | · | 11 |
 | Float4 | Tanh | Sia | 36 | 1 | 2 | · | · | 5 | · | · | 24 |
 | Float4 | Tanh | Sys | 14 | · | · | · | · | · | · | · | 11 |
-| Float4 | Trunc | Sia | 2 | · | · | · | · | · | · | · | 1 |
-| Float4 | Trunc | Sys | 1 | · | · | · | · | · | · | · | 1 |
+| Float4 | Trunc | Sia | 8 | · | · | · | · | · | · | · | 4 |
+| Float4 | Trunc | Sys | 4 | · | · | · | · | · | · | · | 4 |
 | Float4 | Unlerp | Sia | 6 | · | · | · | · | · | · | · | 1 |
 | Float4 | Unlerp | Sys | 6 | · | · | · | · | · | · | · | 1 |
 | Matrix3x2 | Add | Sia | 3 | · | · | · | · | · | · | · | 3 |
@@ -388,8 +388,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Matrix4x4 | CreateTRS | Sys | 72 | · | · | · | · | 6 | · | · | 6 |
 | Matrix4x4 | Equals | Sia | 52 | · | · | · | · | · | · | · | 66 |
 | Matrix4x4 | Equals | Sys | 34 | · | 4 | · | · | · | · | · | 18 |
-| Matrix4x4 | Invert | Sia | 1 | · | · | · | · | · | · | · | 11 |
-| Matrix4x4 | Invert | Sys | 3 | · | 3 | · | · | · | · | · | 12 |
+| Matrix4x4 | Invert | Sia | 6 | · | · | · | · | · | · | · | 66 |
+| Matrix4x4 | Invert | Sys | 18 | · | 18 | · | · | · | · | · | 72 |
 | Matrix4x4 | Lerp | Sia | 6 | · | · | · | · | · | · | · | 4 |
 | Matrix4x4 | Lerp | Sys | 24 | · | · | · | · | 4 | · | · | 8 |
 | Matrix4x4 | Mul | Sia | 13 | · | · | · | · | 3 | · | · | 3 |
@@ -402,10 +402,10 @@ _Generated 2026-09-07 05:54 UTC._
 | Matrix4x4 | Subtract | Sys | 20 | · | · | · | · | · | · | · | 8 |
 | Matrix4x4 | Transform | Sia | 12 | · | · | · | · | 3 | · | · | 2 |
 | Matrix4x4 | Transform | Sys | 15 | · | · | · | · | 3 | · | · | 2 |
-| Matrix4x4 | TransformNormal | Sia | 14 | · | · | · | · | 2 | · | · | 2 |
-| Matrix4x4 | TransformNormal | Sys | 12 | · | · | · | · | 2 | · | · | 2 |
-| Matrix4x4 | TransformPoint | Sia | 18 | · | · | · | · | 3 | · | · | 2 |
-| Matrix4x4 | TransformPoint | Sys | 13 | · | · | · | · | 2 | · | · | 2 |
+| Matrix4x4 | TransformNormal | Sia | 56 | · | · | · | · | 8 | · | · | 8 |
+| Matrix4x4 | TransformNormal | Sys | 48 | · | · | · | · | 8 | · | · | 8 |
+| Matrix4x4 | TransformPoint | Sia | 72 | · | · | · | · | 12 | · | · | 8 |
+| Matrix4x4 | TransformPoint | Sys | 52 | · | · | · | · | 8 | · | · | 8 |
 | Matrix4x4 | Transpose | Sia | 7 | · | · | · | · | · | · | · | 2 |
 | Matrix4x4 | Transpose | Sys | 20 | · | · | · | · | · | · | · | 7 |
 | Physics | AabbContains | Sia | 7 | · | · | · | · | · | · | · | 6 |
@@ -418,18 +418,18 @@ _Generated 2026-09-07 05:54 UTC._
 | Physics | AabbUnionFair | Sys | 22 | · | 4 | · | · | · | · | · | 3 |
 | Physics | FiniteFloat3 | Sia | 2 | · | 2 | · | · | · | · | · | 17 |
 | Physics | FiniteFloat3 | Sys | 5 | · | 4 | · | · | · | · | · | 3 |
-| Physics | Float3CompareAll | Sia | 11 | · | · | · | · | · | · | · | 16 |
-| Physics | Float3CompareAll | Sys | 6 | · | 2 | · | · | · | · | · | 3 |
+| Physics | Float3CompareAll | Sia | 44 | · | · | · | · | · | · | · | 64 |
+| Physics | Float3CompareAll | Sys | 24 | · | 8 | · | · | · | · | · | 12 |
 | Physics | Float3LerpFull | Sia | 8 | · | · | · | · | 1 | · | · | 1 |
 | Physics | Float3LerpFull | Sys | 11 | · | · | · | · | 1 | · | · | 1 |
 | Physics | Float3NaNAny | Sia | 3 | · | · | · | · | · | · | · | 12 |
 | Physics | Float3NaNAny | Sys | 8 | · | · | · | · | · | · | · | 3 |
-| Physics | Float3RcpFull | Sia | 8 | · | · | · | · | · | · | · | 1 |
-| Physics | Float3RcpFull | Sys | 9 | · | · | · | · | · | · | · | 1 |
+| Physics | Float3RcpFull | Sia | 32 | · | · | · | · | · | · | · | 4 |
+| Physics | Float3RcpFull | Sys | 36 | · | · | · | · | · | · | · | 4 |
 | Physics | Float3RsqrtFull | Sia | 9 | · | · | · | · | · | · | · | 1 |
 | Physics | Float3RsqrtFull | Sys | 10 | · | · | · | · | · | · | · | 1 |
-| Physics | Float3SqrtFull | Sia | 7 | · | · | · | · | · | · | · | 1 |
-| Physics | Float3SqrtFull | Sys | 8 | · | · | · | · | · | · | · | 1 |
+| Physics | Float3SqrtFull | Sia | 28 | · | · | · | · | · | · | · | 4 |
+| Physics | Float3SqrtFull | Sys | 32 | · | · | · | · | · | · | · | 4 |
 | Physics | MatrixTransformCompose | Sia | 59 | · | · | · | · | 8 | · | · | 5 |
 | Physics | MatrixTransformCompose | Sys | 74 | · | · | · | · | 12 | · | · | 8 |
 | Physics | MatrixTransformInverse | Sia | 56 | · | · | · | · | 2 | · | · | 3 |
@@ -448,8 +448,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Physics | QuaternionInverseFull | Sys | 13 | · | · | · | · | · | · | · | 1 |
 | Physics | QuaternionNormalizeFull | Sia | 11 | · | · | · | · | · | · | · | 1 |
 | Physics | QuaternionNormalizeFull | Sys | 11 | · | · | · | · | · | · | · | 1 |
-| Physics | QuaternionNormalizeSafeFull | Sia | 16 | · | · | · | · | · | · | · | 14 |
-| Physics | QuaternionNormalizeSafeFull | Sys | 16 | · | · | · | · | · | · | · | 6 |
+| Physics | QuaternionNormalizeSafeFull | Sia | 64 | · | · | · | · | · | · | · | 56 |
+| Physics | QuaternionNormalizeSafeFull | Sys | 64 | · | · | · | · | · | · | · | 24 |
 | Physics | RigidTransformCompose | Sia | 54 | · | · | · | · | · | · | · | 3 |
 | Physics | RigidTransformCompose | Sys | 63 | · | · | · | · | 9 | · | · | 1 |
 | Physics | RigidTransformInverse | Sia | 39 | · | · | · | · | · | · | · | 2 |
@@ -464,10 +464,10 @@ _Generated 2026-09-07 05:54 UTC._
 | Quaternion | Conjugate | Sys | 4 | · | · | · | · | · | · | · | 2 |
 | Quaternion | CreateFromAxisAngle | Sia | 38 | · | · | · | · | · | · | · | 18 |
 | Quaternion | CreateFromAxisAngle | Sys | 24 | · | · | · | · | · | · | · | 30 |
-| Quaternion | CreateFromRotationMatrix | Sia | 243 | · | 39 | · | · | · | · | · | 108 |
-| Quaternion | CreateFromRotationMatrix | Sys | 504 | · | · | · | · | · | · | · | 156 |
-| Quaternion | Dot | Sia | 6 | · | · | · | · | · | · | · | 2 |
-| Quaternion | Dot | Sys | 4 | · | · | · | · | · | · | · | 2 |
+| Quaternion | CreateFromRotationMatrix | Sia | 339 | · | 72 | · | · | · | · | · | 153 |
+| Quaternion | CreateFromRotationMatrix | Sys | 756 | · | · | · | · | · | · | · | 234 |
+| Quaternion | Dot | Sia | 15 | · | · | · | · | · | · | · | 5 |
+| Quaternion | Dot | Sys | 10 | · | · | · | · | · | · | · | 5 |
 | Quaternion | EulerXYZ | Sia | 62 | · | · | · | · | · | · | · | 24 |
 | Quaternion | EulerXYZ | Sys | 116 | · | · | · | · | 12 | · | · | 40 |
 | Quaternion | EulerXZY | Sia | 62 | · | · | · | · | · | · | · | 24 |
@@ -490,8 +490,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Quaternion | LengthSq | Sys | 10 | · | · | · | · | · | · | · | 10 |
 | Quaternion | Lerp | Sia | 20 | · | · | · | · | 2 | · | · | 10 |
 | Quaternion | Lerp | Sys | 24 | · | · | · | · | 2 | · | · | 2 |
-| Quaternion | Log | Sia | 68 | · | · | · | · | · | · | · | 18 |
-| Quaternion | Log | Sys | 60 | · | · | · | · | · | · | · | 32 |
+| Quaternion | Log | Sia | 170 | · | · | · | · | · | · | · | 45 |
+| Quaternion | Log | Sys | 150 | · | · | · | · | · | · | · | 80 |
 | Quaternion | LookRotation | Sia | 109 | · | 13 | · | · | · | · | · | 8 |
 | Quaternion | LookRotation | Sys | 265 | · | 2 | · | · | · | · | · | 50 |
 | Quaternion | LookRotationSafe | Sia | 201 | · | 29 | · | · | · | · | · | 48 |
@@ -500,8 +500,8 @@ _Generated 2026-09-07 05:54 UTC._
 | Quaternion | Mul | Sys | 36 | · | · | · | · | 6 | · | · | 2 |
 | Quaternion | Normalize | Sia | 8 | · | · | · | · | · | · | · | 2 |
 | Quaternion | Normalize | Sys | 8 | · | · | · | · | · | · | · | 2 |
-| Quaternion | NormalizeSafe | Sia | 18 | · | · | · | · | · | · | · | 28 |
-| Quaternion | NormalizeSafe | Sys | 18 | · | · | · | · | · | · | · | 12 |
+| Quaternion | NormalizeSafe | Sia | 45 | · | · | · | · | · | · | · | 70 |
+| Quaternion | NormalizeSafe | Sys | 45 | · | · | · | · | · | · | · | 30 |
 | Quaternion | Rotate | Sia | 44 | · | · | · | · | · | · | · | 2 |
 | Quaternion | Rotate | Sys | 78 | · | · | · | · | 12 | · | · | 2 |
 | Quaternion | RotateX | Sia | 20 | · | · | · | · | · | · | · | 18 |
@@ -510,14 +510,14 @@ _Generated 2026-09-07 05:54 UTC._
 | Quaternion | RotateY | Sys | 14 | · | · | · | · | · | · | · | 30 |
 | Quaternion | RotateZ | Sia | 20 | · | · | · | · | · | · | · | 18 |
 | Quaternion | RotateZ | Sys | 14 | · | · | · | · | · | · | · | 30 |
-| Quaternion | RotationFromMatrix | Sia | 813 | · | 78 | · | · | · | · | · | 288 |
-| Quaternion | RotationFromMatrix | Sys | 504 | · | · | · | · | · | · | · | 157 |
+| Quaternion | RotationFromMatrix | Sia | 1176 | · | 144 | · | · | · | · | · | 411 |
+| Quaternion | RotationFromMatrix | Sys | 756 | · | · | · | · | · | · | · | 236 |
 | Quaternion | Slerp | Sia | 74 | · | · | · | · | 2 | · | · | 38 |
 | Quaternion | Slerp | Sys | 70 | · | · | · | · | · | · | · | 36 |
 | Quaternion | UnitExp | Sia | 58 | · | · | · | · | · | · | · | 18 |
 | Quaternion | UnitExp | Sys | 44 | · | · | · | · | · | · | · | 18 |
-| Quaternion | UnitLog | Sia | 48 | · | · | · | · | · | · | · | 16 |
-| Quaternion | UnitLog | Sys | 42 | · | · | · | · | · | · | · | 30 |
+| Quaternion | UnitLog | Sia | 120 | · | · | · | · | · | · | · | 40 |
+| Quaternion | UnitLog | Sys | 105 | · | · | · | · | · | · | · | 75 |
 | UInt | IsPow2 | Sia | · | · | · | 1 | · | · | · | · | 10 |
 | UInt | IsPow2 | Sys | · | · | · | 1 | · | · | · | · | 10 |
 | UInt | LeadingZeroCount | Sia | 2 | · | · | · | · | · | 1 | · | 2 |
@@ -530,42 +530,42 @@ _Generated 2026-09-07 05:54 UTC._
 | UInt | RoundUpToPowerOf2 | Sys | 2 | · | · | 1 | · | · | 1 | · | 4 |
 | UInt | TrailingZeroCount | Sia | 2 | · | · | · | 1 | · | · | · | 2 |
 | UInt | TrailingZeroCount | Sys | 2 | · | · | · | 1 | · | · | · | 2 |
-| UInt2 | IsPow2 | Sia | 3 | · | · | 2 | · | · | · | · | 21 |
-| UInt2 | IsPow2 | Sys | 3 | · | · | 2 | · | · | · | · | 21 |
-| UInt2 | LeadingZeroCount | Sia | 11 | · | · | · | · | · | 2 | · | 3 |
-| UInt2 | LeadingZeroCount | Sys | 5 | · | · | · | · | · | 2 | · | 2 |
+| UInt2 | IsPow2 | Sia | 12 | · | · | 8 | · | · | · | · | 84 |
+| UInt2 | IsPow2 | Sys | 12 | · | · | 8 | · | · | · | · | 84 |
+| UInt2 | LeadingZeroCount | Sia | 113 | · | · | · | · | · | 2 | · | 9 |
+| UInt2 | LeadingZeroCount | Sys | 20 | · | · | · | · | · | 8 | · | 8 |
 | UInt2 | Log2 | Sia | 14 | · | · | · | · | · | 2 | · | 3 |
 | UInt2 | Log2 | Sys | 5 | · | · | · | · | · | 2 | · | 6 |
-| UInt2 | PopCount | Sia | 11 | · | · | · | · | · | · | 2 | 3 |
-| UInt2 | PopCount | Sys | 5 | · | · | · | · | · | · | 2 | 2 |
+| UInt2 | PopCount | Sia | 74 | · | · | · | · | · | · | 2 | 9 |
+| UInt2 | PopCount | Sys | 20 | · | · | · | · | · | · | 8 | 8 |
 | UInt2 | RoundUpToPowerOf2 | Sia | 18 | · | · | · | · | · | · | · | 2 |
 | UInt2 | RoundUpToPowerOf2 | Sys | 5 | · | · | 2 | · | · | 2 | · | 6 |
-| UInt2 | TrailingZeroCount | Sia | 11 | · | · | · | 2 | · | · | · | 3 |
-| UInt2 | TrailingZeroCount | Sys | 5 | · | · | · | 2 | · | · | · | 2 |
+| UInt2 | TrailingZeroCount | Sia | 89 | · | · | · | 2 | · | · | · | 9 |
+| UInt2 | TrailingZeroCount | Sys | 20 | · | · | · | 8 | · | · | · | 8 |
 | UInt3 | IsPow2 | Sia | 4 | · | · | 3 | · | · | · | · | 31 |
 | UInt3 | IsPow2 | Sys | 4 | · | · | 3 | · | · | · | · | 27 |
-| UInt3 | LeadingZeroCount | Sia | 13 | · | · | · | · | · | 3 | · | 4 |
-| UInt3 | LeadingZeroCount | Sys | 6 | · | · | · | · | · | 3 | · | 3 |
-| UInt3 | Log2 | Sia | 16 | · | · | · | · | · | 3 | · | 4 |
-| UInt3 | Log2 | Sys | 6 | · | · | · | · | · | 3 | · | 9 |
-| UInt3 | PopCount | Sia | 13 | · | · | · | · | · | · | 3 | 4 |
-| UInt3 | PopCount | Sys | 6 | · | · | · | · | · | · | 3 | 3 |
-| UInt3 | RoundUpToPowerOf2 | Sia | 19 | · | · | · | · | · | · | · | 3 |
-| UInt3 | RoundUpToPowerOf2 | Sys | 6 | · | · | 3 | · | · | 3 | · | 8 |
-| UInt3 | TrailingZeroCount | Sia | 13 | · | · | · | 3 | · | · | · | 4 |
-| UInt3 | TrailingZeroCount | Sys | 6 | · | · | · | 3 | · | · | · | 3 |
-| UInt4 | IsPow2 | Sia | 5 | · | · | 4 | · | · | · | · | 41 |
-| UInt4 | IsPow2 | Sys | 5 | · | · | 4 | · | · | · | · | 33 |
-| UInt4 | LeadingZeroCount | Sia | 15 | · | · | · | · | · | 4 | · | 4 |
-| UInt4 | LeadingZeroCount | Sys | 7 | · | · | · | · | · | 4 | · | 4 |
-| UInt4 | Log2 | Sia | 18 | · | · | · | · | · | 4 | · | 4 |
-| UInt4 | Log2 | Sys | 7 | · | · | · | · | · | 4 | · | 12 |
-| UInt4 | PopCount | Sia | 15 | · | · | · | · | · | · | 4 | 4 |
-| UInt4 | PopCount | Sys | 7 | · | · | · | · | · | · | 4 | 4 |
-| UInt4 | RoundUpToPowerOf2 | Sia | 20 | · | · | · | · | · | · | · | 4 |
-| UInt4 | RoundUpToPowerOf2 | Sys | 7 | · | · | 4 | · | · | 4 | · | 10 |
-| UInt4 | TrailingZeroCount | Sia | 15 | · | · | · | 4 | · | · | · | 4 |
-| UInt4 | TrailingZeroCount | Sys | 7 | · | · | · | 4 | · | · | · | 4 |
+| UInt3 | LeadingZeroCount | Sia | 118 | · | · | · | · | · | 3 | · | 13 |
+| UInt3 | LeadingZeroCount | Sys | 24 | · | · | · | · | · | 12 | · | 12 |
+| UInt3 | Log2 | Sia | 127 | · | · | · | · | · | 3 | · | 13 |
+| UInt3 | Log2 | Sys | 24 | · | · | · | · | · | 12 | · | 36 |
+| UInt3 | PopCount | Sia | 79 | · | · | · | · | · | · | 3 | 13 |
+| UInt3 | PopCount | Sys | 24 | · | · | · | · | · | · | 12 | 12 |
+| UInt3 | RoundUpToPowerOf2 | Sia | 76 | · | · | · | · | · | · | · | 12 |
+| UInt3 | RoundUpToPowerOf2 | Sys | 24 | · | · | 12 | · | · | 12 | · | 32 |
+| UInt3 | TrailingZeroCount | Sia | 94 | · | · | · | 3 | · | · | · | 13 |
+| UInt3 | TrailingZeroCount | Sys | 24 | · | · | · | 12 | · | · | · | 12 |
+| UInt4 | IsPow2 | Sia | 20 | · | · | 16 | · | · | · | · | 164 |
+| UInt4 | IsPow2 | Sys | 20 | · | · | 16 | · | · | · | · | 132 |
+| UInt4 | LeadingZeroCount | Sia | 153 | · | · | · | · | · | 12 | · | 24 |
+| UInt4 | LeadingZeroCount | Sys | 42 | · | · | · | · | · | 24 | · | 24 |
+| UInt4 | Log2 | Sia | 132 | · | · | · | · | · | 4 | · | 16 |
+| UInt4 | Log2 | Sys | 28 | · | · | · | · | · | 16 | · | 48 |
+| UInt4 | PopCount | Sia | 114 | · | · | · | · | · | · | 12 | 24 |
+| UInt4 | PopCount | Sys | 42 | · | · | · | · | · | · | 24 | 24 |
+| UInt4 | RoundUpToPowerOf2 | Sia | 80 | · | · | · | · | · | · | · | 16 |
+| UInt4 | RoundUpToPowerOf2 | Sys | 28 | · | · | 16 | · | · | 16 | · | 40 |
+| UInt4 | TrailingZeroCount | Sia | 99 | · | · | · | 4 | · | · | · | 16 |
+| UInt4 | TrailingZeroCount | Sys | 28 | · | · | · | 16 | · | · | · | 16 |
 
 ## Notable instructions
 
@@ -573,17 +573,17 @@ Instructions that are either a deliberate win or a known missed opportunity — 
 
 | Mnemonic | ISA | Operands | Call sites | Total | Components |
 | --- | --- | --- | --- | --- | --- |
-| `vinsertps` | AVX | xmm | 228 | 1076 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vpermilps` | AVX | xmm | 38 | 497 | Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vmovshdup` | AVX | xmm | 124 | 301 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vunpckhps` | AVX | xmm | 103 | 276 | Matrix3x2,Physics,Matrix4x4,Float3,Float4,Quaternion |
-| `vdpps` | AVX | xmm | 74 | 166 | Physics,Float2,Float3,Float4,Quaternion |
-| `vpternlogd` | AVX512 | xmm | 6 | 150 | Matrix3x2,Matrix4x4,Quaternion |
-| `vshufps` | AVX | xmm | 53 | 113 | Physics,Matrix4x4,Float4,Quaternion |
-| `vblendvps` | AVX | xmm | 48 | 60 | Physics,Float2,Float3,Float4,Quaternion |
-| `blsr` | BMI | gpr | 8 | 20 | BitOps |
+| `vinsertps` | AVX | xmm | 228 | 1274 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vpermilps` | AVX | xmm | 38 | 596 | Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vmovshdup` | AVX | xmm | 124 | 355 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vunpckhps` | AVX | xmm | 103 | 324 | Matrix3x2,Physics,Matrix4x4,Float3,Float4,Quaternion |
+| `vpternlogd` | AVX512 | xmm | 6 | 249 | Matrix3x2,Matrix4x4,Quaternion |
+| `vdpps` | AVX | xmm | 74 | 214 | Physics,Float2,Float3,Float4,Quaternion |
+| `vshufps` | AVX | xmm | 53 | 128 | Physics,Matrix4x4,Float4,Quaternion |
+| `vblendvps` | AVX | xmm | 48 | 81 | Physics,Float2,Float3,Float4,Quaternion |
+| `blsr` | BMI | gpr | 8 | 56 | BitOps |
 
-## Body-size outliers (30)
+## Body-size outliers (27)
 
 Matchups where one side compiled to a body at least 3x smaller than the other, or to two instructions or fewer. Often legitimate — a single intrinsic plus the sink — but a candidate that is much smaller *and* much faster is what dead-code elimination looks like. Read the disassembly before trusting the timing; see [Methodology](../Methodology.md).
 
@@ -608,14 +608,11 @@ Matchups where one side compiled to a body at least 3x smaller than the other, o
 | Matrix4x4 | Lerp | `Matrix4x4Lerp` | 36 | 10 | 0.28x |
 | Matrix3x2 | ScalarMul | `Matrix3x2ScalarMul` | 20 | 6 | 0.30x |
 | Float3 | All | `Float3All` | 25 | 8 | 0.32x |
-| Float4 | Ceil | `Float4Ceil` | 2 | 3 | 1.50x |
-| Float4 | Floor | `Float4Floor` | 2 | 3 | 1.50x |
-| Float4 | Round | `Float4Round` | 2 | 3 | 1.50x |
 | Float4 | Sqrt | `Float4Sqrt` | 2 | 3 | 1.50x |
-| Float4 | Trunc | `Float4Trunc` | 2 | 3 | 1.50x |
 | Float3 | Cosh | `Float3Cosh` | 20 | 62 | 3.10x |
 | Float3 | Sinh | `Float3Sinh` | 20 | 62 | 3.10x |
 | Float3 | Tanh | `Float3Tanh` | 20 | 68 | 3.40x |
+| UInt2 | LeadingZeroCount | `UInt2LeadingZeroCount` | 36 | 124 | 3.44x |
 | Float2 | Cosh | `Float2Cosh` | 15 | 60 | 4.00x |
 | Float2 | Sinh | `Float2Sinh` | 15 | 60 | 4.00x |
 | Float2 | Tanh | `Float2Tanh` | 15 | 68 | 4.53x |

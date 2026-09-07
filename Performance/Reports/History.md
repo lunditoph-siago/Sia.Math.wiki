@@ -4,53 +4,68 @@
 
 Per-matchup ratio over the last runs that measured it. Use this to tell a real change from noise: a genuine optimisation moves the whole column, a noisy sample moves one cell.
 
-_Generated 2026-09-07 05:54 UTC._
+_Generated 2026-09-07 08:17 UTC._
 
 Columns, oldest first:
 
 | # | Run | Started (UTC) | Label | Commit |
 | --- | --- | --- | --- | --- |
-| 1 | `20260907-052505.170-ed76fcb` | 2026-09-07T05:25:05Z | simd-gather | `ed76fcbe` |
-| 2 | `20260907-054441.014-ed76fcb` | 2026-09-07T05:44:41Z | simd-gather-full | `ed76fcbe` |
-| 3 | `20260907-054627.332-ed76fcb` | 2026-09-07T05:46:27Z | noise-recheck | `ed76fcbe` |
-| 4 | `20260907-054713.544-ed76fcb` | 2026-09-07T05:47:13Z | noise-recheck | `ed76fcbe` |
-| 5 | `20260907-054759.547-ed76fcb` | 2026-09-07T05:47:59Z | noise-recheck | `ed76fcbe` |
-| 6 | `20260907-054958.620-ed76fcb` | 2026-09-07T05:49:58Z | noise-recheck | `ed76fcbe` |
-| 7 | `20260907-055148.730-ed76fcb` | 2026-09-07T05:51:48Z | noise-recheck | `ed76fcbe` |
-| 8 | `20260907-055337.922-ed76fcb` | 2026-09-07T05:53:37Z | noise-recheck | `ed76fcbe` |
+| 1 | `20260907-054958.620-ed76fcb` | 2026-09-07T05:49:58Z | noise-recheck | `ed76fcbe` |
+| 2 | `20260907-055148.730-ed76fcb` | 2026-09-07T05:51:48Z | noise-recheck | `ed76fcbe` |
+| 3 | `20260907-055337.922-ed76fcb` | 2026-09-07T05:53:37Z | noise-recheck | `ed76fcbe` |
+| 4 | `20260907-065608.947-48bb9ed` | 2026-09-07T06:56:08Z | optimized | `48bb9edd` |
+| 5 | `20260907-073250.995-48bb9ed` | 2026-09-07T07:32:50Z | optimized | `48bb9edd` |
+| 6 | `20260907-080856.474-48bb9ed` | 2026-09-07T08:08:56Z | optimized | `48bb9edd` |
+| 7 | `20260907-081339.402-48bb9ed` | 2026-09-07T08:13:39Z | final | `48bb9edd` |
+| 8 | `20260907-081629.035-48bb9ed` | 2026-09-07T08:16:29Z | final | `48bb9edd` |
 
 ## Ratio (Sia / baseline) by run
 
 | Type | Operation | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Quaternion | Angle | · | 0.94x | · | · | · | · | · | · |
-| Quaternion | Conjugate | · | 0.89x | · | · | · | · | · | · |
-| Quaternion | CreateFromAxisAngle | · | 0.93x | · | · | · | · | · | · |
-| Quaternion | CreateFromRotationMatrix | 1.77x | 1.77x | · | · | · | · | · | · |
-| Quaternion | Dot | · | 1.11x | · | · | · | · | · | · |
-| Quaternion | EulerXYZ | · | 0.48x | · | · | · | · | · | · |
-| Quaternion | EulerXZY | · | 0.47x | · | · | · | · | · | · |
-| Quaternion | EulerYXZ | · | 0.48x | · | · | · | · | · | · |
-| Quaternion | EulerYZX | · | 0.47x | · | · | · | · | · | · |
-| Quaternion | EulerZXY | · | 0.53x | 0.41x | 0.41x | 0.41x | 0.43x | 0.41x | 0.42x |
-| Quaternion | EulerZYX | · | 0.46x | · | · | · | · | · | · |
-| Quaternion | Exp | · | 0.97x | · | · | · | · | · | · |
-| Quaternion | Inverse | · | 0.77x | · | · | · | · | · | · |
-| Quaternion | Length | · | 0.77x | · | · | · | · | · | · |
-| Quaternion | LengthSq | · | 0.76x | · | · | · | 0.75x | 0.46x | 0.41x |
-| Quaternion | Lerp | · | 0.86x | · | · | · | · | · | · |
-| Quaternion | Log | · | 1.03x | · | · | · | · | · | · |
-| Quaternion | LookRotation | · | 0.80x | · | · | · | · | · | · |
-| Quaternion | LookRotationSafe | · | 0.89x | · | · | · | · | · | · |
-| Quaternion | Mul | · | 0.77x | · | · | · | · | · | · |
-| Quaternion | Normalize | · | 0.81x | · | · | · | · | · | · |
-| Quaternion | NormalizeSafe | · | 1.19x | · | · | · | · | · | · |
-| Quaternion | Rotate | · | 0.31x | · | · | · | · | · | · |
-| Quaternion | RotateX | · | 0.93x | · | · | · | · | · | · |
-| Quaternion | RotateY | · | 0.94x | · | · | · | · | · | · |
-| Quaternion | RotateZ | · | 0.95x | · | · | · | · | · | · |
-| Quaternion | RotationFromMatrix | 3.26x | 3.31x | · | · | · | · | · | · |
-| Quaternion | Slerp | · | 0.54x | · | · | · | · | · | · |
-| Quaternion | UnitExp | · | 1.02x | · | · | · | · | · | · |
-| Quaternion | UnitLog | · | 1.10x | · | · | · | · | · | · |
+| Float2 | Add | · | · | · | 1.51x | 1.45x | 1.47x | · | · |
+| Float2 | All | · | · | · | 1.62x | 1.47x | 1.45x | · | · |
+| Float2 | Any | · | · | · | 1.66x | 1.53x | 1.60x | · | · |
+| Float2 | Mad | · | · | · | 1.02x | 1.23x | 1.28x | · | · |
+| Float2 | Max | · | · | · | 1.65x | 1.46x | 1.48x | · | · |
+| Float2 | Min | · | · | · | 1.56x | 1.50x | 1.47x | · | · |
+| Float2 | Rcp | · | · | · | 1.44x | 1.61x | 1.47x | · | · |
+| Float2 | SmoothStep | · | · | · | 1.11x | 1.13x | 1.14x | · | · |
+| Float4 | Ceil | · | · | · | 1.49x | 1.58x | 1.51x | · | · |
+| Float4 | Floor | · | · | · | 1.56x | 1.53x | 1.53x | · | · |
+| Float4 | NormalizeSafe | · | · | · | 1.14x | 1.15x | 1.16x | · | · |
+| Float4 | Round | · | · | · | 1.54x | 1.50x | 1.51x | · | · |
+| Float4 | SmoothStep | · | · | · | 1.18x | 1.20x | 1.21x | · | · |
+| Float4 | Step | · | · | · | 1.42x | 1.47x | 1.51x | · | · |
+| Float4 | Trunc | · | · | · | 1.58x | 1.52x | 1.51x | · | · |
+| Matrix4x4 | Invert | · | · | · | 0.55x | 0.53x | 0.48x | 0.60x | 0.52x |
+| Matrix4x4 | TransformNormal | · | · | · | 1.32x | 0.97x | 1.31x | · | · |
+| Matrix4x4 | TransformPoint | · | · | · | 1.18x | 1.31x | 1.31x | · | · |
+| Physics | Float3CompareAll | · | · | · | 1.89x | 1.78x | 1.92x | · | · |
+| Physics | Float3RcpFull | · | · | · | 1.44x | 1.60x | 1.46x | · | · |
+| Physics | Float3SqrtFull | · | · | · | 1.50x | 1.39x | 1.47x | · | · |
+| Physics | QuaternionNormalizeSafeFull | · | · | · | 1.11x | 1.06x | 1.12x | · | · |
+| Quaternion | CreateFromRotationMatrix | · | · | · | 1.75x | 1.75x | 1.81x | · | · |
+| Quaternion | Dot | · | · | · | 1.12x | 1.11x | 1.15x | · | · |
+| Quaternion | EulerZXY | 0.43x | 0.41x | 0.42x | · | · | · | · | · |
+| Quaternion | LengthSq | 0.75x | 0.46x | 0.41x | · | · | · | · | · |
+| Quaternion | Log | · | · | · | 1.14x | 1.12x | 1.12x | · | · |
+| Quaternion | NormalizeSafe | · | · | · | 1.19x | 1.22x | 1.17x | · | · |
+| Quaternion | RotationFromMatrix | · | · | · | 3.30x | 3.71x | 3.30x | · | · |
+| Quaternion | UnitLog | · | · | · | 1.11x | 1.11x | 1.10x | · | · |
+| UInt2 | IsPow2 | · | · | · | 1.50x | 1.50x | 1.48x | · | · |
+| UInt2 | LeadingZeroCount | · | · | · | 5.49x | 5.36x | 5.27x | · | · |
+| UInt2 | PopCount | · | · | · | 2.06x | 2.01x | 1.95x | · | · |
+| UInt2 | TrailingZeroCount | · | · | · | 2.89x | 2.88x | 2.83x | · | · |
+| UInt3 | LeadingZeroCount | · | · | · | 4.01x | 3.97x | 4.01x | · | · |
+| UInt3 | Log2 | · | · | · | 4.41x | 4.41x | 4.47x | · | · |
+| UInt3 | PopCount | · | · | · | 1.76x | 1.75x | 1.75x | · | · |
+| UInt3 | RoundUpToPowerOf2 | · | · | · | 1.30x | 1.19x | 1.33x | · | · |
+| UInt3 | TrailingZeroCount | · | · | · | 2.34x | 2.32x | 2.27x | · | · |
+| UInt4 | IsPow2 | · | · | · | 1.73x | 1.76x | 1.69x | · | · |
+| UInt4 | LeadingZeroCount | · | · | · | 6.65x | 6.47x | 6.72x | 3.21x | 3.13x |
+| UInt4 | Log2 | · | · | · | 3.71x | 4.08x | 3.77x | · | · |
+| UInt4 | PopCount | · | · | · | 3.15x | 3.20x | 3.33x | 3.12x | 3.10x |
+| UInt4 | RoundUpToPowerOf2 | · | · | · | 1.28x | 1.27x | 1.29x | · | · |
+| UInt4 | TrailingZeroCount | · | · | · | 4.06x | 4.09x | 4.01x | · | · |
 
