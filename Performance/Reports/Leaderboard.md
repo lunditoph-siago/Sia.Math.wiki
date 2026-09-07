@@ -4,7 +4,7 @@
 
 Best-of-all-runs (`MIN(min_ns)`) for Sia against its baseline, per machine. Taking each side's own best observation cancels most of the host's run-to-run variance, so this — not any single run — is the number to act on. Sorted worst first: the top of each table is the current optimisation backlog.
 
-_Generated 2026-09-07 04:49 UTC._
+_Generated 2026-09-07 05:14 UTC._
 
 ## `b930af2f482b` — 11th Gen Intel Core i5-11400H 2.70GHz · desktop
 
@@ -14,11 +14,11 @@ _Generated 2026-09-07 04:49 UTC._
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Samples |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Quaternion | RotationFromMatrix | Normal | 2.2795 | 10.49 | 4.60x | 🔴 much slower | 1/1 |
+| Quaternion | RotationFromMatrix | Normal | 2.2795 | 9.8434 | 4.32x | 🔴 much slower | 3/3 |
 | UInt4 | LeadingZeroCount | LowPriority | 0.4633 | 1.4440 | 3.12x | 🔴 much slower | 1/1 |
 | UInt4 | TrailingZeroCount | LowPriority | 0.4670 | 1.4345 | 3.07x | 🔴 much slower | 1/1 |
 | UInt4 | PopCount | LowPriority | 0.4783 | 1.4340 | 3.00x | 🔴 much slower | 1/1 |
-| Quaternion | CreateFromRotationMatrix | HighPriority | 2.2575 | 5.5965 | 2.48x | 🔴 much slower | 1/1 |
+| Quaternion | CreateFromRotationMatrix | HighPriority | 2.2395 | 5.5965 | 2.50x | 🔴 much slower | 3/3 |
 | UInt4 | Log2 | LowPriority | 0.8065 | 1.6965 | 2.10x | 🔴 much slower | 1/1 |
 | Physics | Float3CompareAll | Normal | 0.4740 | 0.8956 | 1.89x | 🟠 slower | 1/1 |
 | UInt4 | IsPow2 | Normal | 0.6704 | 1.1684 | 1.74x | 🟠 slower | 1/1 |

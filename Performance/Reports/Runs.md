@@ -4,10 +4,12 @@
 
 The run ledger. Every row corresponds to one `data/runs/<id>.json` shard, which is the raw record the database is rebuilt from.
 
-_Generated 2026-09-07 04:49 UTC._
+_Generated 2026-09-07 05:14 UTC._
 
 | Run | Started (UTC) | Machine | Platform | Label | Commit | Dirty | Job | Filter | Benchmarks | siaperf |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `20260907-051253.472-401073c` | 2026-09-07T05:12:53Z | `b930af2f482b` | desktop | svd-no-attrs-at-all | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*Matrix*` | 4 | 1.0.0 |
+| `20260907-050955.778-401073c` | 2026-09-07T05:09:55Z | `b930af2f482b` | desktop | svd-no-attribute | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*Matrix*` | 4 | 1.0.0 |
 | `20260907-044940.040-401073c` | 2026-09-07T04:49:40Z | `b930af2f482b` | desktop | full-sweep-2026-09-07 | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.UInt*` | 48 | 1.0.0 |
 | `20260907-044904-401073c` | 2026-09-07T04:49:04Z | `b930af2f482b` | desktop | post-svd-fix | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*` | 60 | 1.0.0 |
 | `20260907-042953-401073c` | 2026-09-07T04:29:53Z | `b930af2f482b` | desktop | full-sweep-2026-09-07 | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.Float4*` | 104 | 1.0.0 |

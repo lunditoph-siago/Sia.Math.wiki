@@ -4,7 +4,7 @@
 
 What the JIT actually emitted, harvested from BenchmarkDotNet's disassembly export. This is the evidence layer for instruction-set work: it separates "the host supports AVX-512" from "this call site reached it".
 
-_Generated 2026-09-07 04:49 UTC._
+_Generated 2026-09-07 05:14 UTC._
 
 ## `b930af2f482b` — 11th Gen Intel Core i5-11400H 2.70GHz
 
@@ -464,8 +464,8 @@ _Generated 2026-09-07 04:49 UTC._
 | Quaternion | Conjugate | Sys | 2 | · | · | · | · | · | · | · | 1 |
 | Quaternion | CreateFromAxisAngle | Sia | 19 | · | · | · | · | · | · | · | 9 |
 | Quaternion | CreateFromAxisAngle | Sys | 12 | · | · | · | · | · | · | · | 15 |
-| Quaternion | CreateFromRotationMatrix | Sia | 49 | · | 2 | · | · | · | · | · | 21 |
-| Quaternion | CreateFromRotationMatrix | Sys | 84 | · | · | · | · | · | · | · | 26 |
+| Quaternion | CreateFromRotationMatrix | Sia | 147 | · | 6 | · | · | · | · | · | 63 |
+| Quaternion | CreateFromRotationMatrix | Sys | 252 | · | · | · | · | · | · | · | 78 |
 | Quaternion | Dot | Sia | 3 | · | · | · | · | · | · | · | 1 |
 | Quaternion | Dot | Sys | 2 | · | · | · | · | · | · | · | 1 |
 | Quaternion | EulerXYZ | Sia | 31 | · | · | · | · | · | · | · | 12 |
@@ -510,8 +510,8 @@ _Generated 2026-09-07 04:49 UTC._
 | Quaternion | RotateY | Sys | 7 | · | · | · | · | · | · | · | 15 |
 | Quaternion | RotateZ | Sia | 10 | · | · | · | · | · | · | · | 9 |
 | Quaternion | RotateZ | Sys | 7 | · | · | · | · | · | · | · | 15 |
-| Quaternion | RotationFromMatrix | Sia | 150 | · | 4 | · | · | · | · | · | 55 |
-| Quaternion | RotationFromMatrix | Sys | 84 | · | · | · | · | · | · | · | 26 |
+| Quaternion | RotationFromMatrix | Sia | 450 | · | 12 | · | · | · | · | · | 165 |
+| Quaternion | RotationFromMatrix | Sys | 252 | · | · | · | · | · | · | · | 79 |
 | Quaternion | Slerp | Sia | 37 | · | · | · | · | 1 | · | · | 19 |
 | Quaternion | Slerp | Sys | 35 | · | · | · | · | · | · | · | 18 |
 | Quaternion | UnitExp | Sia | 29 | · | · | · | · | · | · | · | 9 |
@@ -573,15 +573,15 @@ Instructions that are either a deliberate win or a known missed opportunity — 
 
 | Mnemonic | ISA | Operands | Call sites | Total | Components |
 | --- | --- | --- | --- | --- | --- |
-| `vinsertps` | AVX | xmm | 228 | 636 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vmovshdup` | AVX | xmm | 124 | 215 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vpermilps` | AVX | xmm | 38 | 191 | Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vunpckhps` | AVX | xmm | 103 | 190 | Matrix3x2,Physics,Matrix4x4,Float3,Float4,Quaternion |
-| `vdpps` | AVX | xmm | 74 | 90 | Physics,Float2,Float3,Float4,Quaternion |
+| `vinsertps` | AVX | xmm | 228 | 752 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vmovshdup` | AVX | xmm | 124 | 235 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vunpckhps` | AVX | xmm | 103 | 210 | Matrix3x2,Physics,Matrix4x4,Float3,Float4,Quaternion |
+| `vpermilps` | AVX | xmm | 38 | 203 | Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vdpps` | AVX | xmm | 74 | 102 | Physics,Float2,Float3,Float4,Quaternion |
 | `vshufps` | AVX | xmm | 53 | 81 | Physics,Matrix4x4,Float4,Quaternion |
 | `vblendvps` | AVX | xmm | 48 | 59 | Physics,Float2,Float3,Float4,Quaternion |
+| `vpternlogd` | AVX512 | xmm | 6 | 29 | Matrix3x2,Matrix4x4,Quaternion |
 | `blsr` | BMI | gpr | 8 | 20 | BitOps |
-| `vpternlogd` | AVX512 | xmm | 6 | 17 | Matrix3x2,Matrix4x4,Quaternion |
 
 ## Body-size outliers (30)
 

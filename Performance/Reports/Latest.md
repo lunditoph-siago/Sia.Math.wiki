@@ -4,38 +4,16 @@
 
 The most recent ingested run, exactly as measured — no cross-run aggregation. For a noise-resistant view use [Leaderboard](Leaderboard.md).
 
-_Generated 2026-09-07 04:49 UTC._
+_Generated 2026-09-07 05:14 UTC._
 
-**Run** `20260907-044940.040-401073c` · **label** `full-sweep-2026-09-07` · **commit** `401073cd` *(dirty tree)*  
-**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.UInt*`  
+**Run** `20260907-051253.472-401073c` · **label** `svd-no-attrs-at-all` · **commit** `401073cd` *(dirty tree)*  
+**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.Quaternion*Matrix*`  
 **Intrinsics** `AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256`
 
 ## Head-to-head
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Code Δ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| UInt4 | LeadingZeroCount | LowPriority | 0.4633 | 1.4440 | 3.12x | 🔴 much slower | +44 B |
-| UInt4 | TrailingZeroCount | LowPriority | 0.4670 | 1.4345 | 3.07x | 🔴 much slower | +44 B |
-| UInt4 | PopCount | LowPriority | 0.4783 | 1.4340 | 3.00x | 🔴 much slower | +44 B |
-| UInt4 | Log2 | LowPriority | 0.8065 | 1.6965 | 2.10x | 🔴 much slower | +38 B |
-| UInt4 | IsPow2 | Normal | 0.6704 | 1.1684 | 1.74x | 🟠 slower | +38 B |
-| UInt3 | Log2 | HighPriority | 0.6843 | 1.1807 | 1.73x | 🟠 slower | +40 B |
-| UInt2 | IsPow2 | HighPriority | 0.4522 | 0.6892 | 1.52x | 🟠 slower | +5 B |
-| UInt2 | TrailingZeroCount | HighPriority | 0.4572 | 0.6939 | 1.52x | 🟠 slower | +34 B |
-| UInt2 | LeadingZeroCount | HighPriority | 0.4556 | 0.6758 | 1.48x | 🟠 slower | +34 B |
-| UInt2 | PopCount | HighPriority | 0.4539 | 0.6730 | 1.48x | 🟠 slower | +34 B |
-| UInt3 | RoundUpToPowerOf2 | LowPriority | 0.6612 | 0.8904 | 1.35x | 🟠 slower | +10 B |
-| UInt3 | PopCount | HighPriority | 0.6893 | 0.8928 | 1.30x | 🟠 slower | +40 B |
-| UInt3 | TrailingZeroCount | HighPriority | 0.6764 | 0.8666 | 1.28x | 🟠 slower | +40 B |
-| UInt3 | LeadingZeroCount | HighPriority | 0.7010 | 0.8937 | 1.27x | 🟠 slower | +40 B |
-| UInt4 | RoundUpToPowerOf2 | LowPriority | 0.9833 | 1.1341 | 1.15x | 🟠 slower | -1 B |
-| UInt | Log2 | HighPriority | 0.4180 | 0.4407 | 1.05x | ⚪ parity | -1 B |
-| UInt2 | Log2 | HighPriority | 0.6814 | 0.7004 | 1.03x | ⚪ parity | +40 B |
-| UInt3 | IsPow2 | HighPriority | 0.6804 | 0.6949 | 1.02x | ⚪ parity | +22 B |
-| UInt | IsPow2 | LowPriority | 0.4380 | 0.4438 | 1.01x | ⚪ parity | — |
-| UInt | TrailingZeroCount | LowPriority | 0.4396 | 0.4432 | 1.01x | ⚪ parity | — |
-| UInt | PopCount | LowPriority | 0.4392 | 0.4428 | 1.01x | ⚪ parity | — |
-| UInt | RoundUpToPowerOf2 | HighPriority | 0.4354 | 0.4366 | 1.00x | ⚪ parity | — |
-| UInt | LeadingZeroCount | LowPriority | 0.4401 | 0.4398 | 1.00x | ⚪ parity | — |
-| UInt2 | RoundUpToPowerOf2 | LowPriority | 0.6934 | 0.6805 | 0.98x | ⚪ parity | +21 B |
+| Quaternion | RotationFromMatrix | Normal | 2.2861 | 9.8434 | 4.31x | 🔴 much slower | +575 B |
+| Quaternion | CreateFromRotationMatrix | HighPriority | 2.3064 | 5.6498 | 2.45x | 🔴 much slower | -226 B |
 

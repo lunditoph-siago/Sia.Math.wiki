@@ -4,7 +4,7 @@
 
 What the suite actually measures, and where the holes are. Scanned from the benchmark sources, so it lists classes that exist but have never been run, alongside library functions with no benchmark at all.
 
-_Generated 2026-09-07 04:49 UTC._
+_Generated 2026-09-07 05:14 UTC._
 
 ## Benchmark classes by component
 

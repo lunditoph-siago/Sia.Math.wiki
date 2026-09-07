@@ -30,18 +30,32 @@ extraction otherwise. Every method in `svd.cs` was marked `AggressiveInlining`, 
 `svdRotation`, `svdInverse` and `singularValuesDecomposition`, so the entire cold SVD body was inlined
 into the hot path of every `rotation()` and `inverse()` call site.
 
-Marking those three `NoInlining` — they are cold fallbacks of hundreds of instructions each, so call
-overhead is noise — gave, measured on the original benchmark:
+**The fix is to delete the attribute on those three, not to replace it with `NoInlining`.** Both were
+measured, and they produce byte-for-byte identical code:
 
-| | before | after |
-| --- | --- | --- |
-| `Quaternion RotationFromMatrix` | 11.60 ns | **7.72 ns** (−33%) |
-| native code size | 4 213 B | **1 138 B** (−73%) |
+| variant | `RotationFromMatrix` | code size | instructions |
+| --- | --- | --- | --- |
+| `AggressiveInlining` (original) | 11.60 ns | 4 213 B | 739 |
+| `NoInlining` | 10.49 ns | 1 171 B | 209 |
+| **no attribute** | 10.60 ns | **1 171 B** | **209** |
 
-1863 tests pass. No numerical change — the fast path and the fallback are untouched, only their
-inlining. This is the same failure mode that once dragged a 1 672-byte SVD stack frame into every
-caller, which is enough repetition to make it a rule: **a cold fallback reached through a fast-path
-guard is `NoInlining`, not `AggressiveInlining`.**
+(The first row was measured before the benchmark's input was fixed — see A1c — so compare the last two
+against each other, not against it. Their 1% difference is single-sample noise.)
+
+The JIT already refuses to inline a body this large; `NoInlining` adds nothing but a hard assertion
+that removes the JIT's freedom for no measured benefit. So the lesson is not "annotate cold paths
+differently" — it is that the original annotation should never have been there:
+
+> **Do not put `AggressiveInlining` on a cold fallback reached through a fast-path guard.** It is not
+> a hint that the fallback is cheap; it is an instruction to paste the fallback into every caller.
+
+This is the second time this exact failure mode has cost time here — the previous one dragged a
+1 672-byte SVD stack frame into every caller of `math.rotation`.
+
+Scope note: `svd.cs` has 8 further `AggressiveInlining` attributes on the SVD's internal helpers
+(`jacobiIteration`, `sortSingularValues`, `givensQRFactorization`, …). Removing those too leaves the
+hot-path code size **unchanged at 1 171 B**, because they only affect the cold body — which means this
+benchmark cannot tell whether they help or hurt. They were left alone; see B6.
 
 ### 📊 A1b. The remaining `quaternion(float3x3)` gap is lane movement, not arithmetic
 
@@ -190,6 +204,18 @@ loses to scalar; here, scalar composition loses to Sia and we learn nothing.
 **Check** — hand-written `Vector128<float>` polynomial references for `Acos`, `Asin`, `Atan`, `Pow`,
 `Sign`, `Sinh`, `Cosh`, `Tan`, `Tanh`.
 **Risk** — the ratios will get worse. That is the point.
+
+### B6. Benchmark the SVD cold path itself
+
+**Hypothesis** — `svdRotation` / `svdInverse` are reached only when `rotation()`/`inverse()`'s fast-path
+guard fails, and no benchmark ever takes that branch. So the cold path's own cost is unmeasured, and
+the 8 `AggressiveInlining` attributes still on the SVD internals cannot be evaluated: removing them
+changes hot-path code size by exactly zero, which proves only that the benchmark never goes there.
+**Evidence** — A1a; `svd.cs` has no coverage in `Reports/Coverage`.
+**Check** — a benchmark built on a near-singular or non-orthonormal `float3x3` so the guard fails and
+the SVD actually runs. Tier 4 (no BCL equivalent), so trend-only — but that is enough to decide the
+remaining attributes on evidence instead of on taste.
+**Risk** — none.
 
 ---
 
