@@ -4,9 +4,11 @@
 
 Every benchmark whose newest observation is materially slower than its own historical best on the same machine and platform. A single entry here is weak evidence (this host is noisy); re-run the named filter and see whether it survives before treating it as a real regression. `Runtime moved` flags rows whose record was set on a different .NET build — codegen changed, so it is not a like-for-like comparison.
 
-_Generated 2026-09-06 21:47 UTC._
+_Generated 2026-09-07 01:32 UTC._
 
 | Type | Operation | Impl | Best ever (ns) | Newest (ns) | Δ | Runtime moved | Run | Commit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — | — | — | — |
+| Float3 | Unlerp | `Sys_` | 0.4998 | 0.7121 | +42.5% | no | `20260907-005015-401073c` | `401073cd` |
+| Float4 | Add | `Sys_` | 0.4799 | 0.6796 | +41.6% | no | `20260907-013226-401073c` | `401073cd` |
+| Quaternion | CreateFromRotationMatrix | `Sys_` | 1.3666 | 1.6471 | +20.5% | no | `20260906-232754-401073c` | `401073cd` |
 

@@ -4,87 +4,26 @@
 
 What the suite actually measures, and where the holes are. Scanned from the benchmark sources, so it lists classes that exist but have never been run, alongside library functions with no benchmark at all.
 
-_Generated 2026-09-06 21:47 UTC._
+_Generated 2026-09-07 01:32 UTC._
 
 ## Benchmark classes by component
 
 | Component | Suite | Classes | Ever measured | Missing `[BenchmarkCategory]` | No BCL baseline |
 | --- | --- | --- | --- | --- | --- |
-| BitOps | bitops | 24 | 10 | 0 | 0 |
-| Float2 | float2 | 52 | 0 | 0 | 11 |
-| Float3 | float3 | 53 | 6 | 0 | 11 |
-| Float4 | float4 | 52 | 7 | 0 | 11 |
-| Matrix3x2 | matrix3x2 | 9 | 0 | 0 | 2 |
-| Matrix4x4 | matrix4x4 | 27 | 4 | 0 | 1 |
-| Physics | physics,physics_hotpaths,physics_remaining | 25 | 0 | 0 | 3 |
-| Quaternion | quaternion | 30 | 4 | 0 | 3 |
+| BitOps | bitops | 24 | 24 | 0 | 0 |
+| Float2 | float2 | 52 | 52 | 0 | 11 |
+| Float3 | float3 | 53 | 53 | 0 | 11 |
+| Float4 | float4 | 52 | 52 | 0 | 11 |
+| Matrix3x2 | matrix3x2 | 9 | 9 | 0 | 2 |
+| Matrix4x4 | matrix4x4 | 27 | 27 | 0 | 1 |
+| Physics | physics,physics_hotpaths,physics_remaining | 25 | 25 | 0 | 3 |
+| Quaternion | quaternion | 30 | 30 | 0 | 3 |
 
-## Never measured (241)
-
-Showing the first 60; query `bench_registry` for the rest.
+## Never measured (0)
 
 | Component | Type | Operation | Priority | Baseline API |
 | --- | --- | --- | --- | --- |
-| BitOps | UInt2 | IsPow2 | HighPriority | `BitOperations.IsPow2` |
-| BitOps | UInt2 | LeadingZeroCount | HighPriority | `BitOperations.LeadingZeroCount` |
-| BitOps | UInt2 | PopCount | HighPriority | `BitOperations.PopCount` |
-| BitOps | UInt2 | TrailingZeroCount | HighPriority | `BitOperations.TrailingZeroCount` |
-| BitOps | UInt3 | RoundUpToPowerOf2 | LowPriority | `BitOperations.RoundUpToPowerOf2` |
-| BitOps | UInt4 | PopCount | LowPriority | `BitOperations.PopCount` |
-| BitOps | UInt4 | RoundUpToPowerOf2 | LowPriority | `BitOperations.RoundUpToPowerOf2` |
-| BitOps | UInt4 | TrailingZeroCount | LowPriority | `BitOperations.TrailingZeroCount` |
-| BitOps | UInt | IsPow2 | LowPriority | `BitOperations.IsPow2` |
-| BitOps | UInt | LeadingZeroCount | LowPriority | `BitOperations.LeadingZeroCount` |
-| BitOps | UInt | Log2 | HighPriority | `BitOperations.Log2` |
-| BitOps | UInt | PopCount | LowPriority | `BitOperations.PopCount` |
-| BitOps | UInt | RoundUpToPowerOf2 | HighPriority | `BitOperations.RoundUpToPowerOf2` |
-| BitOps | UInt | TrailingZeroCount | LowPriority | `BitOperations.TrailingZeroCount` |
-| Float2 | Float2 | Abs | Normal | `Vector2.Abs` |
-| Float2 | Float2 | Acos | Normal | `MathF.Acos` |
-| Float2 | Float2 | Add | Normal | *(none)* |
-| Float2 | Float2 | All | Normal | *(none)* |
-| Float2 | Float2 | Any | Normal | *(none)* |
-| Float2 | Float2 | Asin | Normal | `MathF.Asin` |
-| Float2 | Float2 | Atan | Normal | `MathF.Atan` |
-| Float2 | Float2 | Atan2 | Normal | `MathF.Atan2` |
-| Float2 | Float2 | Ceil | Normal | `Vector128.Ceiling` |
-| Float2 | Float2 | Clamp | Normal | `Vector2.Clamp` |
-| Float2 | Float2 | Cos | Normal | `Vector128.Cos` |
-| Float2 | Float2 | Cosh | Normal | `MathF.Cosh` |
-| Float2 | Float2 | Csum | Normal | *(none)* |
-| Float2 | Float2 | Degrees | Normal | `Vector128.RadiansToDegrees` |
-| Float2 | Float2 | Dot | Normal | `Vector2.Dot` |
-| Float2 | Float2 | Exp | Normal | `Vector128.Exp` |
-| Float2 | Float2 | Exp10 | Normal | `Vector128.Exp` |
-| Float2 | Float2 | Exp2 | Normal | `Vector128.Exp` |
-| Float2 | Float2 | Floor | Normal | `Vector128.Floor` |
-| Float2 | Float2 | Fmod | Normal | *(none)* |
-| Float2 | Float2 | Frac | Normal | `Vector128.Floor` |
-| Float2 | Float2 | Length | Normal | *(none)* |
-| Float2 | Float2 | LengthSq | Normal | *(none)* |
-| Float2 | Float2 | Lerp | Normal | `Vector2.Lerp` |
-| Float2 | Float2 | Log | Normal | `Vector128.Log` |
-| Float2 | Float2 | Log10 | Normal | `Vector128.Log` |
-| Float2 | Float2 | Log2 | Normal | `Vector128.Log2` |
-| Float2 | Float2 | Mad | Normal | *(none)* |
-| Float2 | Float2 | Max | Normal | `Vector2.Max` |
-| Float2 | Float2 | Min | Normal | `Vector2.Min` |
-| Float2 | Float2 | Mul | Normal | *(none)* |
-| Float2 | Float2 | Norm | Normal | `Vector2.Normalize` |
-| Float2 | Float2 | NormalizeSafe | Normal | `Vector2.Dot` |
-| Float2 | Float2 | Pow | Normal | `MathF.Pow` |
-| Float2 | Float2 | Radians | Normal | `Vector128.DegreesToRadians` |
-| Float2 | Float2 | Rcp | Normal | `Vector2.One` |
-| Float2 | Float2 | Remap | Normal | `Vector2.Lerp` |
-| Float2 | Float2 | Round | Normal | `Vector128.Round` |
-| Float2 | Float2 | Rsqrt | Normal | `Vector2.One` |
-| Float2 | Float2 | Saturate | Normal | `Vector2.Clamp` |
-| Float2 | Float2 | Select | Normal | *(none)* |
-| Float2 | Float2 | Sign | Normal | `MathF.Sign` |
-| Float2 | Float2 | Sin | Normal | `Vector128.Sin` |
-| Float2 | Float2 | SinCos | Normal | `Vector128.Sin` |
-| Float2 | Float2 | Sinh | Normal | `MathF.Sinh` |
-| Float2 | Float2 | SmoothStep | Normal | `Vector2.Clamp` |
+| — | — | — | — | — |
 
 ## Convention violations — no `[BenchmarkCategory]` (0)
 

@@ -4,55 +4,296 @@
 
 Best-of-all-runs (`MIN(min_ns)`) for Sia against its baseline, per machine. Taking each side's own best observation cancels most of the host's run-to-run variance, so this — not any single run — is the number to act on. Sorted worst first: the top of each table is the current optimisation backlog.
 
-_Generated 2026-09-06 21:47 UTC._
+_Generated 2026-09-07 01:32 UTC._
 
 ## `b930af2f482b` — 11th Gen Intel Core i5-11400H 2.70GHz · desktop
 
-**31 matchups** · 🟢 3 faster · ⚪ 12 parity · 🟠 16 slower · geometric-mean ratio **1.32x**
+**272 matchups** · 🟢 102 faster · ⚪ 127 parity · 🟠 43 slower · geometric-mean ratio **0.87x**
 
 ### Opportunities — Sia slower than baseline
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Samples |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Quaternion | RotationFromMatrix | Normal | 1.3616 | 13.70 | 10.06x | 🔴 much slower | 1/1 |
-| Quaternion | CreateFromRotationMatrix | HighPriority | 1.3666 | 5.1011 | 3.73x | 🔴 much slower | 1/1 |
-| UInt4 | LeadingZeroCount | LowPriority | 0.4702 | 1.4660 | 3.12x | 🔴 much slower | 1/1 |
-| UInt4 | Log2 | LowPriority | 0.8816 | 1.7077 | 1.94x | 🟠 slower | 1/1 |
-| UInt3 | Log2 | HighPriority | 0.6875 | 1.1689 | 1.70x | 🟠 slower | 1/1 |
-| UInt4 | IsPow2 | Normal | 0.6975 | 1.1846 | 1.70x | 🟠 slower | 1/1 |
-| Float4 | Ceil | Normal | 0.4343 | 0.6740 | 1.55x | 🟠 slower | 1/1 |
-| Float4 | Round | HighPriority | 0.4321 | 0.6653 | 1.54x | 🟠 slower | 1/1 |
-| Float4 | Trunc | HighPriority | 0.4320 | 0.6633 | 1.54x | 🟠 slower | 1/1 |
-| Float4 | Floor | HighPriority | 0.4365 | 0.6646 | 1.52x | 🟠 slower | 1/1 |
-| Matrix4x4 | TransformPoint | HighPriority | 0.6918 | 0.9180 | 1.33x | 🟠 slower | 1/1 |
-| UInt3 | PopCount | HighPriority | 0.6754 | 0.8890 | 1.32x | 🟠 slower | 1/1 |
-| Matrix4x4 | TransformNormal | LowPriority | 0.6891 | 0.9062 | 1.32x | 🟠 slower | 1/1 |
-| UInt3 | TrailingZeroCount | HighPriority | 0.6831 | 0.8911 | 1.30x | 🟠 slower | 1/1 |
-| UInt3 | LeadingZeroCount | HighPriority | 0.6929 | 0.8928 | 1.29x | 🟠 slower | 1/1 |
-| Matrix4x4 | Invert | HighPriority | 14.58 | 17.94 | 1.23x | 🟠 slower | 1/1 |
+| Quaternion | RotationFromMatrix | Normal | 1.3277 | 11.60 | 8.74x | 🔴 much slower | 2/2 |
+| Quaternion | CreateFromRotationMatrix | HighPriority | 1.3666 | 4.7146 | 3.45x | 🔴 much slower | 2/2 |
+| UInt4 | LeadingZeroCount | LowPriority | 0.4633 | 1.4440 | 3.12x | 🔴 much slower | 2/2 |
+| UInt4 | TrailingZeroCount | LowPriority | 0.4670 | 1.4345 | 3.07x | 🔴 much slower | 1/1 |
+| UInt4 | PopCount | LowPriority | 0.4783 | 1.4340 | 3.00x | 🔴 much slower | 1/1 |
+| UInt4 | Log2 | LowPriority | 0.8065 | 1.6965 | 2.10x | 🔴 much slower | 2/2 |
+| Physics | Float3CompareAll | Normal | 0.4740 | 0.8956 | 1.89x | 🟠 slower | 1/1 |
+| UInt4 | IsPow2 | Normal | 0.6704 | 1.1684 | 1.74x | 🟠 slower | 2/2 |
+| UInt3 | Log2 | HighPriority | 0.6843 | 1.1689 | 1.71x | 🟠 slower | 2/2 |
+| Float4 | Ceil | Normal | 0.4285 | 0.6705 | 1.56x | 🟠 slower | 2/2 |
+| Float4 | Floor | HighPriority | 0.4285 | 0.6646 | 1.55x | 🟠 slower | 2/2 |
+| Float4 | Trunc | HighPriority | 0.4320 | 0.6633 | 1.54x | 🟠 slower | 2/2 |
+| Float4 | Round | HighPriority | 0.4321 | 0.6624 | 1.53x | 🟠 slower | 2/2 |
+| UInt2 | IsPow2 | HighPriority | 0.4522 | 0.6892 | 1.52x | 🟠 slower | 1/1 |
+| Float2 | Any | Normal | 0.4442 | 0.6756 | 1.52x | 🟠 slower | 1/1 |
+| UInt2 | TrailingZeroCount | HighPriority | 0.4572 | 0.6939 | 1.52x | 🟠 slower | 1/1 |
+| Physics | Float3SqrtFull | Normal | 0.4451 | 0.6703 | 1.51x | 🟠 slower | 1/1 |
+| Float2 | Max | Normal | 0.4436 | 0.6623 | 1.49x | 🟠 slower | 1/1 |
+| Float2 | Add | Normal | 0.4442 | 0.6593 | 1.48x | 🟠 slower | 1/1 |
+| UInt2 | LeadingZeroCount | HighPriority | 0.4556 | 0.6758 | 1.48x | 🟠 slower | 1/1 |
+| UInt2 | PopCount | HighPriority | 0.4539 | 0.6730 | 1.48x | 🟠 slower | 1/1 |
+| Float2 | All | Normal | 0.4514 | 0.6610 | 1.46x | 🟠 slower | 1/1 |
+| Physics | Float3RcpFull | Normal | 0.4501 | 0.6578 | 1.46x | 🟠 slower | 1/1 |
+| Float2 | Min | Normal | 0.4541 | 0.6615 | 1.46x | 🟠 slower | 1/1 |
+| Float2 | Rcp | Normal | 0.4577 | 0.6622 | 1.45x | 🟠 slower | 1/1 |
+| Float4 | Step | Normal | 0.4712 | 0.6703 | 1.42x | 🟠 slower | 1/1 |
+| UInt3 | RoundUpToPowerOf2 | LowPriority | 0.6612 | 0.8904 | 1.35x | 🟠 slower | 1/1 |
+| Matrix4x4 | TransformNormal | LowPriority | 0.6832 | 0.9054 | 1.33x | 🟠 slower | 2/2 |
+| Matrix4x4 | TransformPoint | HighPriority | 0.6849 | 0.9069 | 1.32x | 🟠 slower | 2/2 |
+| UInt3 | PopCount | HighPriority | 0.6754 | 0.8890 | 1.32x | 🟠 slower | 2/2 |
+| UInt3 | LeadingZeroCount | HighPriority | 0.6929 | 0.8928 | 1.29x | 🟠 slower | 2/2 |
+| UInt3 | TrailingZeroCount | HighPriority | 0.6764 | 0.8666 | 1.28x | 🟠 slower | 2/2 |
+| Matrix4x4 | Invert | HighPriority | 14.46 | 17.76 | 1.23x | 🟠 slower | 2/2 |
+| Float4 | SmoothStep | Normal | 0.7975 | 0.9648 | 1.21x | 🟠 slower | 1/1 |
+| Quaternion | NormalizeSafe | LowPriority | 1.0197 | 1.2020 | 1.18x | 🟠 slower | 2/2 |
+| UInt4 | RoundUpToPowerOf2 | LowPriority | 0.9833 | 1.1341 | 1.15x | 🟠 slower | 1/1 |
+| Float4 | NormalizeSafe | HighPriority | 0.8714 | 1.0023 | 1.15x | 🟠 slower | 1/1 |
+| Float2 | Mad | Normal | 0.4053 | 0.4592 | 1.13x | 🟠 slower | 1/1 |
+| Float2 | SmoothStep | Normal | 0.8788 | 0.9869 | 1.12x | 🟠 slower | 1/1 |
+| Quaternion | LookRotation | HighPriority | 10.46 | 11.75 | 1.12x | 🟠 slower | 1/1 |
+| Physics | QuaternionNormalizeSafeFull | Normal | 1.3074 | 1.4625 | 1.12x | 🟠 slower | 1/1 |
+| Quaternion | Log | LowPriority | 11.57 | 12.90 | 1.11x | 🟠 slower | 1/1 |
+| Quaternion | UnitLog | LowPriority | 4.6534 | 5.1241 | 1.10x | 🟠 slower | 1/1 |
 
 ### At parity
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Samples |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Float3 | Round | HighPriority | 0.4170 | 0.4516 | 1.08x | ⚪ parity | 1/1 |
-| Float4 | Exp | Normal | 1.4502 | 1.5196 | 1.05x | ⚪ parity | 1/1 |
-| UInt2 | Log2 | HighPriority | 0.6824 | 0.6906 | 1.01x | ⚪ parity | 1/1 |
-| UInt3 | IsPow2 | HighPriority | 0.6911 | 0.6993 | 1.01x | ⚪ parity | 1/1 |
-| Float3 | Trunc | HighPriority | 0.4356 | 0.4408 | 1.01x | ⚪ parity | 1/1 |
-| Quaternion | NormalizeSafe | LowPriority | 1.3945 | 1.3870 | 0.99x | ⚪ parity | 1/1 |
-| UInt2 | RoundUpToPowerOf2 | LowPriority | 0.6911 | 0.6789 | 0.98x | ⚪ parity | 1/1 |
-| Quaternion | LookRotationSafe | HighPriority | 27.87 | 27.15 | 0.97x | ⚪ parity | 1/1 |
-| Float3 | Ceil | Normal | 0.4611 | 0.4412 | 0.96x | ⚪ parity | 1/1 |
-| Float4 | Add | HighPriority | 0.4799 | 0.4440 | 0.93x | ⚪ parity | 1/1 |
-| Float3 | Select | Normal | 0.6726 | 0.6171 | 0.92x | ⚪ parity | 1/1 |
-| Float3 | Floor | HighPriority | 0.4571 | 0.4119 | 0.90x | ⚪ parity | 1/1 |
+| Quaternion | Dot | LowPriority | 0.6884 | 0.7553 | 1.10x | ⚪ parity | 1/1 |
+| Float4 | Unlerp | Normal | 0.4147 | 0.4519 | 1.09x | ⚪ parity | 1/1 |
+| Float3 | Atan | Normal | 12.86 | 13.99 | 1.09x | ⚪ parity | 1/1 |
+| Float4 | Dot | Normal | 0.6684 | 0.7247 | 1.08x | ⚪ parity | 1/1 |
+| Float3 | Cross | Normal | 0.6485 | 0.7014 | 1.08x | ⚪ parity | 1/1 |
+| Float3 | Log10 | Normal | 4.1904 | 4.5226 | 1.08x | ⚪ parity | 1/1 |
+| Float2 | Clamp | Normal | 0.6247 | 0.6742 | 1.08x | ⚪ parity | 1/1 |
+| Float4 | Select | Normal | 0.4295 | 0.4615 | 1.07x | ⚪ parity | 1/1 |
+| Float4 | Saturate | Normal | 0.6594 | 0.6981 | 1.06x | ⚪ parity | 1/1 |
+| Float3 | Asin | Normal | 13.54 | 14.33 | 1.06x | ⚪ parity | 1/1 |
+| Float3 | Acos | Normal | 12.81 | 13.53 | 1.06x | ⚪ parity | 1/1 |
+| UInt | Log2 | HighPriority | 0.4180 | 0.4407 | 1.05x | ⚪ parity | 1/1 |
+| Float4 | Atan | Normal | 17.14 | 18.02 | 1.05x | ⚪ parity | 1/1 |
+| Physics | AabbUnion | Normal | 0.8760 | 0.9203 | 1.05x | ⚪ parity | 1/1 |
+| Float4 | Exp10 | Normal | 1.6531 | 1.7265 | 1.04x | ⚪ parity | 1/1 |
+| Float4 | Exp2 | Normal | 1.6390 | 1.7106 | 1.04x | ⚪ parity | 1/1 |
+| Float3 | Round | HighPriority | 0.4170 | 0.4348 | 1.04x | ⚪ parity | 2/2 |
+| Float2 | LengthSq | Normal | 0.7560 | 0.7877 | 1.04x | ⚪ parity | 1/1 |
+| Float4 | Exp | Normal | 1.4274 | 1.4856 | 1.04x | ⚪ parity | 2/2 |
+| Float3 | Saturate | Normal | 0.6567 | 0.6815 | 1.04x | ⚪ parity | 1/1 |
+| Float4 | Remap | Normal | 0.6546 | 0.6792 | 1.04x | ⚪ parity | 1/1 |
+| Float3 | All | HighPriority | 0.8709 | 0.9030 | 1.04x | ⚪ parity | 1/1 |
+| Float2 | Exp | Normal | 1.4124 | 1.4621 | 1.04x | ⚪ parity | 1/1 |
+| Float2 | Fmod | Normal | 13.21 | 13.67 | 1.03x | ⚪ parity | 1/1 |
+| Float4 | Clamp | Normal | 0.6311 | 0.6522 | 1.03x | ⚪ parity | 1/1 |
+| Physics | QuaternionNormalizeFull | Normal | 0.8474 | 0.8741 | 1.03x | ⚪ parity | 1/1 |
+| Float2 | Select | Normal | 0.4404 | 0.4540 | 1.03x | ⚪ parity | 1/1 |
+| Float2 | Exp10 | Normal | 1.6563 | 1.7052 | 1.03x | ⚪ parity | 1/1 |
+| Float4 | Atan2 | Normal | 22.92 | 23.54 | 1.03x | ⚪ parity | 1/1 |
+| Float4 | Fmod | Normal | 24.81 | 25.48 | 1.03x | ⚪ parity | 1/1 |
+| Float2 | Atan | Normal | 9.2106 | 9.4584 | 1.03x | ⚪ parity | 1/1 |
+| Float4 | Mul | Normal | 0.4245 | 0.4356 | 1.03x | ⚪ parity | 1/1 |
+| Float2 | Atan2 | Normal | 11.39 | 11.69 | 1.03x | ⚪ parity | 1/1 |
+| Float2 | Exp2 | Normal | 1.6711 | 1.7097 | 1.02x | ⚪ parity | 1/1 |
+| UInt3 | IsPow2 | HighPriority | 0.6804 | 0.6949 | 1.02x | ⚪ parity | 2/2 |
+| Float4 | Acos | Normal | 16.76 | 17.11 | 1.02x | ⚪ parity | 1/1 |
+| Physics | FiniteFloat3 | Normal | 0.6589 | 0.6722 | 1.02x | ⚪ parity | 1/1 |
+| Float3 | Atan2 | Normal | 17.19 | 17.51 | 1.02x | ⚪ parity | 1/1 |
+| Float2 | Csum | Normal | 0.4425 | 0.4496 | 1.02x | ⚪ parity | 1/1 |
+| Float3 | Fmod | Normal | 17.28 | 17.53 | 1.01x | ⚪ parity | 1/1 |
+| Float4 | Cos | HighPriority | 6.3383 | 6.4272 | 1.01x | ⚪ parity | 1/1 |
+| Float3 | Min | Normal | 0.6545 | 0.6636 | 1.01x | ⚪ parity | 1/1 |
+| Float2 | Rsqrt | Normal | 0.4350 | 0.4410 | 1.01x | ⚪ parity | 1/1 |
+| UInt2 | Log2 | HighPriority | 0.6814 | 0.6906 | 1.01x | ⚪ parity | 2/2 |
+| UInt | IsPow2 | LowPriority | 0.4380 | 0.4438 | 1.01x | ⚪ parity | 1/1 |
+| Float2 | Saturate | Normal | 0.6640 | 0.6706 | 1.01x | ⚪ parity | 1/1 |
+| Float2 | Frac | Normal | 0.4381 | 0.4421 | 1.01x | ⚪ parity | 1/1 |
+| Float4 | Asin | Normal | 18.49 | 18.64 | 1.01x | ⚪ parity | 1/1 |
+| UInt | TrailingZeroCount | LowPriority | 0.4396 | 0.4432 | 1.01x | ⚪ parity | 1/1 |
+| UInt | PopCount | LowPriority | 0.4392 | 0.4428 | 1.01x | ⚪ parity | 1/1 |
+| Float2 | Acos | Normal | 8.1502 | 8.2099 | 1.01x | ⚪ parity | 1/1 |
+| Physics | MatrixTransformPoint | Normal | 0.6839 | 0.6882 | 1.01x | ⚪ parity | 1/1 |
+| Float2 | Asin | Normal | 9.4417 | 9.5009 | 1.01x | ⚪ parity | 1/1 |
+| Float2 | Pow | Normal | 32.55 | 32.74 | 1.01x | ⚪ parity | 1/1 |
+| Float3 | Any | Normal | 0.6666 | 0.6702 | 1.01x | ⚪ parity | 1/1 |
+| Physics | Float3RsqrtFull | Normal | 0.6747 | 0.6777 | 1.00x | ⚪ parity | 1/1 |
+| Float4 | Abs | HighPriority | 0.4373 | 0.4392 | 1.00x | ⚪ parity | 1/1 |
+| Float2 | Length | Normal | 0.7647 | 0.7679 | 1.00x | ⚪ parity | 1/1 |
+| Float3 | Rcp | Normal | 0.6596 | 0.6623 | 1.00x | ⚪ parity | 1/1 |
+| Float4 | Csum | Normal | 0.4371 | 0.4388 | 1.00x | ⚪ parity | 1/1 |
+| Float3 | Pow | Normal | 42.10 | 42.23 | 1.00x | ⚪ parity | 1/1 |
+| UInt | RoundUpToPowerOf2 | HighPriority | 0.4354 | 0.4366 | 1.00x | ⚪ parity | 1/1 |
+| Float3 | SmoothStep | Normal | 0.9615 | 0.9627 | 1.00x | ⚪ parity | 1/1 |
+| Float2 | Mul | Normal | 0.4472 | 0.4471 | 1.00x | ⚪ parity | 1/1 |
+| Quaternion | UnitExp | LowPriority | 18.81 | 18.80 | 1.00x | ⚪ parity | 1/1 |
+| UInt | LeadingZeroCount | LowPriority | 0.4401 | 0.4398 | 1.00x | ⚪ parity | 1/1 |
+| Float2 | Radians | Normal | 0.4365 | 0.4357 | 1.00x | ⚪ parity | 1/1 |
+| Float4 | Sin | Normal | 6.9070 | 6.8912 | 1.00x | ⚪ parity | 1/1 |
+| Float2 | Step | Normal | 0.6668 | 0.6651 | 1.00x | ⚪ parity | 1/1 |
+| Float2 | Remap | Normal | 0.6831 | 0.6813 | 1.00x | ⚪ parity | 1/1 |
+| Float4 | Log | Normal | 3.7833 | 3.7727 | 1.00x | ⚪ parity | 1/1 |
+| Float2 | Log10 | Normal | 4.0812 | 4.0663 | 1.00x | ⚪ parity | 1/1 |
+| Float4 | Log10 | Normal | 4.0628 | 4.0480 | 1.00x | ⚪ parity | 1/1 |
+| Float2 | Norm | Normal | 0.9756 | 0.9703 | 0.99x | ⚪ parity | 1/1 |
+| Float3 | Trunc | HighPriority | 0.4356 | 0.4332 | 0.99x | ⚪ parity | 2/2 |
+| Float4 | Mad | Normal | 0.4576 | 0.4551 | 0.99x | ⚪ parity | 1/1 |
+| Float4 | Rsqrt | Normal | 0.4422 | 0.4395 | 0.99x | ⚪ parity | 1/1 |
+| Float3 | LengthSq | Normal | 0.7908 | 0.7846 | 0.99x | ⚪ parity | 1/1 |
+| Physics | PlaneDistance | Normal | 0.9049 | 0.8977 | 0.99x | ⚪ parity | 1/1 |
+| Float2 | Floor | Normal | 0.4506 | 0.4465 | 0.99x | ⚪ parity | 1/1 |
+| Float2 | Ceil | Normal | 0.4463 | 0.4414 | 0.99x | ⚪ parity | 1/1 |
+| Quaternion | CreateFromAxisAngle | LowPriority | 9.4649 | 9.3501 | 0.99x | ⚪ parity | 1/1 |
+| Float3 | Lerp | Normal | 0.4477 | 0.4422 | 0.99x | ⚪ parity | 1/1 |
+| Quaternion | RotateY | LowPriority | 9.5396 | 9.4195 | 0.99x | ⚪ parity | 1/1 |
+| Float2 | Degrees | Normal | 0.4471 | 0.4415 | 0.99x | ⚪ parity | 1/1 |
+| Float2 | Cos | Normal | 6.4182 | 6.3334 | 0.99x | ⚪ parity | 1/1 |
+| Float2 | Sin | Normal | 6.9759 | 6.8834 | 0.99x | ⚪ parity | 1/1 |
+| Float4 | Rcp | Normal | 0.4328 | 0.4268 | 0.99x | ⚪ parity | 1/1 |
+| Float3 | Max | Normal | 0.6676 | 0.6581 | 0.99x | ⚪ parity | 1/1 |
+| Float2 | Trunc | Normal | 0.4501 | 0.4436 | 0.99x | ⚪ parity | 1/1 |
+| Float4 | Frac | Normal | 0.6735 | 0.6629 | 0.98x | ⚪ parity | 1/1 |
+| Float2 | Abs | Normal | 0.6734 | 0.6627 | 0.98x | ⚪ parity | 1/1 |
+| Float4 | Sqrt | Normal | 0.4458 | 0.4385 | 0.98x | ⚪ parity | 1/1 |
+| Float2 | Sqrt | Normal | 0.4440 | 0.4363 | 0.98x | ⚪ parity | 1/1 |
+| UInt2 | RoundUpToPowerOf2 | LowPriority | 0.6911 | 0.6789 | 0.98x | ⚪ parity | 2/2 |
+| Float2 | Round | Normal | 0.4484 | 0.4403 | 0.98x | ⚪ parity | 1/1 |
+| Matrix3x2 | Transform | Normal | 0.6731 | 0.6593 | 0.98x | ⚪ parity | 1/1 |
+| Float2 | Log | Normal | 3.8554 | 3.7688 | 0.98x | ⚪ parity | 1/1 |
+| Float2 | Log2 | Normal | 3.8276 | 3.7380 | 0.98x | ⚪ parity | 1/1 |
+| Float4 | Pow | Normal | 60.36 | 58.85 | 0.97x | ⚪ parity | 1/1 |
+| Float3 | Sqrt | Normal | 0.4500 | 0.4387 | 0.97x | ⚪ parity | 1/1 |
+| Float3 | Abs | Normal | 0.6803 | 0.6631 | 0.97x | ⚪ parity | 1/1 |
+| Float2 | Unlerp | Normal | 0.6747 | 0.6571 | 0.97x | ⚪ parity | 1/1 |
+| Float3 | Sin | Normal | 7.1215 | 6.9044 | 0.97x | ⚪ parity | 1/1 |
+| Quaternion | LookRotationSafe | HighPriority | 27.87 | 26.99 | 0.97x | ⚪ parity | 2/2 |
+| Float3 | Norm | Normal | 1.0149 | 0.9810 | 0.97x | ⚪ parity | 1/1 |
+| Quaternion | Exp | LowPriority | 22.31 | 21.51 | 0.96x | ⚪ parity | 1/1 |
+| Float3 | Length | Normal | 0.7779 | 0.7488 | 0.96x | ⚪ parity | 1/1 |
+| Float3 | Cos | Normal | 6.6650 | 6.3894 | 0.96x | ⚪ parity | 1/1 |
+| Float3 | Ceil | Normal | 0.4544 | 0.4355 | 0.96x | ⚪ parity | 2/2 |
+| Float3 | Step | Normal | 0.6571 | 0.6276 | 0.96x | ⚪ parity | 1/1 |
+| Quaternion | RotateZ | LowPriority | 9.3839 | 8.9093 | 0.95x | ⚪ parity | 1/1 |
+| Float3 | Log2 | Normal | 3.9809 | 3.7715 | 0.95x | ⚪ parity | 1/1 |
+| Float2 | NormalizeSafe | Normal | 1.0214 | 0.9637 | 0.94x | ⚪ parity | 1/1 |
+| Quaternion | Angle | LowPriority | 13.40 | 12.57 | 0.94x | ⚪ parity | 1/1 |
+| Quaternion | RotateX | LowPriority | 9.5049 | 8.9189 | 0.94x | ⚪ parity | 1/1 |
+| Float3 | Floor | HighPriority | 0.4410 | 0.4119 | 0.93x | ⚪ parity | 2/2 |
+| Float3 | Exp | Normal | 1.6180 | 1.5085 | 0.93x | ⚪ parity | 1/1 |
+| Matrix4x4 | CreateRotateX | LowPriority | 9.8295 | 9.1108 | 0.93x | ⚪ parity | 1/1 |
+| Float4 | Add | HighPriority | 0.4799 | 0.4440 | 0.93x | ⚪ parity | 2/2 |
+| Float3 | Log | Normal | 4.0941 | 3.7837 | 0.92x | ⚪ parity | 1/1 |
+| Float3 | NormalizeSafe | HighPriority | 1.0116 | 0.9326 | 0.92x | ⚪ parity | 1/1 |
+| Float3 | Select | Normal | 0.6724 | 0.6171 | 0.92x | ⚪ parity | 2/2 |
+| Float3 | Exp2 | Normal | 1.8739 | 1.7059 | 0.91x | ⚪ parity | 1/1 |
+| Float3 | Exp10 | Normal | 1.8870 | 1.7116 | 0.91x | ⚪ parity | 1/1 |
+| Float2 | Tan | Normal | 4.8183 | 4.3704 | 0.91x | ⚪ parity | 1/1 |
+| Float4 | Log2 | Normal | 4.8528 | 4.3858 | 0.90x | ⚪ parity | 1/1 |
 
 ### Wins — Sia faster than baseline
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Samples |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Float4 | Lerp | Normal | 0.6937 | 0.4416 | 0.64x | 🟢 faster | 1/1 |
-| Matrix4x4 | Transform | HighPriority | 0.8728 | 0.6442 | 0.74x | 🟢 faster | 1/1 |
-| Float3 | Unlerp | Normal | 0.4998 | 0.4432 | 0.89x | 🟢 faster | 1/1 |
+| Float4 | Tanh | Normal | 30.51 | 6.7530 | 0.22x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreatePerspectiveOffCenter | LowPriority | 2.8219 | 0.6466 | 0.23x | 🟢 dominant | 1/1 |
+| Float3 | Tanh | Normal | 21.94 | 6.6865 | 0.30x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreateOrthoOffCenter | LowPriority | 1.3817 | 0.4295 | 0.31x | 🟢 dominant | 1/1 |
+| Quaternion | Rotate | LowPriority | 2.8212 | 0.8880 | 0.31x | 🟢 dominant | 1/1 |
+| Physics | RigidTransformPoint | Normal | 3.5357 | 1.1299 | 0.32x | 🟢 dominant | 1/1 |
+| Matrix4x4 | Add | LowPriority | 1.3124 | 0.4580 | 0.35x | 🟢 dominant | 1/1 |
+| Matrix3x2 | Add | Normal | 0.9681 | 0.3449 | 0.36x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreateEulerXYZ | LowPriority | 26.98 | 9.6169 | 0.36x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreateEulerXZY | LowPriority | 26.76 | 9.6789 | 0.36x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreateEulerZXY | LowPriority | 28.99 | 10.58 | 0.36x | 🟢 dominant | 1/1 |
+| Float4 | Sign | Normal | 1.8153 | 0.6652 | 0.37x | 🟢 dominant | 1/1 |
+| Float3 | Sign | Normal | 1.8169 | 0.6674 | 0.37x | 🟢 dominant | 1/1 |
+| Physics | RigidTransformRotate | Normal | 3.1558 | 1.1706 | 0.37x | 🟢 dominant | 1/1 |
+| Matrix3x2 | Equals | Normal | 1.1925 | 0.4684 | 0.39x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreateEulerZYX | LowPriority | 26.49 | 10.46 | 0.39x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreateEulerYXZ | LowPriority | 26.85 | 10.66 | 0.40x | 🟢 dominant | 1/1 |
+| Matrix4x4 | Lerp | LowPriority | 1.6969 | 0.6820 | 0.40x | 🟢 dominant | 1/1 |
+| Float2 | Tanh | Normal | 17.84 | 7.3157 | 0.41x | 🟢 dominant | 1/1 |
+| Float2 | Sign | Normal | 1.5742 | 0.6563 | 0.42x | 🟢 dominant | 1/1 |
+| Matrix3x2 | Mul | Normal | 1.6525 | 0.7026 | 0.43x | 🟢 dominant | 1/1 |
+| Float4 | Sinh | Normal | 19.19 | 8.3731 | 0.44x | 🟢 dominant | 1/1 |
+| Matrix4x4 | Subtract | LowPriority | 1.0544 | 0.4609 | 0.44x | 🟢 dominant | 1/1 |
+| Matrix4x4 | CreateEulerYZX | LowPriority | 25.50 | 11.18 | 0.44x | 🟢 dominant | 1/1 |
+| Matrix4x4 | Negate | LowPriority | 1.0293 | 0.4619 | 0.45x | 🟢 dominant | 1/1 |
+| Quaternion | EulerZXY | LowPriority | 29.32 | 13.34 | 0.46x | 🟢 dominant | 1/1 |
+| Quaternion | EulerYXZ | LowPriority | 29.00 | 13.34 | 0.46x | 🟢 dominant | 1/1 |
+| Quaternion | EulerXYZ | LowPriority | 28.85 | 13.32 | 0.46x | 🟢 dominant | 1/1 |
+| Matrix3x2 | Lerp | Normal | 1.4297 | 0.6616 | 0.46x | 🟢 dominant | 1/1 |
+| Quaternion | EulerZYX | LowPriority | 29.11 | 13.66 | 0.47x | 🟢 dominant | 1/1 |
+| Quaternion | EulerXZY | LowPriority | 28.00 | 13.33 | 0.48x | 🟢 dominant | 1/1 |
+| Float4 | Cosh | Normal | 17.50 | 8.3489 | 0.48x | 🟢 dominant | 1/1 |
+| Matrix4x4 | ScalarMul | LowPriority | 0.8840 | 0.4242 | 0.48x | 🟢 dominant | 1/1 |
+| Quaternion | EulerYZX | LowPriority | 28.12 | 13.50 | 0.48x | 🟢 dominant | 1/1 |
+| Matrix3x2 | Subtract | Normal | 0.9073 | 0.4380 | 0.48x | 🟢 dominant | 1/1 |
+| Matrix3x2 | Invert | Normal | 1.3912 | 0.6756 | 0.49x | 🟢 dominant | 1/1 |
+| Float4 | All | Normal | 0.8976 | 0.4385 | 0.49x | 🟢 dominant | 1/1 |
+| Float4 | Tan | Normal | 9.4606 | 4.8679 | 0.51x | 🟢 faster | 1/1 |
+| Matrix4x4 | CreatePerspectiveFov | LowPriority | 5.8673 | 3.0874 | 0.53x | 🟢 faster | 1/1 |
+| Quaternion | Slerp | Normal | 18.51 | 9.8523 | 0.53x | 🟢 faster | 1/1 |
+| Physics | Float3LerpFull | Normal | 0.7893 | 0.4291 | 0.54x | 🟢 faster | 1/1 |
+| Float4 | SinCos | Normal | 15.24 | 8.3395 | 0.55x | 🟢 faster | 1/1 |
+| Float3 | SinCos | Normal | 14.87 | 8.3634 | 0.56x | 🟢 faster | 1/1 |
+| Float2 | SinCos | Normal | 14.71 | 8.3608 | 0.57x | 🟢 faster | 1/1 |
+| Physics | MatrixTransformInverse | Normal | 7.6589 | 4.3849 | 0.57x | 🟢 faster | 1/1 |
+| Matrix4x4 | Equals | Normal | 1.1305 | 0.6509 | 0.58x | 🟢 faster | 1/1 |
+| Matrix4x4 | CreateAxisAngle | LowPriority | 18.46 | 10.73 | 0.58x | 🟢 faster | 1/1 |
+| Matrix4x4 | Mul | LowPriority | 1.0981 | 0.6517 | 0.59x | 🟢 faster | 1/1 |
+| Float4 | Lerp | Normal | 0.6937 | 0.4353 | 0.63x | 🟢 faster | 2/2 |
+| Float3 | Tan | Normal | 7.0550 | 4.4352 | 0.63x | 🟢 faster | 1/1 |
+| Matrix4x4 | CreateTRS | LowPriority | 5.0413 | 3.1715 | 0.63x | 🟢 faster | 1/1 |
+| Float3 | Sinh | Normal | 13.72 | 8.6669 | 0.63x | 🟢 faster | 1/1 |
+| Physics | RigidTransformInverse | Normal | 5.9593 | 3.7933 | 0.64x | 🟢 faster | 1/1 |
+| Physics | AabbContains | Normal | 0.6870 | 0.4452 | 0.65x | 🟢 faster | 1/1 |
+| Float3 | Radians | Normal | 0.6730 | 0.4363 | 0.65x | 🟢 faster | 1/1 |
+| Float3 | Frac | Normal | 0.6627 | 0.4328 | 0.65x | 🟢 faster | 1/1 |
+| Float4 | Degrees | Normal | 0.6653 | 0.4386 | 0.66x | 🟢 faster | 1/1 |
+| Float3 | Degrees | Normal | 0.6659 | 0.4393 | 0.66x | 🟢 faster | 1/1 |
+| Float4 | Radians | Normal | 0.6711 | 0.4445 | 0.66x | 🟢 faster | 1/1 |
+| Physics | QuaternionConjugateFull | Normal | 0.6712 | 0.4456 | 0.66x | 🟢 faster | 1/1 |
+| Float4 | Any | Normal | 0.6613 | 0.4406 | 0.67x | 🟢 faster | 1/1 |
+| Float3 | Rsqrt | Normal | 0.6580 | 0.4390 | 0.67x | 🟢 faster | 1/1 |
+| Float3 | Csum | HighPriority | 0.6669 | 0.4457 | 0.67x | 🟢 faster | 1/1 |
+| Matrix3x2 | ScalarMul | Normal | 0.6951 | 0.4652 | 0.67x | 🟢 faster | 1/1 |
+| Float2 | Lerp | Normal | 0.6560 | 0.4393 | 0.67x | 🟢 faster | 1/1 |
+| Float3 | Cosh | Normal | 12.88 | 8.7255 | 0.68x | 🟢 faster | 1/1 |
+| Float3 | Add | Normal | 0.6543 | 0.4492 | 0.69x | 🟢 faster | 1/1 |
+| Physics | RigidTransformCompose | Normal | 5.0941 | 3.5152 | 0.69x | 🟢 faster | 1/1 |
+| Float4 | Max | Normal | 0.6563 | 0.4618 | 0.70x | 🟢 faster | 1/1 |
+| Float4 | Min | Normal | 0.6608 | 0.4677 | 0.71x | 🟢 faster | 1/1 |
+| Float3 | Mad | Normal | 0.6446 | 0.4581 | 0.71x | 🟢 faster | 1/1 |
+| Matrix4x4 | CreateOrtho | LowPriority | 0.9034 | 0.6452 | 0.71x | 🟢 faster | 1/1 |
+| Matrix4x4 | Transpose | HighPriority | 0.9131 | 0.6530 | 0.72x | 🟢 faster | 1/1 |
+| Float2 | Sinh | Normal | 10.37 | 7.5974 | 0.73x | 🟢 faster | 1/1 |
+| Physics | Float3NaNAny | Normal | 0.9002 | 0.6619 | 0.74x | 🟢 faster | 1/1 |
+| Matrix3x2 | Negate | Normal | 0.6656 | 0.4919 | 0.74x | 🟢 faster | 1/1 |
+| Quaternion | LengthSq | Normal | 0.8147 | 0.6092 | 0.75x | 🟢 faster | 1/1 |
+| Matrix4x4 | Transform | HighPriority | 0.8532 | 0.6442 | 0.76x | 🟢 faster | 2/2 |
+| Physics | QuaternionInverseFull | Normal | 1.0871 | 0.8217 | 0.76x | 🟢 faster | 1/1 |
+| Float3 | Dot | Normal | 1.0023 | 0.7650 | 0.76x | 🟢 faster | 1/1 |
+| Quaternion | Inverse | LowPriority | 0.9227 | 0.7065 | 0.77x | 🟢 faster | 1/1 |
+| Physics | MatrixTransformCompose | Normal | 5.7553 | 4.4098 | 0.77x | 🟢 faster | 1/1 |
+| Quaternion | Mul | LowPriority | 0.8903 | 0.6844 | 0.77x | 🟢 faster | 1/1 |
+| Matrix4x4 | CreateRotateY | LowPriority | 11.07 | 8.5385 | 0.77x | 🟢 faster | 1/1 |
+| Float3 | Remap | Normal | 0.8633 | 0.6870 | 0.80x | 🟢 faster | 1/1 |
+| Float4 | Length | Normal | 0.7913 | 0.6340 | 0.80x | 🟢 faster | 1/1 |
+| Physics | PlaneConstruct | Normal | 1.2416 | 0.9991 | 0.80x | 🟢 faster | 1/1 |
+| Matrix4x4 | CreateRotateZ | LowPriority | 10.47 | 8.4383 | 0.81x | 🟢 faster | 1/1 |
+| Quaternion | Length | LowPriority | 0.7977 | 0.6446 | 0.81x | 🟢 faster | 1/1 |
+| Float4 | LengthSq | Normal | 0.8018 | 0.6569 | 0.82x | 🟢 faster | 1/1 |
+| Physics | AabbOverlap | Normal | 0.8008 | 0.6634 | 0.83x | 🟢 faster | 1/1 |
+| Physics | PlaneProjection | Normal | 1.1822 | 0.9805 | 0.83x | 🟢 faster | 1/1 |
+| Quaternion | Normalize | HighPriority | 0.7497 | 0.6227 | 0.83x | 🟢 faster | 1/1 |
+| Physics | AabbUnionFair | Normal | 1.0882 | 0.9096 | 0.84x | 🟢 faster | 1/1 |
+| Float2 | Dot | Normal | 0.9073 | 0.7664 | 0.84x | 🟢 faster | 1/1 |
+| Float3 | Unlerp | Normal | 0.4998 | 0.4237 | 0.85x | 🟢 faster | 2/2 |
+| Float3 | Clamp | Normal | 0.7536 | 0.6454 | 0.86x | 🟢 faster | 1/1 |
+| Float4 | Norm | Normal | 0.7287 | 0.6320 | 0.87x | 🟢 faster | 1/1 |
+| Float2 | Cosh | Normal | 8.6911 | 7.5814 | 0.87x | 🟢 faster | 1/1 |
+| Quaternion | Conjugate | LowPriority | 0.5058 | 0.4418 | 0.87x | 🟢 faster | 1/1 |
+| Float3 | Mul | Normal | 0.4787 | 0.4250 | 0.89x | 🟢 faster | 1/1 |
+| Quaternion | Lerp | LowPriority | 2.1139 | 1.8850 | 0.89x | 🟢 faster | 1/1 |
 

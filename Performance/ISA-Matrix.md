@@ -39,24 +39,44 @@ its `.VL` (128/256-bit EVEX) and `.X64` variants.
 code, but `Vector<T>` and the JIT's own auto-widening stay at 256 bits. Any AVX-512 win has to be
 asked for explicitly.
 
-**What the first sweep actually emitted** (31 classes, 62 benchmark bodies, 2 147 instructions):
+**What the full sweep actually emitted** (272 classes, 544 benchmark bodies, 14 611 instructions):
 
 | ISA | Call sites | Instructions |
 | --- | --- | --- |
-| AVX | 62 | 1 344 |
-| Scalar | 62 | 674 |
-| FMA | 11 | 45 |
-| LZCNT | 11 | 34 |
-| AVX-512 | 7 | 26 |
-| BMI | 5 | 16 |
-| POPCNT | 2 | 6 |
-| BMI1 | 2 | 6 |
-| AVX2 | 2 | 2 |
+| AVX | 542 | 9 068 |
+| Scalar | 544 | 4 732 |
+| FMA | 88 | 396 |
+| AVX-512 | 73 | 202 |
+| LZCNT | 21 | 85 |
+| BMI | 13 | 47 |
+| AVX2 | 27 | 29 |
+| POPCNT | 8 | 26 |
+| BMI1 | 8 | 26 |
 
-Two things stand out. Almost everything is VEX-128 AVX — `ymm` operands appear in only two bodies, so
-the 256-bit register file is essentially unused by this part of the library. And AVX-512 does appear,
-but incidentally: `vpternlogd`, `vfixupimmss`, `vmovdqu32`, `kortestb`, `vpcmpnleud` — the JIT reaching
-for EVEX encodings on its own, not Sia asking for them.
+By operand width:
+
+| Width | Bodies | Instructions |
+| --- | --- | --- |
+| `xmm` | 546 | 8 919 |
+| `gpr` | 548 | 5 027 |
+| `ymm` | 43 | 580 |
+| `mask` | 35 | 80 |
+| `zmm` | 15 | 21 |
+
+Three things stand out.
+
+**The library is a 128-bit library.** `xmm` carries 8 919 instructions against `ymm`'s 580 and `zmm`'s
+21. For `float2`/`float3`/`float4` that is correct — four floats fit in `xmm` — but it means the wider
+register files are essentially untouched, which is an argument for prioritising the `double*` types
+(where `Vector256` is the natural width) over further `float4` micro-work.
+
+**AVX-512 appears, but mostly incidentally.** 73 call sites, and the mnemonics are `vpternlogd`,
+`vfixupimmss`, `vmovdqu32`, `kortestb`, `vpcmpnleud` — the JIT reaching for EVEX encodings on its own
+rather than Sia asking for them. Only 15 bodies touch a `zmm` register at all.
+
+**Shuffles dominate the notable instructions.** `vinsertps` (228 sites, 772 instructions), `vmovshdup`
+(124), `vunpckhps` (103), `vpermilps` (38) — lane-moving, not arithmetic. `vdpps` reaches 74 sites,
+`vblendvps` 48. Where a matchup is slower with the same arithmetic, look at the shuffles first.
 
 ## Instruction opportunities by operation family
 

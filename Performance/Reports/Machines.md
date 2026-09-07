@@ -4,9 +4,9 @@
 
 Every host that has contributed measurements. Timings are only ever compared within one machine id — the id hashes CPU, architecture and core counts, deliberately ignoring OS build numbers.
 
-_Generated 2026-09-06 21:47 UTC._
+_Generated 2026-09-07 01:32 UTC._
 
 | Machine | Processor | Arch | Cores (P/L) | OS | Runs | First seen | Last seen |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `b930af2f482b` | 11th Gen Intel Core i5-11400H 2.70GHz | X64 | 6/12 | Windows 11 (10.0.26200.9168) | 1 | 2026-09-06T21:46:14Z | 2026-09-06T21:46:14Z |
+| `b930af2f482b` | 11th Gen Intel Core i5-11400H 2.70GHz | X64 | 6/12 | Windows 11 (10.0.26200.9168) | 9 | 2026-09-06T21:46:14Z | 2026-09-07T01:32:26Z |
 

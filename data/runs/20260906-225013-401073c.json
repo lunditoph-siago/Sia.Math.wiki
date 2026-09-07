@@ -1,0 +1,4652 @@
+{
+  "SchemaVersion": 2,
+  "ToolVersion": "1.0.0",
+  "Machine": {
+    "Id": "b930af2f482b",
+    "ProcessorName": "11th Gen Intel Core i5-11400H 2.70GHz",
+    "Architecture": "X64",
+    "PhysicalProcessorCount": 1,
+    "PhysicalCoreCount": 6,
+    "LogicalCoreCount": 12,
+    "OsVersion": "Windows 11 (10.0.26200.9168)",
+    "IsaSupport": {
+      "Wasm.PackedSimd": false,
+      "Arm.AdvSimd": false,
+      "Arm.AdvSimd.Arm64": false,
+      "Arm.Aes": false,
+      "Arm.Aes.Arm64": false,
+      "Arm.ArmBase": false,
+      "Arm.ArmBase.Arm64": false,
+      "Arm.Crc32": false,
+      "Arm.Crc32.Arm64": false,
+      "Arm.Dp": false,
+      "Arm.Dp.Arm64": false,
+      "Arm.Rdm": false,
+      "Arm.Rdm.Arm64": false,
+      "Arm.Sha1": false,
+      "Arm.Sha1.Arm64": false,
+      "Arm.Sha256": false,
+      "Arm.Sha256.Arm64": false,
+      "Arm.Sve": false,
+      "Arm.Sve.Arm64": false,
+      "Arm.Sve2": false,
+      "Arm.Sve2.Arm64": false,
+      "X86.X86Base": true,
+      "X86.X86Base.X64": true,
+      "X86.Aes": true,
+      "X86.Aes.X64": true,
+      "X86.Avx": true,
+      "X86.Avx.X64": true,
+      "X86.Avx2": true,
+      "X86.Avx2.X64": true,
+      "X86.Avx10v1": false,
+      "X86.Avx10v1.X64": false,
+      "X86.Avx10v1.V512": false,
+      "X86.Avx10v1.V512.X64": false,
+      "X86.Avx10v2": false,
+      "X86.Avx10v2.X64": false,
+      "X86.Avx10v2.V512": false,
+      "X86.Avx10v2.V512.X64": false,
+      "X86.AvxVnniInt8": false,
+      "X86.AvxVnniInt8.X64": false,
+      "X86.AvxVnniInt8.V512": false,
+      "X86.AvxVnniInt16": false,
+      "X86.AvxVnniInt16.X64": false,
+      "X86.AvxVnniInt16.V512": false,
+      "X86.Avx512BW": true,
+      "X86.Avx512BW.VL": true,
+      "X86.Avx512BW.X64": true,
+      "X86.Avx512CD": true,
+      "X86.Avx512CD.VL": true,
+      "X86.Avx512CD.X64": true,
+      "X86.Avx512DQ": true,
+      "X86.Avx512DQ.VL": true,
+      "X86.Avx512DQ.X64": true,
+      "X86.Avx512F": true,
+      "X86.Avx512F.VL": true,
+      "X86.Avx512F.X64": true,
+      "X86.Avx512Vbmi": true,
+      "X86.Avx512Vbmi.VL": true,
+      "X86.Avx512Vbmi.X64": true,
+      "X86.Avx512Vbmi2": true,
+      "X86.Avx512Vbmi2.VL": true,
+      "X86.Avx512Vbmi2.X64": true,
+      "X86.AvxVnni": false,
+      "X86.AvxVnni.X64": false,
+      "X86.Bmi1": true,
+      "X86.Bmi1.X64": true,
+      "X86.Bmi2": true,
+      "X86.Bmi2.X64": true,
+      "X86.Fma": true,
+      "X86.Fma.X64": true,
+      "X86.Gfni": true,
+      "X86.Gfni.X64": true,
+      "X86.Gfni.V256": true,
+      "X86.Gfni.V512": true,
+      "X86.Lzcnt": true,
+      "X86.Lzcnt.X64": true,
+      "X86.Pclmulqdq": true,
+      "X86.Pclmulqdq.X64": true,
+      "X86.Pclmulqdq.V256": true,
+      "X86.Pclmulqdq.V512": true,
+      "X86.Popcnt": true,
+      "X86.Popcnt.X64": true,
+      "X86.Sse": true,
+      "X86.Sse.X64": true,
+      "X86.Sse2": true,
+      "X86.Sse2.X64": true,
+      "X86.Sse3": true,
+      "X86.Sse3.X64": true,
+      "X86.Sse41": true,
+      "X86.Sse41.X64": true,
+      "X86.Sse42": true,
+      "X86.Sse42.X64": true,
+      "X86.Ssse3": true,
+      "X86.Ssse3.X64": true,
+      "X86.X86Serialize": false,
+      "X86.X86Serialize.X64": false,
+      "Vector64.IsHardwareAccelerated": false,
+      "Vector128.IsHardwareAccelerated": true,
+      "Vector256.IsHardwareAccelerated": true,
+      "Vector512.IsHardwareAccelerated": true,
+      "Vector\u003CT\u003E.Count": true
+    }
+  },
+  "Run": {
+    "Id": "20260906-225013-401073c",
+    "StartedUtc": "2026-09-06T22:50:13Z",
+    "MachineId": "b930af2f482b",
+    "Label": "full-sweep-2026-09-07",
+    "RepoCommit": "401073cdc186a701757c2f40ef500a2dbf184aa8",
+    "RepoBranch": "master",
+    "RepoDirty": true,
+    "RuntimeVersion": ".NET 10.0.11 (10.0.1126.37416)",
+    "SdkVersion": "10.0.400",
+    "Configuration": "RELEASE",
+    "BdnVersion": "0.15.0",
+    "Job": "DefaultJob",
+    "Filter": "Sia.Math.Benchmarks.Physics*",
+    "Platform": "desktop",
+    "Intrinsics": "AVX-512F\u002BCD\u002BBW\u002BDQ\u002BVL\u002BVBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256",
+    "Notes": "batched full sweep, component physics"
+  },
+  "Measurements": [
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbContains",
+      "Method": "Sys_Contains",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbContains.Sys_Contains",
+      "Parameters": "",
+      "Operation": "AabbContains",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.698121984799703,
+      "MinNs": 0.6869558244943619,
+      "MedianNs": 0.6966181099414825,
+      "P95Ns": 0.7101066410541534,
+      "StdDevNs": 0.008751214285613951,
+      "StdErrNs": 0.0022595538124850177,
+      "ErrorNs": 0.0093555788721212,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 130,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbContains",
+      "Method": "Sia_Contains",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbContains.Sia_Contains",
+      "Parameters": "",
+      "Operation": "AabbContains",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.45347067394426893,
+      "MinNs": 0.4451630637049675,
+      "MedianNs": 0.4551895894110203,
+      "P95Ns": 0.4611262306571007,
+      "StdDevNs": 0.005266746830667724,
+      "StdErrNs": 0.001407597298802581,
+      "ErrorNs": 0.005941231336729542,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 77,
+      "BdnRatio": 0.65
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbOverlap",
+      "Method": "Sys_Overlaps",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbOverlap.Sys_Overlaps",
+      "Parameters": "",
+      "Operation": "AabbOverlap",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 0.8084883196995809,
+      "MinNs": 0.8007645606994629,
+      "MedianNs": 0.8080665022134781,
+      "P95Ns": 0.81812784075737,
+      "StdDevNs": 0.005284733425011843,
+      "StdErrNs": 0.0014657213339260484,
+      "ErrorNs": 0.006328678798116702,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 143,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbOverlap",
+      "Method": "Sia_Overlaps",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbOverlap.Sia_Overlaps",
+      "Parameters": "",
+      "Operation": "AabbOverlap",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.6845080692853246,
+      "MinNs": 0.6634417921304703,
+      "MedianNs": 0.686410628259182,
+      "P95Ns": 0.6974995136260986,
+      "StdDevNs": 0.010519350865339946,
+      "StdErrNs": 0.00281141477638329,
+      "ErrorNs": 0.011866508684125823,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 87,
+      "BdnRatio": 0.85
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbUnion",
+      "Method": "Sys_Union",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnion.Sys_Union",
+      "Parameters": "",
+      "Operation": "AabbUnion",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.8915026734272639,
+      "MinNs": 0.8759882301092148,
+      "MedianNs": 0.8928999304771423,
+      "P95Ns": 0.9032323583960533,
+      "StdDevNs": 0.008524540685262046,
+      "StdErrNs": 0.0022010269405391644,
+      "ErrorNs": 0.009113251044564051,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 156,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbUnion",
+      "Method": "Sia_Union",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnion.Sia_Union",
+      "Parameters": "",
+      "Operation": "AabbUnion",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.9379584874425616,
+      "MinNs": 0.9203493595123291,
+      "MedianNs": 0.9385025128722191,
+      "P95Ns": 0.9555896930396557,
+      "StdDevNs": 0.011810553437324333,
+      "StdErrNs": 0.003156503179332354,
+      "ErrorNs": 0.013323068763693355,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 122,
+      "BdnRatio": 1.05
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbUnionFair",
+      "Method": "Sys_Union",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnionFair.Sys_Union",
+      "Parameters": "",
+      "Operation": "AabbUnionFair",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 1.1085176716248195,
+      "MinNs": 1.0882381349802017,
+      "MedianNs": 1.1084772646427155,
+      "P95Ns": 1.1263062804937363,
+      "StdDevNs": 0.011358547012971289,
+      "StdErrNs": 0.00293276422789012,
+      "ErrorNs": 0.012142975704210444,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 161,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsAabbUnionFair",
+      "Method": "Sia_Union",
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnionFair.Sia_Union",
+      "Parameters": "",
+      "Operation": "AabbUnionFair",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.9251894695418221,
+      "MinNs": 0.90959332883358,
+      "MedianNs": 0.9226817637681961,
+      "P95Ns": 0.9413712657988071,
+      "StdDevNs": 0.009477823382397802,
+      "StdErrNs": 0.0025330548478062513,
+      "ErrorNs": 0.010691598266239572,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 122,
+      "BdnRatio": 0.83
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFiniteFloat3",
+      "Method": "Sys_IsFinite",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFiniteFloat3.Sys_IsFinite",
+      "Parameters": "",
+      "Operation": "FiniteFloat3",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.6899072478214899,
+      "MinNs": 0.6589382886886597,
+      "MedianNs": 0.6920430809259415,
+      "P95Ns": 0.7135461643338203,
+      "StdDevNs": 0.017923237833504697,
+      "StdErrNs": 0.0046277601092852266,
+      "ErrorNs": 0.019161028369604823,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 97,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFiniteFloat3",
+      "Method": "Sia_IsFinite",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFiniteFloat3.Sia_IsFinite",
+      "Parameters": "",
+      "Operation": "FiniteFloat3",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.6901863696319717,
+      "MinNs": 0.6721761077642441,
+      "MedianNs": 0.6917925551533699,
+      "P95Ns": 0.706816241145134,
+      "StdDevNs": 0.011591633712263875,
+      "StdErrNs": 0.0030979944217335697,
+      "ErrorNs": 0.013076113143350294,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 93,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3CompareAll",
+      "Method": "Sys_CompareAll",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3CompareAll.Sys_CompareAll",
+      "Parameters": "",
+      "Operation": "Float3CompareAll",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.49755894889434177,
+      "MinNs": 0.47403033822774887,
+      "MedianNs": 0.5007561296224594,
+      "P95Ns": 0.5215237475931644,
+      "StdDevNs": 0.016121537660756663,
+      "StdErrNs": 0.0041625631250244155,
+      "ErrorNs": 0.01723490160365784,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 86,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3CompareAll",
+      "Method": "Sia_CompareAll",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3CompareAll.Sia_CompareAll",
+      "Parameters": "",
+      "Operation": "Float3CompareAll",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.9194482916167804,
+      "MinNs": 0.8955523371696472,
+      "MedianNs": 0.9179312735795975,
+      "P95Ns": 0.9368196129798889,
+      "StdDevNs": 0.01144235401157466,
+      "StdErrNs": 0.0030580977435350548,
+      "ErrorNs": 0.012907715978233486,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 112,
+      "BdnRatio": 1.85
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3LerpFull",
+      "Method": "Sys_Lerp",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3LerpFull.Sys_Lerp",
+      "Parameters": "",
+      "Operation": "Float3LerpFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.8068890709962163,
+      "MinNs": 0.7893450558185577,
+      "MedianNs": 0.8057883009314537,
+      "P95Ns": 0.8267593570053577,
+      "StdDevNs": 0.011526789891351823,
+      "StdErrNs": 0.0030806641816262677,
+      "ErrorNs": 0.013002965116079896,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 77,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3LerpFull",
+      "Method": "Sia_Lerp",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3LerpFull.Sia_Lerp",
+      "Parameters": "",
+      "Operation": "Float3LerpFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.4380810207554272,
+      "MinNs": 0.4291439428925514,
+      "MedianNs": 0.4372496157884598,
+      "P95Ns": 0.44587899930775166,
+      "StdDevNs": 0.006244966112500994,
+      "StdErrNs": 0.0016690373989280206,
+      "ErrorNs": 0.007044726005882655,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 56,
+      "BdnRatio": 0.54
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3NaNAny",
+      "Method": "Sys_NaNAny",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3NaNAny.Sys_NaNAny",
+      "Parameters": "",
+      "Operation": "Float3NaNAny",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.9150707970062891,
+      "MinNs": 0.9001750499010086,
+      "MedianNs": 0.915936753153801,
+      "P95Ns": 0.9244316443800926,
+      "StdDevNs": 0.007524812653448338,
+      "StdErrNs": 0.0019428982726757502,
+      "ErrorNs": 0.008044481140520103,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 78,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3NaNAny",
+      "Method": "Sia_NaNAny",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3NaNAny.Sia_NaNAny",
+      "Parameters": "",
+      "Operation": "Float3NaNAny",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.674503216786044,
+      "MinNs": 0.6619308143854141,
+      "MedianNs": 0.6720107048749924,
+      "P95Ns": 0.6873546540737152,
+      "StdDevNs": 0.008380932529067929,
+      "StdErrNs": 0.0022398984361029304,
+      "ErrorNs": 0.009454234382935306,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 82,
+      "BdnRatio": 0.74
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3RcpFull",
+      "Method": "Sys_Rcp",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RcpFull.Sys_Rcp",
+      "Parameters": "",
+      "Operation": "Float3RcpFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.46193939944108325,
+      "MinNs": 0.45007988810539246,
+      "MedianNs": 0.4612080752849579,
+      "P95Ns": 0.4760115221142769,
+      "StdDevNs": 0.009470558486254485,
+      "StdErrNs": 0.0024452876864364628,
+      "ErrorNs": 0.010124601454091189,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 57,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3RcpFull",
+      "Method": "Sia_Rcp",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RcpFull.Sia_Rcp",
+      "Parameters": "",
+      "Operation": "Float3RcpFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.6688431171434266,
+      "MinNs": 0.6578344851732254,
+      "MedianNs": 0.6679214537143707,
+      "P95Ns": 0.6815356947481632,
+      "StdDevNs": 0.007873211215072173,
+      "StdErrNs": 0.0021042042071790167,
+      "ErrorNs": 0.008881491876408815,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 50,
+      "BdnRatio": 1.45
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3RsqrtFull",
+      "Method": "Sys_Rsqrt",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RsqrtFull.Sys_Rsqrt",
+      "Parameters": "",
+      "Operation": "Float3RsqrtFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.6926371653874716,
+      "MinNs": 0.6747487932443619,
+      "MedianNs": 0.6855733692646027,
+      "P95Ns": 0.7177027687430382,
+      "StdDevNs": 0.015913771001055736,
+      "StdErrNs": 0.00410891800416316,
+      "ErrorNs": 0.01701278644244821,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 61,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3RsqrtFull",
+      "Method": "Sia_Rsqrt",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RsqrtFull.Sia_Rsqrt",
+      "Parameters": "",
+      "Operation": "Float3RsqrtFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.690545936425527,
+      "MinNs": 0.6776753813028336,
+      "MedianNs": 0.6894279271364212,
+      "P95Ns": 0.7032813876867294,
+      "StdDevNs": 0.008735576361668032,
+      "StdErrNs": 0.002255516117884231,
+      "ErrorNs": 0.009338860982912067,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 54,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3SqrtFull",
+      "Method": "Sys_Sqrt",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3SqrtFull.Sys_Sqrt",
+      "Parameters": "",
+      "Operation": "Float3SqrtFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.4573058212796847,
+      "MinNs": 0.4450500011444092,
+      "MedianNs": 0.4536183550953865,
+      "P95Ns": 0.4741871729493141,
+      "StdDevNs": 0.01083898661713983,
+      "StdErrNs": 0.002798614310529842,
+      "ErrorNs": 0.011587534127374378,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 48,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsFloat3SqrtFull",
+      "Method": "Sia_Sqrt",
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3SqrtFull.Sia_Sqrt",
+      "Parameters": "",
+      "Operation": "Float3SqrtFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.6811073848179409,
+      "MinNs": 0.670301541686058,
+      "MedianNs": 0.6795315071940422,
+      "P95Ns": 0.6924370303750038,
+      "StdDevNs": 0.007782161319194179,
+      "StdErrNs": 0.002079870098930667,
+      "ErrorNs": 0.008778781700281417,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 41,
+      "BdnRatio": 1.49
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsMatrixTransformCompose",
+      "Method": "Sys_Compose",
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformCompose.Sys_Compose",
+      "Parameters": "",
+      "Operation": "MatrixTransformCompose",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 5.791527990783964,
+      "MinNs": 5.755326151847839,
+      "MedianNs": 5.793449282646179,
+      "P95Ns": 5.811040960252285,
+      "StdDevNs": 0.01677465251863804,
+      "StdErrNs": 0.0044832144647805805,
+      "ErrorNs": 0.018922893849037774,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 547,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsMatrixTransformCompose",
+      "Method": "Sia_Compose",
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformCompose.Sia_Compose",
+      "Parameters": "",
+      "Operation": "MatrixTransformCompose",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 4.433098914367812,
+      "MinNs": 4.409772157669067,
+      "MedianNs": 4.4288210570812225,
+      "P95Ns": 4.46456003934145,
+      "StdDevNs": 0.018570363791980928,
+      "StdErrNs": 0.004963138489810341,
+      "ErrorNs": 0.020948572400127475,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 365,
+      "BdnRatio": 0.77
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsMatrixTransformInverse",
+      "Method": "Sys_Inverse",
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformInverse.Sys_Inverse",
+      "Parameters": "",
+      "Operation": "MatrixTransformInverse",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 7.688210159540176,
+      "MinNs": 7.658880949020386,
+      "MedianNs": 7.676329463720322,
+      "P95Ns": 7.726015895605087,
+      "StdDevNs": 0.02691822457504449,
+      "StdErrNs": 0.007194198130003933,
+      "ErrorNs": 0.030365499712865788,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 67108864,
+      "CodeSizeBytes": 584,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsMatrixTransformInverse",
+      "Method": "Sia_Inverse",
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformInverse.Sia_Inverse",
+      "Parameters": "",
+      "Operation": "MatrixTransformInverse",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 4.41566601395607,
+      "MinNs": 4.384900629520416,
+      "MedianNs": 4.409480094909668,
+      "P95Ns": 4.466229900717735,
+      "StdDevNs": 0.027545867798831374,
+      "StdErrNs": 0.007112312482780337,
+      "ErrorNs": 0.029448203458648455,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 335,
+      "BdnRatio": 0.57
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsMatrixTransformPoint",
+      "Method": "Sys_TransformPoint",
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformPoint.Sys_TransformPoint",
+      "Parameters": "",
+      "Operation": "MatrixTransformPoint",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.7024339267185756,
+      "MinNs": 0.6838958710432053,
+      "MedianNs": 0.7034106180071831,
+      "P95Ns": 0.7177416794002056,
+      "StdDevNs": 0.011314123455746615,
+      "StdErrNs": 0.003023826685933331,
+      "ErrorNs": 0.012763063611012097,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 115,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsMatrixTransformPoint",
+      "Method": "Sia_TransformPoint",
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformPoint.Sia_TransformPoint",
+      "Parameters": "",
+      "Operation": "MatrixTransformPoint",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.6972529739141464,
+      "MinNs": 0.6881874054670334,
+      "MedianNs": 0.6952382624149323,
+      "P95Ns": 0.7132355123758316,
+      "StdDevNs": 0.008463203509151838,
+      "StdErrNs": 0.0021851897497672823,
+      "ErrorNs": 0.009047677882924576,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 98,
+      "BdnRatio": 0.99
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsPlaneConstruct",
+      "Method": "Sys_NormalizedConstructor",
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneConstruct.Sys_NormalizedConstructor",
+      "Parameters": "",
+      "Operation": "PlaneConstruct",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 1.2542433504547392,
+      "MinNs": 1.2415971606969833,
+      "MedianNs": 1.2556392699480057,
+      "P95Ns": 1.267827618867159,
+      "StdDevNs": 0.008020382881694875,
+      "StdErrNs": 0.0021435374895749214,
+      "ErrorNs": 0.009047511042647467,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 81,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsPlaneConstruct",
+      "Method": "Sia_NormalizedConstructor",
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneConstruct.Sia_NormalizedConstructor",
+      "Parameters": "",
+      "Operation": "PlaneConstruct",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 1.0143015533685684,
+      "MinNs": 0.9990841150283813,
+      "MedianNs": 1.0155286639928818,
+      "P95Ns": 1.0268056392669678,
+      "StdDevNs": 0.008051447280869328,
+      "StdErrNs": 0.0020788747487782595,
+      "ErrorNs": 0.008607485500009579,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 62,
+      "BdnRatio": 0.81
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsPlaneDistance",
+      "Method": "Sys_SignedDistance",
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneDistance.Sys_SignedDistance",
+      "Parameters": "",
+      "Operation": "PlaneDistance",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.9167123834292094,
+      "MinNs": 0.904880091547966,
+      "MedianNs": 0.9154830127954483,
+      "P95Ns": 0.9315652400255203,
+      "StdDevNs": 0.009473166929358984,
+      "StdErrNs": 0.0024459611835500133,
+      "ErrorNs": 0.010127390037983793,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 45,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsPlaneDistance",
+      "Method": "Sia_SignedDistance",
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneDistance.Sia_SignedDistance",
+      "Parameters": "",
+      "Operation": "PlaneDistance",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.9204579641421636,
+      "MinNs": 0.8976791054010391,
+      "MedianNs": 0.9159106761217117,
+      "P95Ns": 0.9405232593417168,
+      "StdDevNs": 0.013594523100836276,
+      "StdErrNs": 0.0035100907712780605,
+      "ErrorNs": 0.014533369764219489,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 41,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsPlaneProjection",
+      "Method": "Sys_Project",
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneProjection.Sys_Project",
+      "Parameters": "",
+      "Operation": "PlaneProjection",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 13,
+      "MeanNs": 1.1902878490778117,
+      "MinNs": 1.182178407907486,
+      "MedianNs": 1.1898081749677658,
+      "P95Ns": 1.2015433609485626,
+      "StdDevNs": 0.0066807824858868495,
+      "StdErrNs": 0.0018529156779297548,
+      "ErrorNs": 0.008000503161267164,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 77,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsPlaneProjection",
+      "Method": "Sia_Project",
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneProjection.Sia_Project",
+      "Parameters": "",
+      "Operation": "PlaneProjection",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.9988711029291153,
+      "MinNs": 0.9805198758840561,
+      "MedianNs": 1.0007485747337341,
+      "P95Ns": 1.0174808651208878,
+      "StdDevNs": 0.013023618638244578,
+      "StdErrNs": 0.0033626838728851843,
+      "ErrorNs": 0.013923038265766428,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 71,
+      "BdnRatio": 0.84
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionConjugateFull",
+      "Method": "Sys_Conjugate",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionConjugateFull.Sys_Conjugate",
+      "Parameters": "",
+      "Operation": "QuaternionConjugateFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 0.7053080449501673,
+      "MinNs": 0.6712488830089569,
+      "MedianNs": 0.6980165839195251,
+      "P95Ns": 0.7441046088933945,
+      "StdDevNs": 0.02362092838294794,
+      "StdErrNs": 0.006098897483274364,
+      "ErrorNs": 0.02525220515770882,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 54,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionConjugateFull",
+      "Method": "Sia_Conjugate",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionConjugateFull.Sia_Conjugate",
+      "Parameters": "",
+      "Operation": "QuaternionConjugateFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.4514362263892378,
+      "MinNs": 0.44563915580511093,
+      "MedianNs": 0.4510365426540375,
+      "P95Ns": 0.45962588861584663,
+      "StdDevNs": 0.004665585448645426,
+      "StdErrNs": 0.0012469301612535123,
+      "ErrorNs": 0.005263082385178419,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 536870912,
+      "CodeSizeBytes": 54,
+      "BdnRatio": 0.64
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionInverseFull",
+      "Method": "Sys_Inverse",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionInverseFull.Sys_Inverse",
+      "Parameters": "",
+      "Operation": "QuaternionInverseFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 1.1128725111484528,
+      "MinNs": 1.087111234664917,
+      "MedianNs": 1.1136587709188461,
+      "P95Ns": 1.137901060283184,
+      "StdDevNs": 0.01711840079850019,
+      "StdErrNs": 0.004419952080419665,
+      "ErrorNs": 0.018300608762171957,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 77,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionInverseFull",
+      "Method": "Sia_Inverse",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionInverseFull.Sia_Inverse",
+      "Parameters": "",
+      "Operation": "QuaternionInverseFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 14,
+      "MeanNs": 0.8410028315016201,
+      "MinNs": 0.8216958492994308,
+      "MedianNs": 0.843755342066288,
+      "P95Ns": 0.8514627441763878,
+      "StdDevNs": 0.008931689304771522,
+      "StdErrNs": 0.0023870943759691553,
+      "ErrorNs": 0.010075523675914567,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 64,
+      "BdnRatio": 0.76
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionNormalizeFull",
+      "Method": "Sys_Normalize",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeFull.Sys_Normalize",
+      "Parameters": "",
+      "Operation": "QuaternionNormalizeFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 0.867644590990884,
+      "MinNs": 0.8474268019199371,
+      "MedianNs": 0.8670913055539131,
+      "P95Ns": 0.8818259835243225,
+      "StdDevNs": 0.01053492418313418,
+      "StdErrNs": 0.0028155769206376744,
+      "ErrorNs": 0.01188407639464443,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 60,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionNormalizeFull",
+      "Method": "Sia_Normalize",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeFull.Sia_Normalize",
+      "Parameters": "",
+      "Operation": "QuaternionNormalizeFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 0.899718701839447,
+      "MinNs": 0.8740536868572235,
+      "MedianNs": 0.8942633867263794,
+      "P95Ns": 0.9267156571149826,
+      "StdDevNs": 0.01603234469845852,
+      "StdErrNs": 0.004139533601185775,
+      "ErrorNs": 0.01713954891700381,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 60,
+      "BdnRatio": 1.04
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionNormalizeSafeFull",
+      "Method": "Sys_NormalizeSafe",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeSafeFull.Sys_NormalizeSafe",
+      "Parameters": "",
+      "Operation": "QuaternionNormalizeSafeFull",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 1.3218919684489567,
+      "MinNs": 1.3073794543743134,
+      "MedianNs": 1.3209767639636993,
+      "P95Ns": 1.3370297476649284,
+      "StdDevNs": 0.010775787784104715,
+      "StdErrNs": 0.002782296442006859,
+      "ErrorNs": 0.01151997074156425,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 101,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_remaining",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsQuaternionNormalizeSafeFull",
+      "Method": "Sia_NormalizeSafe",
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeSafeFull.Sia_NormalizeSafe",
+      "Parameters": "",
+      "Operation": "QuaternionNormalizeSafeFull",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 12,
+      "MeanNs": 1.4856398726503055,
+      "MinNs": 1.462533324956894,
+      "MedianNs": 1.4892151579260826,
+      "P95Ns": 1.5003671124577522,
+      "StdDevNs": 0.013712969006573494,
+      "StdErrNs": 0.003958593173667101,
+      "ErrorNs": 0.017564196115731446,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 158,
+      "BdnRatio": 1.12
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformCompose",
+      "Method": "Sys_Compose",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformCompose.Sys_Compose",
+      "Parameters": "",
+      "Operation": "RigidTransformCompose",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 5.132381351930754,
+      "MinNs": 5.0940923392772675,
+      "MedianNs": 5.131561309099197,
+      "P95Ns": 5.171491838991642,
+      "StdDevNs": 0.02540441823622853,
+      "StdErrNs": 0.0067896163678770795,
+      "ErrorNs": 0.028657828175372706,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 422,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformCompose",
+      "Method": "Sia_Compose",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformCompose.Sia_Compose",
+      "Parameters": "",
+      "Operation": "RigidTransformCompose",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 3.5430923104286194,
+      "MinNs": 3.5152338445186615,
+      "MedianNs": 3.5391271114349365,
+      "P95Ns": 3.5736507177352905,
+      "StdDevNs": 0.022163350912317713,
+      "StdErrNs": 0.005722552598637164,
+      "ErrorNs": 0.023693966432926948,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 292,
+      "BdnRatio": 0.69
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformInverse",
+      "Method": "Sys_Inverse",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformInverse.Sys_Inverse",
+      "Parameters": "",
+      "Operation": "RigidTransformInverse",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 12,
+      "MeanNs": 5.975575869282086,
+      "MinNs": 5.959329009056091,
+      "MedianNs": 5.975354462862015,
+      "P95Ns": 5.991180948913097,
+      "StdDevNs": 0.010445793482488561,
+      "StdErrNs": 0.003015440839507005,
+      "ErrorNs": 0.013379448697281289,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 353,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformInverse",
+      "Method": "Sia_Inverse",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformInverse.Sia_Inverse",
+      "Parameters": "",
+      "Operation": "RigidTransformInverse",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 13,
+      "MeanNs": 3.8407924083563,
+      "MinNs": 3.7933431565761566,
+      "MedianNs": 3.83046492934227,
+      "P95Ns": 3.9294925332069397,
+      "StdDevNs": 0.04273601913034973,
+      "StdErrNs": 0.011852839098745072,
+      "ErrorNs": 0.051178085332761705,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 221,
+      "BdnRatio": 0.64
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformPoint",
+      "Method": "Sys_TransformPoint",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformPoint.Sys_TransformPoint",
+      "Parameters": "",
+      "Operation": "RigidTransformPoint",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 3.5695874265262058,
+      "MinNs": 3.535676747560501,
+      "MedianNs": 3.5685572773218155,
+      "P95Ns": 3.613148480653763,
+      "StdDevNs": 0.025615116282928077,
+      "StdErrNs": 0.006845927789506522,
+      "ErrorNs": 0.02889550921034289,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 295,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformPoint",
+      "Method": "Sia_TransformPoint",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformPoint.Sia_TransformPoint",
+      "Parameters": "",
+      "Operation": "RigidTransformPoint",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 1.148587961991628,
+      "MinNs": 1.129908487200737,
+      "MedianNs": 1.146768406033516,
+      "P95Ns": 1.172051802277565,
+      "StdDevNs": 0.015343553754534387,
+      "StdErrNs": 0.003961688544196664,
+      "ErrorNs": 0.016403189619657116,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 152,
+      "BdnRatio": 0.32
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformRotate",
+      "Method": "Sys_Rotate",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformRotate.Sys_Rotate",
+      "Parameters": "",
+      "Operation": "RigidTransformRotate",
+      "Priority": "Normal",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 15,
+      "MeanNs": 3.178974837064743,
+      "MinNs": 3.155776858329773,
+      "MedianNs": 3.182148188352585,
+      "P95Ns": 3.2035689055919647,
+      "StdDevNs": 0.016452764337164288,
+      "StdErrNs": 0.004248085485127506,
+      "ErrorNs": 0.01758900301113637,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 134217728,
+      "CodeSizeBytes": 287,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "physics_hotpaths",
+      "Component": "Physics",
+      "Subject": "Physics",
+      "BenchClass": "PhysicsRigidTransformRotate",
+      "Method": "Sia_Rotate",
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformRotate.Sia_Rotate",
+      "Parameters": "",
+      "Operation": "RigidTransformRotate",
+      "Priority": "Normal",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 1.1906363318363826,
+      "MinNs": 1.1705603450536728,
+      "MedianNs": 1.186073198914528,
+      "P95Ns": 1.214996762573719,
+      "StdDevNs": 0.016678178798952375,
+      "StdErrNs": 0.004306287248894145,
+      "ErrorNs": 0.017829984743196338,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 268435456,
+      "CodeSizeBytes": 151,
+      "BdnRatio": 0.37
+    }
+  ],
+  "Instructions": [
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbContains.Sia_Contains",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "and",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "not",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vandps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgeps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpleps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovmskps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbContains.Sys_Contains",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "kortestb",
+          "OperandShape": "mask",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpcmpneqd",
+          "OperandShape": "mask",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jne",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgeps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpleps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbOverlap.Sia_Overlaps",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "and",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "cmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "not",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vandps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgeps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpleps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovmskps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbOverlap.Sys_Overlaps",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "kortestb",
+          "OperandShape": "mask",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpcmpneqd",
+          "OperandShape": "mask",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jne",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgeps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpleps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnion.Sia_Union",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vblendvps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vcmpneqps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpltps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnion.Sys_Union",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vfixupimmps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vrangeps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnionFair.Sia_Union",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vblendvps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vcmpneqps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpgtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpltps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsAabbUnionFair.Sys_Union",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vfixupimmps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vrangeps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFiniteFloat3.Sia_IsFinite",
+      "Instructions": [
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "setne",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "and",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "kmovb",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpandnd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vptestmd",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFiniteFloat3.Sys_IsFinite",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "kortestb",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpandnd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpcmpneqd",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpmovm2d",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vptestmd",
+          "OperandShape": "mask",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3CompareAll.Sia_CompareAll",
+      "Instructions": [
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "setae",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "je",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3CompareAll.Sys_CompareAll",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "kortestb",
+          "OperandShape": "mask",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sete",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpleps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpcmpneqd",
+          "OperandShape": "mask",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3LerpFull.Sia_Lerp",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3LerpFull.Sys_Lerp",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd132ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3NaNAny.Sia_NaNAny",
+      "Instructions": [
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "setne",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "test",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "and",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "cmovne",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "or",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpneqps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovmskps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3NaNAny.Sys_NaNAny",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vpcmpeqd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "movzx",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "setne",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpneqps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vptest",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RcpFull.Sia_Rcp",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RcpFull.Sys_Rcp",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RsqrtFull.Sia_Rsqrt",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3RsqrtFull.Sys_Rsqrt",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3SqrtFull.Sia_Sqrt",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsFloat3SqrtFull.Sys_Sqrt",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformCompose.Sia_Compose",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 11
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformCompose.Sys_Compose",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 16
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 11
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovdqa",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovdqu",
+          "OperandShape": "ymm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformInverse.Sia_Inverse",
+      "Instructions": [
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 14
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 11
+        },
+        {
+          "Mnemonic": "vorps",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformInverse.Sys_Inverse",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 35
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 11
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "nop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovdqu32",
+          "OperandShape": "zmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformPoint.Sia_TransformPoint",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsMatrixTransformPoint.Sys_TransformPoint",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneConstruct.Sia_NormalizedConstructor",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneConstruct.Sys_NormalizedConstructor",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vandps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpneqps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneDistance.Sia_SignedDistance",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneDistance.Sys_SignedDistance",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneProjection.Sia_Project",
+      "Instructions": [
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsPlaneProjection.Sys_Project",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionConjugateFull.Sia_Conjugate",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpxor",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionConjugateFull.Sys_Conjugate",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionInverseFull.Sia_Inverse",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpxor",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionInverseFull.Sys_Inverse",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vandps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpnleps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeFull.Sia_Normalize",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeFull.Sys_Normalize",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeSafeFull.Sia_NormalizeSafe",
+      "Instructions": [
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsQuaternionNormalizeSafeFull.Sys_NormalizeSafe",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "M00",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jbe",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vsqrtss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vucomiss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformCompose.Sia_Compose",
+      "Instructions": [
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 12
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 11
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformCompose.Sys_Compose",
+      "Instructions": [
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 13
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovddup",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformInverse.Sia_Inverse",
+      "Instructions": [
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpxor",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformInverse.Sys_Inverse",
+      "Instructions": [
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 10
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vandps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vcmpnleps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdivps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vdpps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovddup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformPoint.Sia_TransformPoint",
+      "Instructions": [
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformPoint.Sys_TransformPoint",
+      "Instructions": [
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovddup",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformRotate.Sia_Rotate",
+      "Instructions": [
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vsubps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.PhysicsRigidTransformRotate.Sys_Rotate",
+      "Instructions": [
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 8
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vfmadd213ps",
+          "OperandShape": "xmm",
+          "Count": 5
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vaddss",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "jmp",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovddup",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovsd",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

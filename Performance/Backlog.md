@@ -12,10 +12,12 @@ Every entry has the same shape so it can be picked up cold:
 Entries marked 📊 are grounded in measured data. Entries marked 💭 are still priors — treat their
 numbers as guesses until a sweep says otherwise.
 
-**Data behind this page:** one sweep, 31 of the 33 `HighPriority` classes, 62 benchmark bodies, one
-machine, one repetition. Ratios from a single repetition are weak (see
-[Methodology](Methodology.md#noise-and-the-min-of-mins-rule)) — an 8% row means nothing yet, a 10x row
-means something.
+**Data behind this page:** the full suite — 272 matchups, 544 benchmark bodies, 14 611 instructions,
+one machine, one repetition (31 `HighPriority` matchups have two). Ratios from a single repetition are
+weak (see [Methodology](Methodology.md#noise-and-the-min-of-mins-rule)) — an 8% row means nothing yet,
+a 3x row means something.
+
+**Standings:** 🟢 102 faster · ⚪ 127 parity · 🟠 43 slower, geometric-mean ratio **0.87x**.
 
 ---
 
@@ -59,9 +61,10 @@ is not the evidence; the emitted code is.
 
 ### 📊 A3. `UInt2/3/4` bit operations are 1.3–3.1x slower than per-lane `BitOperations`
 
-**Hypothesis** — the vector forms compose per lane and lose to four scalar calls. `UInt4
-LeadingZeroCount` is **3.12x** (1.47 ns vs 0.47 ns) with 113 bytes against 69; `UInt4 Log2` is 1.94x;
-`UInt4 IsPow2` 1.70x.
+**Hypothesis** — the vector forms compose per lane and lose to four scalar calls. The full sweep makes
+this the most systematic gap in the library: `UInt4` `LeadingZeroCount` **3.12x**, `TrailingZeroCount`
+**3.07x**, `PopCount` **3.00x**, `Log2` **2.10x**, `IsPow2` **1.74x**; `UInt3 Log2` **1.71x**. Six of
+the twelve worst matchups in the suite are `UInt3`/`UInt4` bit operations.
 
 **Evidence** — the leaderboard, plus `lzcnt` appearing at 11 sites and `blsr` at 4: the scalar
 instructions *are* being reached, they are just being reached one lane at a time.
@@ -73,17 +76,18 @@ it starts here. Re-run and confirm, then compare against a `Vector128` formulati
 **Risk** — this is the same shape as `ceilpow2`, where delegating per lane to `BitOperations`
 **regressed** and was reverted (see D3). Do not assume the fix is the same.
 
-### 📊 A4. The 256-bit register file is essentially unused
+### 📊 A4. The library is a 128-bit library
 
-**Hypothesis** — of 2 147 emitted instructions, `ymm` operands appear in **two** benchmark bodies.
-Everything else is VEX-128. For `float4` that is correct — four floats fit in `xmm` — but it means
-every 256-bit-wide opportunity in the library is currently untaken.
+**Hypothesis** — of 14 611 emitted instructions, `xmm` carries 8 919 and `ymm` only 580, across 43 of
+544 bodies. `zmm` appears in 15. For `float2`/`float3`/`float4` that is correct — four floats fit in
+`xmm` — but it means the wider register files are essentially untouched.
 
-**Evidence** — [ISA-Matrix](ISA-Matrix.md#reference-host); AVX2 totals 2 instructions across the whole
-sweep.
+**Evidence** — [ISA-Matrix](ISA-Matrix.md#reference-host); the operand-width table.
 
-**Check** — this is a reason to prioritise [A3 in section B](#b3-benchmark-double234) (double vectors,
-where `Vector256` is the natural width) over further `float4` micro-work.
+**Check** — this is a reason to prioritise [B3](#b3-benchmark-double234) (double vectors, where
+`Vector256` is the natural width) over further `float4` micro-work. It also reframes A2 and D1: where a
+matchup is slower with identical arithmetic, the difference is in the shuffles — `vinsertps` alone
+accounts for 772 instructions across 228 call sites.
 
 **Risk** — none; it is an observation, not a change.
 
