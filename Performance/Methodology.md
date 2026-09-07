@@ -48,7 +48,11 @@ Practical consequences:
   running all of A then all of B — a thermal or scheduling drift halfway through will otherwise be
   attributed entirely to the second variant.
 - **A single regression row is not a regression.** [Regressions](Reports/Regressions.md) flags anything
-  >10% above its own historical best; re-run the named filter before believing it.
+  >10% above its own historical best; re-run the named filter before believing it. A worked example: a
+  sweep once flagged `QuaternionLengthSq` at 0.37 → 0.63 ns. Re-running it three times produced
+  0.345–0.624 ns *within a single label* — the whole "regression" fitted inside one benchmark's own
+  spread. Alongside it `QuaternionEulerZXY` looked 19% slower and re-measured faster than both earlier
+  figures.
 - **Check the `Runtime moved` column.** A record set on a different .NET build is not a like-for-like
   comparison — codegen changed underneath it. The regression report flags those rows explicitly rather
   than silently mixing runtimes into one "best ever".

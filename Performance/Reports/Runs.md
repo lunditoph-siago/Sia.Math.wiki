@@ -4,10 +4,19 @@
 
 The run ledger. Every row corresponds to one `data/runs/<id>.json` shard, which is the raw record the database is rebuilt from.
 
-_Generated 2026-09-07 05:14 UTC._
+_Generated 2026-09-07 05:54 UTC._
 
 | Run | Started (UTC) | Machine | Platform | Label | Commit | Dirty | Job | Filter | Benchmarks | siaperf |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `20260907-055337.922-ed76fcb` | 2026-09-07T05:53:37Z | `b930af2f482b` | desktop | noise-recheck | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.QuaternionEulerZXY* Sia.Math.Benchmarks.QuaternionLengthSq*` | 4 | 1.0.0 |
+| `20260907-055148.730-ed76fcb` | 2026-09-07T05:51:48Z | `b930af2f482b` | desktop | noise-recheck | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.QuaternionEulerZXY* Sia.Math.Benchmarks.QuaternionLengthSq*` | 4 | 1.0.0 |
+| `20260907-054958.620-ed76fcb` | 2026-09-07T05:49:58Z | `b930af2f482b` | desktop | noise-recheck | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.QuaternionEulerZXY* Sia.Math.Benchmarks.QuaternionLengthSq*` | 4 | 1.0.0 |
+| `20260907-054759.547-ed76fcb` | 2026-09-07T05:47:59Z | `b930af2f482b` | desktop | noise-recheck | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.QuaternionEulerZXY*` | 2 | 1.0.0 |
+| `20260907-054713.544-ed76fcb` | 2026-09-07T05:47:13Z | `b930af2f482b` | desktop | noise-recheck | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.QuaternionEulerZXY*` | 2 | 1.0.0 |
+| `20260907-054627.332-ed76fcb` | 2026-09-07T05:46:27Z | `b930af2f482b` | desktop | noise-recheck | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.QuaternionEulerZXY*` | 2 | 1.0.0 |
+| `20260907-054441.014-ed76fcb` | 2026-09-07T05:44:41Z | `b930af2f482b` | desktop | simd-gather-full | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*` | 60 | 1.0.0 |
+| `20260907-052505.170-ed76fcb` | 2026-09-07T05:25:05Z | `b930af2f482b` | desktop | simd-gather | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*Matrix*` | 4 | 1.0.0 |
+| `20260907-052320.945-ed76fcb` | 2026-09-07T05:23:20Z | `b930af2f482b` | desktop | simd-gather | `ed76fcbe` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*Matrix*` | 4 | 1.0.0 |
 | `20260907-051253.472-401073c` | 2026-09-07T05:12:53Z | `b930af2f482b` | desktop | svd-no-attrs-at-all | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*Matrix*` | 4 | 1.0.0 |
 | `20260907-050955.778-401073c` | 2026-09-07T05:09:55Z | `b930af2f482b` | desktop | svd-no-attribute | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.Quaternion*Matrix*` | 4 | 1.0.0 |
 | `20260907-044940.040-401073c` | 2026-09-07T04:49:40Z | `b930af2f482b` | desktop | full-sweep-2026-09-07 | `401073cd` | yes | DefaultJob | `Sia.Math.Benchmarks.UInt*` | 48 | 1.0.0 |

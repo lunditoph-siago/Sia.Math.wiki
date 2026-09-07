@@ -4,7 +4,7 @@
 
 What the JIT actually emitted, harvested from BenchmarkDotNet's disassembly export. This is the evidence layer for instruction-set work: it separates "the host supports AVX-512" from "this call site reached it".
 
-_Generated 2026-09-07 05:14 UTC._
+_Generated 2026-09-07 05:54 UTC._
 
 ## `b930af2f482b` — 11th Gen Intel Core i5-11400H 2.70GHz
 
@@ -458,66 +458,66 @@ _Generated 2026-09-07 05:14 UTC._
 | Physics | RigidTransformPoint | Sys | 44 | · | · | · | · | 6 | · | · | 1 |
 | Physics | RigidTransformRotate | Sia | 27 | · | · | · | · | · | · | · | 2 |
 | Physics | RigidTransformRotate | Sys | 43 | · | · | · | · | 6 | · | · | 1 |
-| Quaternion | Angle | Sia | 27 | · | · | · | · | · | · | · | 8 |
-| Quaternion | Angle | Sys | 31 | · | · | · | · | 3 | · | · | 8 |
-| Quaternion | Conjugate | Sia | 2 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Conjugate | Sys | 2 | · | · | · | · | · | · | · | 1 |
-| Quaternion | CreateFromAxisAngle | Sia | 19 | · | · | · | · | · | · | · | 9 |
-| Quaternion | CreateFromAxisAngle | Sys | 12 | · | · | · | · | · | · | · | 15 |
-| Quaternion | CreateFromRotationMatrix | Sia | 147 | · | 6 | · | · | · | · | · | 63 |
-| Quaternion | CreateFromRotationMatrix | Sys | 252 | · | · | · | · | · | · | · | 78 |
-| Quaternion | Dot | Sia | 3 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Dot | Sys | 2 | · | · | · | · | · | · | · | 1 |
-| Quaternion | EulerXYZ | Sia | 31 | · | · | · | · | · | · | · | 12 |
-| Quaternion | EulerXYZ | Sys | 58 | · | · | · | · | 6 | · | · | 20 |
-| Quaternion | EulerXZY | Sia | 31 | · | · | · | · | · | · | · | 12 |
-| Quaternion | EulerXZY | Sys | 58 | · | · | · | · | 6 | · | · | 20 |
-| Quaternion | EulerYXZ | Sia | 31 | · | · | · | · | · | · | · | 12 |
-| Quaternion | EulerYXZ | Sys | 58 | · | · | · | · | 6 | · | · | 20 |
-| Quaternion | EulerYZX | Sia | 31 | · | · | · | · | · | · | · | 12 |
-| Quaternion | EulerYZX | Sys | 58 | · | · | · | · | 6 | · | · | 20 |
-| Quaternion | EulerZXY | Sia | 31 | · | · | · | · | · | · | · | 12 |
-| Quaternion | EulerZXY | Sys | 58 | · | · | · | · | 6 | · | · | 20 |
-| Quaternion | EulerZYX | Sia | 31 | · | · | · | · | · | · | · | 12 |
-| Quaternion | EulerZYX | Sys | 58 | · | · | · | · | 6 | · | · | 20 |
-| Quaternion | Exp | Sia | 34 | · | · | · | · | · | · | · | 10 |
-| Quaternion | Exp | Sys | 25 | · | · | · | · | · | · | · | 10 |
-| Quaternion | Inverse | Sia | 4 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Inverse | Sys | 6 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Length | Sia | 3 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Length | Sys | 3 | · | · | · | · | · | · | · | 2 |
-| Quaternion | LengthSq | Sia | 2 | · | · | · | · | · | · | · | 1 |
-| Quaternion | LengthSq | Sys | 2 | · | · | · | · | · | · | · | 2 |
-| Quaternion | Lerp | Sia | 10 | · | · | · | · | 1 | · | · | 5 |
-| Quaternion | Lerp | Sys | 12 | · | · | · | · | 1 | · | · | 1 |
-| Quaternion | Log | Sia | 34 | · | · | · | · | · | · | · | 9 |
-| Quaternion | Log | Sys | 30 | · | · | · | · | · | · | · | 16 |
-| Quaternion | LookRotation | Sia | 63 | · | 2 | · | · | · | · | · | 7 |
-| Quaternion | LookRotation | Sys | 133 | · | 1 | · | · | · | · | · | 25 |
-| Quaternion | LookRotationSafe | Sia | 109 | · | 10 | · | · | · | · | · | 27 |
-| Quaternion | LookRotationSafe | Sys | 155 | · | 1 | · | · | · | · | · | 40 |
-| Quaternion | Mul | Sia | 17 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Mul | Sys | 18 | · | · | · | · | 3 | · | · | 1 |
-| Quaternion | Normalize | Sia | 4 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Normalize | Sys | 4 | · | · | · | · | · | · | · | 1 |
-| Quaternion | NormalizeSafe | Sia | 9 | · | · | · | · | · | · | · | 14 |
-| Quaternion | NormalizeSafe | Sys | 9 | · | · | · | · | · | · | · | 6 |
-| Quaternion | Rotate | Sia | 22 | · | · | · | · | · | · | · | 1 |
-| Quaternion | Rotate | Sys | 39 | · | · | · | · | 6 | · | · | 1 |
-| Quaternion | RotateX | Sia | 10 | · | · | · | · | · | · | · | 9 |
-| Quaternion | RotateX | Sys | 7 | · | · | · | · | · | · | · | 15 |
-| Quaternion | RotateY | Sia | 10 | · | · | · | · | · | · | · | 9 |
-| Quaternion | RotateY | Sys | 7 | · | · | · | · | · | · | · | 15 |
-| Quaternion | RotateZ | Sia | 10 | · | · | · | · | · | · | · | 9 |
-| Quaternion | RotateZ | Sys | 7 | · | · | · | · | · | · | · | 15 |
-| Quaternion | RotationFromMatrix | Sia | 450 | · | 12 | · | · | · | · | · | 165 |
-| Quaternion | RotationFromMatrix | Sys | 252 | · | · | · | · | · | · | · | 79 |
-| Quaternion | Slerp | Sia | 37 | · | · | · | · | 1 | · | · | 19 |
-| Quaternion | Slerp | Sys | 35 | · | · | · | · | · | · | · | 18 |
-| Quaternion | UnitExp | Sia | 29 | · | · | · | · | · | · | · | 9 |
-| Quaternion | UnitExp | Sys | 22 | · | · | · | · | · | · | · | 9 |
-| Quaternion | UnitLog | Sia | 24 | · | · | · | · | · | · | · | 8 |
-| Quaternion | UnitLog | Sys | 21 | · | · | · | · | · | · | · | 15 |
+| Quaternion | Angle | Sia | 54 | · | · | · | · | · | · | · | 16 |
+| Quaternion | Angle | Sys | 62 | · | · | · | · | 6 | · | · | 16 |
+| Quaternion | Conjugate | Sia | 4 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Conjugate | Sys | 4 | · | · | · | · | · | · | · | 2 |
+| Quaternion | CreateFromAxisAngle | Sia | 38 | · | · | · | · | · | · | · | 18 |
+| Quaternion | CreateFromAxisAngle | Sys | 24 | · | · | · | · | · | · | · | 30 |
+| Quaternion | CreateFromRotationMatrix | Sia | 243 | · | 39 | · | · | · | · | · | 108 |
+| Quaternion | CreateFromRotationMatrix | Sys | 504 | · | · | · | · | · | · | · | 156 |
+| Quaternion | Dot | Sia | 6 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Dot | Sys | 4 | · | · | · | · | · | · | · | 2 |
+| Quaternion | EulerXYZ | Sia | 62 | · | · | · | · | · | · | · | 24 |
+| Quaternion | EulerXYZ | Sys | 116 | · | · | · | · | 12 | · | · | 40 |
+| Quaternion | EulerXZY | Sia | 62 | · | · | · | · | · | · | · | 24 |
+| Quaternion | EulerXZY | Sys | 116 | · | · | · | · | 12 | · | · | 40 |
+| Quaternion | EulerYXZ | Sia | 62 | · | · | · | · | · | · | · | 24 |
+| Quaternion | EulerYXZ | Sys | 116 | · | · | · | · | 12 | · | · | 40 |
+| Quaternion | EulerYZX | Sia | 62 | · | · | · | · | · | · | · | 24 |
+| Quaternion | EulerYZX | Sys | 116 | · | · | · | · | 12 | · | · | 40 |
+| Quaternion | EulerZXY | Sia | 248 | · | · | · | · | · | · | · | 96 |
+| Quaternion | EulerZXY | Sys | 464 | · | · | · | · | 48 | · | · | 160 |
+| Quaternion | EulerZYX | Sia | 62 | · | · | · | · | · | · | · | 24 |
+| Quaternion | EulerZYX | Sys | 116 | · | · | · | · | 12 | · | · | 40 |
+| Quaternion | Exp | Sia | 68 | · | · | · | · | · | · | · | 20 |
+| Quaternion | Exp | Sys | 50 | · | · | · | · | · | · | · | 20 |
+| Quaternion | Inverse | Sia | 8 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Inverse | Sys | 12 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Length | Sia | 6 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Length | Sys | 6 | · | · | · | · | · | · | · | 4 |
+| Quaternion | LengthSq | Sia | 10 | · | · | · | · | · | · | · | 5 |
+| Quaternion | LengthSq | Sys | 10 | · | · | · | · | · | · | · | 10 |
+| Quaternion | Lerp | Sia | 20 | · | · | · | · | 2 | · | · | 10 |
+| Quaternion | Lerp | Sys | 24 | · | · | · | · | 2 | · | · | 2 |
+| Quaternion | Log | Sia | 68 | · | · | · | · | · | · | · | 18 |
+| Quaternion | Log | Sys | 60 | · | · | · | · | · | · | · | 32 |
+| Quaternion | LookRotation | Sia | 109 | · | 13 | · | · | · | · | · | 8 |
+| Quaternion | LookRotation | Sys | 265 | · | 2 | · | · | · | · | · | 50 |
+| Quaternion | LookRotationSafe | Sia | 201 | · | 29 | · | · | · | · | · | 48 |
+| Quaternion | LookRotationSafe | Sys | 310 | · | 2 | · | · | · | · | · | 80 |
+| Quaternion | Mul | Sia | 34 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Mul | Sys | 36 | · | · | · | · | 6 | · | · | 2 |
+| Quaternion | Normalize | Sia | 8 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Normalize | Sys | 8 | · | · | · | · | · | · | · | 2 |
+| Quaternion | NormalizeSafe | Sia | 18 | · | · | · | · | · | · | · | 28 |
+| Quaternion | NormalizeSafe | Sys | 18 | · | · | · | · | · | · | · | 12 |
+| Quaternion | Rotate | Sia | 44 | · | · | · | · | · | · | · | 2 |
+| Quaternion | Rotate | Sys | 78 | · | · | · | · | 12 | · | · | 2 |
+| Quaternion | RotateX | Sia | 20 | · | · | · | · | · | · | · | 18 |
+| Quaternion | RotateX | Sys | 14 | · | · | · | · | · | · | · | 30 |
+| Quaternion | RotateY | Sia | 20 | · | · | · | · | · | · | · | 18 |
+| Quaternion | RotateY | Sys | 14 | · | · | · | · | · | · | · | 30 |
+| Quaternion | RotateZ | Sia | 20 | · | · | · | · | · | · | · | 18 |
+| Quaternion | RotateZ | Sys | 14 | · | · | · | · | · | · | · | 30 |
+| Quaternion | RotationFromMatrix | Sia | 813 | · | 78 | · | · | · | · | · | 288 |
+| Quaternion | RotationFromMatrix | Sys | 504 | · | · | · | · | · | · | · | 157 |
+| Quaternion | Slerp | Sia | 74 | · | · | · | · | 2 | · | · | 38 |
+| Quaternion | Slerp | Sys | 70 | · | · | · | · | · | · | · | 36 |
+| Quaternion | UnitExp | Sia | 58 | · | · | · | · | · | · | · | 18 |
+| Quaternion | UnitExp | Sys | 44 | · | · | · | · | · | · | · | 18 |
+| Quaternion | UnitLog | Sia | 48 | · | · | · | · | · | · | · | 16 |
+| Quaternion | UnitLog | Sys | 42 | · | · | · | · | · | · | · | 30 |
 | UInt | IsPow2 | Sia | · | · | · | 1 | · | · | · | · | 10 |
 | UInt | IsPow2 | Sys | · | · | · | 1 | · | · | · | · | 10 |
 | UInt | LeadingZeroCount | Sia | 2 | · | · | · | · | · | 1 | · | 2 |
@@ -573,14 +573,14 @@ Instructions that are either a deliberate win or a known missed opportunity — 
 
 | Mnemonic | ISA | Operands | Call sites | Total | Components |
 | --- | --- | --- | --- | --- | --- |
-| `vinsertps` | AVX | xmm | 228 | 752 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vmovshdup` | AVX | xmm | 124 | 235 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vunpckhps` | AVX | xmm | 103 | 210 | Matrix3x2,Physics,Matrix4x4,Float3,Float4,Quaternion |
-| `vpermilps` | AVX | xmm | 38 | 203 | Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
-| `vdpps` | AVX | xmm | 74 | 102 | Physics,Float2,Float3,Float4,Quaternion |
-| `vshufps` | AVX | xmm | 53 | 81 | Physics,Matrix4x4,Float4,Quaternion |
-| `vblendvps` | AVX | xmm | 48 | 59 | Physics,Float2,Float3,Float4,Quaternion |
-| `vpternlogd` | AVX512 | xmm | 6 | 29 | Matrix3x2,Matrix4x4,Quaternion |
+| `vinsertps` | AVX | xmm | 228 | 1076 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vpermilps` | AVX | xmm | 38 | 497 | Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vmovshdup` | AVX | xmm | 124 | 301 | Matrix3x2,Physics,Matrix4x4,Float2,Float3,Float4,Quaternion |
+| `vunpckhps` | AVX | xmm | 103 | 276 | Matrix3x2,Physics,Matrix4x4,Float3,Float4,Quaternion |
+| `vdpps` | AVX | xmm | 74 | 166 | Physics,Float2,Float3,Float4,Quaternion |
+| `vpternlogd` | AVX512 | xmm | 6 | 150 | Matrix3x2,Matrix4x4,Quaternion |
+| `vshufps` | AVX | xmm | 53 | 113 | Physics,Matrix4x4,Float4,Quaternion |
+| `vblendvps` | AVX | xmm | 48 | 60 | Physics,Float2,Float3,Float4,Quaternion |
 | `blsr` | BMI | gpr | 8 | 20 | BitOps |
 
 ## Body-size outliers (30)

@@ -1,0 +1,411 @@
+{
+  "SchemaVersion": 2,
+  "ToolVersion": "1.0.0",
+  "Machine": {
+    "Id": "b930af2f482b",
+    "ProcessorName": "11th Gen Intel Core i5-11400H 2.70GHz",
+    "Architecture": "X64",
+    "PhysicalProcessorCount": 1,
+    "PhysicalCoreCount": 6,
+    "LogicalCoreCount": 12,
+    "OsVersion": "Windows 11 (10.0.26200.9168)",
+    "IsaSupport": {
+      "Wasm.PackedSimd": false,
+      "Arm.AdvSimd": false,
+      "Arm.AdvSimd.Arm64": false,
+      "Arm.Aes": false,
+      "Arm.Aes.Arm64": false,
+      "Arm.ArmBase": false,
+      "Arm.ArmBase.Arm64": false,
+      "Arm.Crc32": false,
+      "Arm.Crc32.Arm64": false,
+      "Arm.Dp": false,
+      "Arm.Dp.Arm64": false,
+      "Arm.Rdm": false,
+      "Arm.Rdm.Arm64": false,
+      "Arm.Sha1": false,
+      "Arm.Sha1.Arm64": false,
+      "Arm.Sha256": false,
+      "Arm.Sha256.Arm64": false,
+      "Arm.Sve": false,
+      "Arm.Sve.Arm64": false,
+      "Arm.Sve2": false,
+      "Arm.Sve2.Arm64": false,
+      "X86.X86Base": true,
+      "X86.X86Base.X64": true,
+      "X86.Aes": true,
+      "X86.Aes.X64": true,
+      "X86.Avx": true,
+      "X86.Avx.X64": true,
+      "X86.Avx2": true,
+      "X86.Avx2.X64": true,
+      "X86.Avx10v1": false,
+      "X86.Avx10v1.X64": false,
+      "X86.Avx10v1.V512": false,
+      "X86.Avx10v1.V512.X64": false,
+      "X86.Avx10v2": false,
+      "X86.Avx10v2.X64": false,
+      "X86.Avx10v2.V512": false,
+      "X86.Avx10v2.V512.X64": false,
+      "X86.AvxVnniInt8": false,
+      "X86.AvxVnniInt8.X64": false,
+      "X86.AvxVnniInt8.V512": false,
+      "X86.AvxVnniInt16": false,
+      "X86.AvxVnniInt16.X64": false,
+      "X86.AvxVnniInt16.V512": false,
+      "X86.Avx512BW": true,
+      "X86.Avx512BW.VL": true,
+      "X86.Avx512BW.X64": true,
+      "X86.Avx512CD": true,
+      "X86.Avx512CD.VL": true,
+      "X86.Avx512CD.X64": true,
+      "X86.Avx512DQ": true,
+      "X86.Avx512DQ.VL": true,
+      "X86.Avx512DQ.X64": true,
+      "X86.Avx512F": true,
+      "X86.Avx512F.VL": true,
+      "X86.Avx512F.X64": true,
+      "X86.Avx512Vbmi": true,
+      "X86.Avx512Vbmi.VL": true,
+      "X86.Avx512Vbmi.X64": true,
+      "X86.Avx512Vbmi2": true,
+      "X86.Avx512Vbmi2.VL": true,
+      "X86.Avx512Vbmi2.X64": true,
+      "X86.AvxVnni": false,
+      "X86.AvxVnni.X64": false,
+      "X86.Bmi1": true,
+      "X86.Bmi1.X64": true,
+      "X86.Bmi2": true,
+      "X86.Bmi2.X64": true,
+      "X86.Fma": true,
+      "X86.Fma.X64": true,
+      "X86.Gfni": true,
+      "X86.Gfni.X64": true,
+      "X86.Gfni.V256": true,
+      "X86.Gfni.V512": true,
+      "X86.Lzcnt": true,
+      "X86.Lzcnt.X64": true,
+      "X86.Pclmulqdq": true,
+      "X86.Pclmulqdq.X64": true,
+      "X86.Pclmulqdq.V256": true,
+      "X86.Pclmulqdq.V512": true,
+      "X86.Popcnt": true,
+      "X86.Popcnt.X64": true,
+      "X86.Sse": true,
+      "X86.Sse.X64": true,
+      "X86.Sse2": true,
+      "X86.Sse2.X64": true,
+      "X86.Sse3": true,
+      "X86.Sse3.X64": true,
+      "X86.Sse41": true,
+      "X86.Sse41.X64": true,
+      "X86.Sse42": true,
+      "X86.Sse42.X64": true,
+      "X86.Ssse3": true,
+      "X86.Ssse3.X64": true,
+      "X86.X86Serialize": false,
+      "X86.X86Serialize.X64": false,
+      "Vector64.IsHardwareAccelerated": false,
+      "Vector128.IsHardwareAccelerated": true,
+      "Vector256.IsHardwareAccelerated": true,
+      "Vector512.IsHardwareAccelerated": true,
+      "Vector\u003CT\u003E.Count": true
+    }
+  },
+  "Run": {
+    "Id": "20260907-054627.332-ed76fcb",
+    "StartedUtc": "2026-09-07T05:46:27Z",
+    "MachineId": "b930af2f482b",
+    "Label": "noise-recheck",
+    "RepoCommit": "ed76fcbec61a9b271accf63f9474984e718bcccf",
+    "RepoBranch": "master",
+    "RepoDirty": true,
+    "RuntimeVersion": ".NET 10.0.11 (10.0.1126.37416)",
+    "SdkVersion": "10.0.400",
+    "Configuration": "RELEASE",
+    "BdnVersion": "0.15.0",
+    "Job": "DefaultJob",
+    "Filter": "Sia.Math.Benchmarks.QuaternionEulerZXY*",
+    "Platform": "desktop",
+    "Intrinsics": "AVX-512F\u002BCD\u002BBW\u002BDQ\u002BVL\u002BVBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256",
+    "Notes": "confirming the two apparent regressions are noise; neither path touches FromBasis"
+  },
+  "Measurements": [
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionEulerZXY",
+      "Revision": "b268f525",
+      "Method": "Sys_EulerZXY",
+      "FullName": "Sia.Math.Benchmarks.QuaternionEulerZXY.Sys_EulerZXY",
+      "Parameters": "",
+      "Operation": "EulerZXY",
+      "Priority": "LowPriority",
+      "Provider": "Sys",
+      "Role": "baseline",
+      "N": 14,
+      "MeanNs": 29.87573061670576,
+      "MinNs": 29.595521092414856,
+      "MedianNs": 29.822298884391785,
+      "P95Ns": 30.17435610294342,
+      "StdDevNs": 0.20800713228600098,
+      "StdErrNs": 0.05559224450139857,
+      "ErrorNs": 0.23464550933126166,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 16777216,
+      "CodeSizeBytes": 448,
+      "BdnRatio": 1
+    },
+    {
+      "Suite": "quaternion",
+      "Component": "Quaternion",
+      "Subject": "Quaternion",
+      "BenchClass": "QuaternionEulerZXY",
+      "Revision": "b268f525",
+      "Method": "Sia_EulerZXY",
+      "FullName": "Sia.Math.Benchmarks.QuaternionEulerZXY.Sia_EulerZXY",
+      "Parameters": "",
+      "Operation": "EulerZXY",
+      "Priority": "LowPriority",
+      "Provider": "Sia",
+      "Role": "candidate",
+      "N": 15,
+      "MeanNs": 12.15498298406601,
+      "MinNs": 12.065587937831879,
+      "MedianNs": 12.129625678062439,
+      "P95Ns": 12.267645448446274,
+      "StdDevNs": 0.0697429289853096,
+      "StdErrNs": 0.018007546831722038,
+      "ErrorNs": 0.07455942130995777,
+      "AllocatedBytes": 0,
+      "Gen0": 0,
+      "TotalOperations": 67108864,
+      "CodeSizeBytes": 1044,
+      "BdnRatio": 0.41
+    }
+  ],
+  "Instructions": [
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionEulerZXY.Sia_EulerZXY",
+      "Instructions": [
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vmovups",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vpshufb",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "nop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vaddps",
+          "OperandShape": "xmm",
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "FullName": "Sia.Math.Benchmarks.QuaternionEulerZXY.Sys_EulerZXY",
+      "Instructions": [
+        {
+          "Mnemonic": "vbroadcastss",
+          "OperandShape": "xmm",
+          "Count": 11
+        },
+        {
+          "Mnemonic": "vmulps",
+          "OperandShape": "xmm",
+          "Count": 11
+        },
+        {
+          "Mnemonic": "vmovaps",
+          "OperandShape": "xmm",
+          "Count": 9
+        },
+        {
+          "Mnemonic": "vmovss",
+          "OperandShape": "xmm",
+          "Count": 7
+        },
+        {
+          "Mnemonic": "lea",
+          "OperandShape": "gpr",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "vpermilps",
+          "OperandShape": "xmm",
+          "Count": 6
+        },
+        {
+          "Mnemonic": "call",
+          "OperandShape": "gpr",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "vfmadd132ps",
+          "OperandShape": "xmm",
+          "Count": 4
+        },
+        {
+          "Mnemonic": "mov",
+          "OperandShape": "gpr",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vinsertps",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vmulss",
+          "OperandShape": "xmm",
+          "Count": 3
+        },
+        {
+          "Mnemonic": "vfmadd231ps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vmovshdup",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vshufps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "vunpckhps",
+          "OperandShape": "xmm",
+          "Count": 2
+        },
+        {
+          "Mnemonic": "add",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "nop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "pop",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "push",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "ret",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "sub",
+          "OperandShape": "gpr",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vmovdqu",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "vxorps",
+          "OperandShape": "xmm",
+          "Count": 1
+        },
+        {
+          "Mnemonic": "xor",
+          "OperandShape": "gpr",
+          "Count": 1
+        }
+      ]
+    }
+  ]
+}

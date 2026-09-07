@@ -57,31 +57,71 @@ Scope note: `svd.cs` has 8 further `AggressiveInlining` attributes on the SVD's 
 hot-path code size **unchanged at 1 171 B**, because they only affect the cold body — which means this
 benchmark cannot tell whether they help or hurt. They were left alone; see B6.
 
-### 📊 A1b. The remaining `quaternion(float3x3)` gap is lane movement, not arithmetic
+### ✅ A1b. The `quaternion` constructor gathered its lanes through scalar registers — **fixed**
 
-**Hypothesis** — after A1a, and after fixing the benchmark's constant input (below), the conversion
-itself is still **2.45x** slower — 5.66 ns against 2.31 ns. The cost is lane movement, not arithmetic:
-the emitted body contains 7 `vmovd`, 6 `vinsertps` and 6 `vpinsrd`, i.e. 19 instructions that do
-nothing but move values between lanes and between vector and general-purpose registers.
+Both `quaternion(float3x3)` and `quaternion(float4x4)` had the same body, and it was branchless but not
+vectorised. Two things forced values out of the vector register file:
 
-**Evidence** — the constructor computes `u_sign`, `t` and `t_mask` as **scalars** and then broadcasts
-them (`uint4((int)u_sign >> 31)`), forcing xmm→gpr→xmm round trips; and it builds
-`float4(tr, u.y, w.x, v.z)` and `float4(t, v.x, u.z, w.y)` by inserting four scalars each. The actual
-arithmetic is a handful of adds and xors around one `vdpps`/`vsqrtps`/`vdivps` normalize.
+- the masks were computed as **scalars** — `u_sign = asuint(u.x) & 0x80000000`, then
+  `uint4((int)u_sign >> 31)` to broadcast the result back — an xmm→gpr→xmm round trip per mask;
+- the two gathers `float4(tr, u.y, w.x, v.z)` and `float4(t, v.x, u.z, w.y)` were written as
+  four-scalar constructor calls, which the JIT lowers to four extract/insert pairs each.
 
-**Check** — keep the mask computation in vector registers (`ShiftRightArithmetic` on a broadcast lane
-instead of a scalar shift) and build the two gathers with blends instead of scalar inserts. This is
-**pure data movement, so the result is bit-identical** and needs no numerical validation — unlike any
-change to the trailing `normalize`, which would.
+Together that was **19 of ~60 instructions doing nothing but move data**.
 
-**Risk** — low numerically, moderate in effort: the gather is a genuine four-source shuffle and the
-portable `Vector128` API has no two-vector shuffle, so it likely needs an x86/ARM split with a portable
-fallback. Follow the policy in [ISA-Matrix](ISA-Matrix.md#portability-policy), and prove the win in the
-disassembly rather than in a sub-nanosecond timing.
+Rewritten so nothing leaves the vector registers: broadcast each component with one shuffle, compute
+both masks with `ShiftRightArithmetic` on an already-broadcast lane, and assemble the two gathers with
+lane-wise `ConditionalSelect`.
 
-**Blocked for anything beyond data movement** — changing the arithmetic or the `normalize` needs the
-`com.unity.mathematics` oracle checkout, which is not present, so `Fuzz.*.cs` compiles out and the
-1863 passing tests do not cover ULP-level agreement.
+| | before | after |
+| --- | --- | --- |
+| `Quaternion CreateFromRotationMatrix` | 5.60 ns | **4.04 ns** (−28%) |
+| `Quaternion RotationFromMatrix` | 10.49 ns | **7.36 ns** (−30%) |
+| `Quaternion LookRotation` | 11.76 ns | **8.36 ns** (−29%) |
+| `Quaternion LookRotationSafe` | 26.97 ns | **24.84 ns** (−8%) |
+| `vmovd` / `vpinsrd` / `vinsertps` | 7 / 6 / 6 | **0 / 0 / 0** |
+| `vpermilps` / `vpternlogd` | 2 / 2 | 11 / 11 |
+
+`LookRotation` and `LookRotationSafe` were not targeted — they build a quaternion from an orthonormal
+basis internally and inherited the fix. That is the argument for putting the work in the shared
+constructor rather than in each caller.
+
+The instruction *count* barely moved (22 movement instructions against 19). What changed is their
+character: nine independent broadcasts schedule freely, where the old insert chain was serial and
+crossed the vector/scalar domain on every step. The JIT also folded every `ConditionalSelect` into
+`vpternlogd` on its own — 11 of them — which is the AVX-512 three-input logic op that
+[ISA-Matrix](ISA-Matrix.md) lists as an opportunity, taken here for free.
+
+**Verified bit-identical**, not assumed: a temporary test ran 200 000 random rotations spanning all
+four branch quadrants through both the old scalar body and the new one and compared the raw bit
+patterns of all four components. Zero mismatches. That mattered because the
+`com.unity.mathematics` oracle is not checked out, so `Fuzz.*.cs` compiles out and the 1863 passing
+tests do not cover ULP-level agreement — the rewrite had to be provably plumbing-only, and it is:
+same operands, same operations, same order.
+
+**Deliberately stopped short of platform-specific code.** An x86 `Sse.Shuffle(a, b, imm)` two-vector
+shuffle would build each gather in 3 instructions instead of 6, cutting the nine broadcasts to about
+six shuffles. The portable version already wins 28–30% and works on ARM and WASM unchanged, so per the
+policy in [ISA-Matrix](ISA-Matrix.md#portability-policy) that is where this stops until a measurement
+demands otherwise.
+
+**Still blocked beyond data movement** — the trailing `normalize` is a `vdpps`/`vsqrtps`/`vdivps`
+chain, and replacing it with an `rsqrt` approximation changes results. That needs the oracle.
+
+The same sweep flagged `QuaternionEulerZXY` (13.34 → 15.90 ns) and `QuaternionLengthSq`
+(0.37 → 0.63 ns) as regressions. Neither path reaches the changed constructor — `EulerZXY` builds from
+sines and cosines, `lengthsq` is a dot product — so the code could not have caused them, but that is an
+argument, not a measurement. Re-running both with three repetitions settled it:
+
+| | before | after | re-measured |
+| --- | --- | --- | --- |
+| `EulerZXY` | 13.34 ns | 15.90 ns | **12.07 ns** (6 samples, 12.07–12.58) |
+| `LengthSq` | 0.37 ns | 0.63 ns | 0.345–0.624 ns (3 samples) |
+
+`EulerZXY` re-measures faster than either earlier figure, and `LengthSq`'s spread *within one label*
+covers both ends of its apparent regression. Neither was real. This is what a single sub-nanosecond
+sample is worth, and why [Regressions](Reports/Regressions.md) is a prompt to re-run rather than a
+verdict.
 
 ### 📊 A1c. Those two benchmarks were measuring the branch predictor
 
@@ -302,13 +342,46 @@ specialisation — is a **0.74x win**. The specialised entry points are the slow
 **Risk** — public API surface change. The repo has not shipped a release, so an incompatible change is
 cheap right now — that will not stay true.
 
-### 📊 D2. `Matrix4x4 Invert` is 1.23x slower and 1.5x larger
+### 📊 D2. `Matrix4x4 Invert` is scalar code wearing a vector type
 
-**Hypothesis** — 17.94 ns against 14.58 ns, 1 319 bytes against 854. The baseline emits 3 AVX-512
-instructions here and Sia emits none, which is the one place in the sweep where `System.Numerics`
-reaches an ISA Sia does not.
-**Check** — read both disassemblies; find what the BCL is doing with EVEX that Sia is not.
-**Risk** — low.
+**Hypothesis** — 17.76 ns against 14.46 ns, 1 319 bytes against 854. The generated `inverse(float4x4)`
+is **entirely scalar**: it opens by extracting all 16 components into locals (`var r0x = r0.x; …`),
+computes 18 two-by-two minors and 16 cofactors one float at a time, and closes with four
+`new float4(m00, -m10, m20, -m30) * rcpDet` constructions — four scalar gathers of the kind A1b just
+removed from the quaternion constructor.
+
+**The vectorisation is bit-identical, and this is the important part.** The four cofactors of a column
+share one expression shape:
+
+```
+m00 = r1y*zw23 - r1z*yw23 + r1w*yz23
+m10 = r0y*zw23 - r0z*yw23 + r0w*yz23
+m20 = r0y*zw13 - r0z*yw13 + r0w*yz13
+m30 = r0y*zw12 - r0z*yw12 + r0w*yz12
+```
+
+Computing those four in four lanes performs, per lane, exactly the multiplications and additions the
+scalar code performs, in the same order — and IEEE arithmetic is per-lane, so the results are bitwise
+equal. What would *not* be safe is any horizontal step: a `vdpps`, a shuffle-and-add reduction, or
+letting the accumulation fuse into an FMA, since each of those changes the rounding of a single result.
+
+So the rule for this rewrite: **vectorise across independent elements, never within one element.** The
+18 minors decompose the same way — they are the 2x2 determinants of column pairs, six per pair, each a
+per-lane `a*b - c*d`.
+
+**Payoff** — 16 scalar cofactors become 4 vector expressions, the 18 minors collapse similarly, and the
+four closing `float4(...)` gathers disappear because each column is already a vector. The sign pattern
+folds into the final multiply: `float4(m00, m10, m20, m30) * float4(rcp, -rcp, rcp, -rcp)` is exact,
+since negation is a sign flip.
+
+**Check** — the same protocol A1b used: implement it, then run a few hundred thousand random and
+near-singular matrices through the old and new bodies and compare raw bit patterns. If any mismatch
+appears, a horizontal step crept in.
+
+**Risk** — moderate effort (it is generator work in the `float4x4.Math` emitter, not hand-written
+code), low numerical risk *provided* the per-lane rule is respected. Note the baseline emits 3 AVX-512
+instructions here and Sia emits none — the one place in the sweep where `System.Numerics` reaches an
+ISA Sia does not.
 
 ### D3. `ceilpow2` vector form — closed, do not retry blindly
 

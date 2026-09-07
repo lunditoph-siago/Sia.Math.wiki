@@ -4,16 +4,16 @@
 
 The most recent ingested run, exactly as measured — no cross-run aggregation. For a noise-resistant view use [Leaderboard](Leaderboard.md).
 
-_Generated 2026-09-07 05:14 UTC._
+_Generated 2026-09-07 05:54 UTC._
 
-**Run** `20260907-051253.472-401073c` · **label** `svd-no-attrs-at-all` · **commit** `401073cd` *(dirty tree)*  
-**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.Quaternion*Matrix*`  
+**Run** `20260907-055337.922-ed76fcb` · **label** `noise-recheck` · **commit** `ed76fcbe` *(dirty tree)*  
+**Machine** `b930af2f482b` · **platform** desktop · **job** `DefaultJob` · **runtime** .NET 10.0.11 (10.0.1126.37416) · **filter** `Sia.Math.Benchmarks.QuaternionEulerZXY* Sia.Math.Benchmarks.QuaternionLengthSq*`  
 **Intrinsics** `AVX-512F+CD+BW+DQ+VL+VBMI,AES,BMI1,BMI2,FMA,LZCNT,PCLMUL,POPCNT VectorSize=256`
 
 ## Head-to-head
 
 | Type | Operation | Priority | Baseline (ns) | Sia (ns) | Ratio | Verdict | Code Δ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Quaternion | RotationFromMatrix | Normal | 2.2861 | 9.8434 | 4.31x | 🔴 much slower | +575 B |
-| Quaternion | CreateFromRotationMatrix | HighPriority | 2.3064 | 5.6498 | 2.45x | 🔴 much slower | -226 B |
+| Quaternion | EulerZXY | LowPriority | 30.02 | 12.57 | 0.42x | 🟢 dominant | +596 B |
+| Quaternion | LengthSq | Normal | 0.8320 | 0.3446 | 0.41x | 🟢 dominant | -3 B |
 
